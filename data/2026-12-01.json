@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T06:53:18+01:00",
+ "generated_at": "2026-12-01T22:23:38+01:00",
  "city": "amsterdam",
  "from": "2026-12-01",
  "to": "2026-12-10",
@@ -8,15 +8,15 @@
   "2026-12-01": 59,
   "2026-12-02": 59,
   "2026-12-03": 61,
-  "2026-12-04": 57,
-  "2026-12-05": 274,
-  "2026-12-06": 261,
-  "2026-12-07": 52,
-  "2026-12-08": 50,
-  "2026-12-09": 55,
-  "2026-12-10": 12
+  "2026-12-04": 63,
+  "2026-12-05": 301,
+  "2026-12-06": 289,
+  "2026-12-07": 58,
+  "2026-12-08": 56,
+  "2026-12-09": 61,
+  "2026-12-10": 13
  },
- "film_count": 169,
+ "film_count": 174,
  "films": [
   {
    "title": "10s Across the Borders",
@@ -73,7 +73,9 @@
    "duration": 90,
    "languages": [],
    "description": "Vijf camera's en vijf verhalen over het Palestijnse verzet tegen Israël.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-04",
@@ -81,8 +83,34 @@
      "weekday": "Fri",
      "venue": "Filmhuis Cavia",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": null
+    }
+   ]
+  },
+  {
+   "title": "A Fox Under a Pink Moon",
+   "slug": "a-fox-under-a-pink-moon",
+   "year": 2025,
+   "directors": [
+    "Mehrdad Oskouei"
+   ],
+   "cast": [],
+   "duration": 76,
+   "languages": [],
+   "description": "Zestienjarige Soraya is een eigenzinnige Afghaanse beeldhouwer en tekenaar die al jaren probeert Iran te ontvluchten om bij haar moeder in Oostenrijk te kunnen zijn.",
+   "tags": [],
+   "screenings": [
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 21:00",
+     "weekday": "Sun",
+     "venue": "Kriterion",
+     "subtitles": [],
+     "tags": [],
+     "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1330005"
     }
    ]
   },
@@ -204,6 +232,15 @@
     },
     {
      "cinema_day": "2026-12-06",
+     "start": "2026-12-06 13:15",
+     "weekday": "Sun",
+     "venue": "Cinema De Vlugt",
+     "subtitles": [],
+     "tags": [],
+     "tickets": "https://tickets.cinemadevlugt.nl/cinemadevlugt/nl/flow_configs/tickets/steps/start/show/1332518"
+    },
+    {
+     "cinema_day": "2026-12-06",
      "start": "2026-12-06 14:15",
      "weekday": "Sun",
      "venue": "Rialto De Pijp",
@@ -241,15 +278,6 @@
      ],
      "tags": [],
      "tickets": "https://tickets.ketelhuis.nl/ketelhuis/nl/flow_configs/webshop/steps/start/show/1332366"
-    },
-    {
-     "cinema_day": "2026-12-06",
-     "start": "2026-12-06 17:30",
-     "weekday": "Sun",
-     "venue": "Cinema De Vlugt",
-     "subtitles": [],
-     "tags": [],
-     "tickets": "https://tickets.cinemadevlugt.nl/cinemadevlugt/nl/flow_configs/tickets/steps/start/show/1332518"
     },
     {
      "cinema_day": "2026-12-06",
@@ -435,7 +463,9 @@
     "en"
    ],
    "description": "Semiautobiografische muziekfilm van regisseur en choreograaf Bob Fosse.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -443,7 +473,9 @@
      "weekday": "Sun",
      "venue": "De Uitkijk",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1322751"
     }
    ]
@@ -472,7 +504,7 @@
      "weekday": "Sat",
      "venue": "Eye",
      "subtitles": [
-      "nl"
+      "en"
      ],
      "tags": [],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1331310"
@@ -492,7 +524,7 @@
    "languages": [
     "nl"
    ],
-   "description": "Het langverwachte vervolg op publiekslieveling Amsterdam Wildlife. Ontdek hoeveel bijzondere dieren er in Amsterdam leven en ga mee op pad in de nacht.",
+   "description": "Het langverwachte vervolg op publiekslieveling Amsterdam Wildlife, waar de bijzondere dieren in Amsterdam weer in de spotlight staan.",
    "tags": [],
    "screenings": [
     {
@@ -585,9 +617,7 @@
     "en"
    ],
    "description": "Binnen de muren van een wrede Britse jeugdgevangenis worstelt Troy om zijn weg te vinden in een wereld van geweld en machtsverhoudingen.",
-   "tags": [
-    "special"
-   ],
+   "tags": [],
    "screenings": [
     {
      "cinema_day": "2026-12-04",
@@ -595,9 +625,7 @@
      "weekday": "Fri",
      "venue": "LAB111",
      "subtitles": [],
-     "tags": [
-      "special"
-     ],
+     "tags": [],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1326142"
     }
    ]
@@ -694,7 +722,9 @@
     "en"
    ],
    "description": "Een beginnende astronoom denkt alleen nog maar aan de ruimte. Wanneer die diens droomstage krijgt, blijkt de ruimte nep te zijn. Wat nu?",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-05",
@@ -702,7 +732,9 @@
      "weekday": "Sat",
      "venue": "Filmhuis Cavia",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": null
     },
     {
@@ -711,7 +743,9 @@
      "weekday": "Sun",
      "venue": "Filmhuis Cavia",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": null
     }
    ]
@@ -842,6 +876,17 @@
     },
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 13:30",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e0262f51-54ea-465b-2c58-08df497b8b81-behemoth?showId=77acd43b-7a12-433f-93bd-b28386e1be73"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 14:00",
      "weekday": "Sat",
      "venue": "FC Hyena",
@@ -910,6 +955,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets.fchyena.nl/fchyena/nl/flow_configs/fchy_1s/steps/start/show/1332524"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 19:00",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e0262f51-54ea-465b-2c58-08df497b8b81-behemoth?showId=b704d60c-51d1-4f9a-96c6-9343bab093b6"
     },
     {
      "cinema_day": "2026-12-05",
@@ -1019,6 +1075,17 @@
     },
     {
      "cinema_day": "2026-12-06",
+     "start": "2026-12-06 18:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e0262f51-54ea-465b-2c58-08df497b8b81-behemoth?showId=bb1f44d4-7aa9-4660-94d8-bece29c7acd6"
+    },
+    {
+     "cinema_day": "2026-12-06",
      "start": "2026-12-06 21:00",
      "weekday": "Sun",
      "venue": "Het Ketelhuis",
@@ -1062,6 +1129,17 @@
      "tickets": "https://filmhallen.nl/tickets/209751"
     },
     {
+     "cinema_day": "2026-12-07",
+     "start": "2026-12-07 18:45",
+     "weekday": "Mon",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e0262f51-54ea-465b-2c58-08df497b8b81-behemoth?showId=e30e9b43-3998-499c-ac53-73161b27fdb9"
+    },
+    {
      "cinema_day": "2026-12-08",
      "start": "2026-12-08 18:30",
      "weekday": "Tue",
@@ -1082,6 +1160,17 @@
      ],
      "tags": [],
      "tickets": "https://filmhallen.nl/tickets/209752"
+    },
+    {
+     "cinema_day": "2026-12-08",
+     "start": "2026-12-08 18:40",
+     "weekday": "Tue",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e0262f51-54ea-465b-2c58-08df497b8b81-behemoth?showId=92822456-adf8-4bfa-bec4-5e8a20fa825d"
     },
     {
      "cinema_day": "2026-12-08",
@@ -1113,6 +1202,17 @@
      ],
      "tags": [],
      "tickets": "https://filmhallen.nl/tickets/209753"
+    },
+    {
+     "cinema_day": "2026-12-09",
+     "start": "2026-12-09 18:45",
+     "weekday": "Wed",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e0262f51-54ea-465b-2c58-08df497b8b81-behemoth?showId=9306d094-49ba-432b-8661-67687029fd38"
     },
     {
      "cinema_day": "2026-12-09",
@@ -1274,6 +1374,45 @@
       "classic"
      ],
      "tickets": "https://kassa.studio-k.nu/#/checkout/9d2bd5a3-addc-41e9-be2a-c364f0a64949"
+    }
+   ]
+  },
+  {
+   "title": "Clayface",
+   "slug": "clayface",
+   "year": 2026,
+   "directors": [
+    "James Watkins"
+   ],
+   "cast": [],
+   "duration": 0,
+   "languages": [
+    "en"
+   ],
+   "description": "Horror-thriller van James Watkins (Speak No Evil) over een Hollywoodster die verminkt raakt en wraakt neemt op iedereen die 'm heeft afgedankt.",
+   "tags": [],
+   "screenings": [
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 21:35",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/d6572186-f233-4a4c-666a-08df26d43136-clayface?showId=729172a3-78c9-4a51-b491-01903f0e5b37"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 21:25",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/d6572186-f233-4a4c-666a-08df26d43136-clayface?showId=f04120e3-7d3c-471f-9e34-59805ec0a97d"
     }
    ]
   },
@@ -1560,6 +1699,17 @@
      ],
      "tags": [],
      "tickets": "https://tickets.ketelhuis.nl/ketelhuis/nl/flow_configs/webshop/steps/start/show/1332341"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 11:00",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/610a89ad-0984-4839-7620-08df38ce25bf-clubkid?showId=f05bdb2d-2070-4356-9c30-1a8ba9f3419d"
     },
     {
      "cinema_day": "2026-12-05",
@@ -1897,6 +2047,17 @@
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1330862"
     },
     {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 21:40",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/610a89ad-0984-4839-7620-08df38ce25bf-clubkid?showId=11d7dfcc-e77a-4125-92ca-668b3099dec8"
+    },
+    {
      "cinema_day": "2026-12-07",
      "start": "2026-12-07 18:15",
      "weekday": "Mon",
@@ -1946,6 +2107,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://kassa.studio-k.nu/#/checkout/21821954-4360-4fc4-b9f4-49c3b4717657"
+    },
+    {
+     "cinema_day": "2026-12-07",
+     "start": "2026-12-07 18:45",
+     "weekday": "Mon",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/610a89ad-0984-4839-7620-08df38ce25bf-clubkid?showId=3dcdc834-c061-494a-9aad-38091eb153e9"
     },
     {
      "cinema_day": "2026-12-08",
@@ -2093,6 +2265,38 @@
    ]
   },
   {
+   "title": "Colony",
+   "slug": "colony",
+   "year": 2026,
+   "directors": [
+    "Yeon Sang-ho"
+   ],
+   "cast": [
+    "Jun Ji-hyun",
+    "Koo Kyo-hwan",
+    "Ji Chang-wook"
+   ],
+   "duration": 122,
+   "languages": [
+    "ko"
+   ],
+   "description": "Actie-horror van de makers van Train to Busan, over een gruwelijke virusuitbraak tijdens een biotech-conferentie.",
+   "tags": [],
+   "screenings": [
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 21:30",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "en"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/91992c0e-d85c-4811-0fa4-08df428c54a0-colonyenglishsubtitles?showId=ed4030b7-174d-40d7-913c-c320d3d240fa"
+    }
+   ]
+  },
+  {
    "title": "Coward",
    "slug": "coward",
    "year": 2026,
@@ -2137,7 +2341,9 @@
     "en"
    ],
    "description": "Een unieke samenwerking tussen het Franse muziekduo Daft Punk, het Japanse Toei Animation en manga- en anime-maker Leiji Matsumoto.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-05",
@@ -2145,8 +2351,40 @@
      "weekday": "Sat",
      "venue": "De Uitkijk",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1321270"
+    }
+   ]
+  },
+  {
+   "title": "Dagen met Blue + I Don’t Want to Be Just a Memory",
+   "slug": "i-dont-want-to-be-just-a-memory",
+   "year": 2026,
+   "directors": [],
+   "cast": [],
+   "duration": 70,
+   "languages": [
+    "en"
+   ],
+   "description": "Twee films over queer identiteit, verbinding, ontheemding en verlies.",
+   "tags": [
+    "special"
+   ],
+   "screenings": [
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 17:00",
+     "weekday": "Sat",
+     "venue": "LAB111",
+     "subtitles": [
+      "en"
+     ],
+     "tags": [
+      "special"
+     ],
+     "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1325063"
     }
    ]
   },
@@ -2163,7 +2401,9 @@
     "en"
    ],
    "description": "Een cyborg met een gespleten persoonlijkheid en een fluïde gender vliegt door de tijd om zijn/haar 'zelven' te verzamelen, in een strijd tegen een familie die bezeten is van haar stamboom.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -2171,7 +2411,9 @@
      "weekday": "Sun",
      "venue": "Filmhuis Cavia",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": null
     }
    ]
@@ -2197,12 +2439,34 @@
    "screenings": [
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 10:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/3b1b5b23-250f-4805-4082-08df06a96530-degaullelibert?showId=8f297fce-5a13-4643-b93b-29bf01ed16a0"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 14:45",
      "weekday": "Sat",
      "venue": "Cinecenter",
      "subtitles": [],
      "tags": [],
      "tickets": "https://kassa.cinecenter.nl/#/checkout/b2f438ab-db24-437e-aef9-0bdc55d3cf62"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 10:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/3b1b5b23-250f-4805-4082-08df06a96530-degaullelibert?showId=5df5a079-5ba0-4e8b-83f6-6d799d32d389"
     }
    ]
   },
@@ -2411,7 +2675,9 @@
    "duration": 240,
    "languages": [],
    "description": "Documentaire over Nava Durgā, een eeuwenoude hindoeïstische traditie in Nepal waarbij de dansers en muzikanten worden gezien als menselijke goddelijke incarnaties.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -2419,7 +2685,9 @@
      "weekday": "Sun",
      "venue": "Ventilator Cinema – OT301",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": null
     }
    ]
@@ -2545,9 +2813,7 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1330125"
     },
     {
@@ -2558,9 +2824,7 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1328845"
     },
     {
@@ -2626,6 +2890,17 @@
     },
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 16:15",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/9f9ce903-6a5d-46b3-3334-08df35c690c2-donniedarko?showId=ca861833-ae62-430b-a022-aa38a64e19c5"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 18:25",
      "weekday": "Sat",
      "venue": "LAB111",
@@ -2656,9 +2931,7 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1331605"
     },
     {
@@ -2693,9 +2966,7 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1331620"
     },
     {
@@ -3226,17 +3497,6 @@
      "cinema_day": "2026-12-04",
      "start": "2026-12-04 18:45",
      "weekday": "Fri",
-     "venue": "LAB111",
-     "subtitles": [
-      "en"
-     ],
-     "tags": [],
-     "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1328838"
-    },
-    {
-     "cinema_day": "2026-12-04",
-     "start": "2026-12-04 18:45",
-     "weekday": "Fri",
      "venue": "Filmhallen",
      "subtitles": [
       "nl"
@@ -3290,6 +3550,28 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://kassa.studio-k.nu/#/checkout/26f6be75-52b2-4b33-9939-b2b7968915f7"
+    },
+    {
+     "cinema_day": "2026-12-04",
+     "start": "2026-12-04 19:20",
+     "weekday": "Fri",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=53f1e21c-09fc-4f5b-b3b2-1701c2313c2b"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 10:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=d9439af4-2355-4825-98bb-5eed1d7821d8"
     },
     {
      "cinema_day": "2026-12-05",
@@ -3375,6 +3657,17 @@
     },
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 14:00",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=128ea3e6-59e2-4234-b6bb-959ff53689fa"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 14:10",
      "weekday": "Sat",
      "venue": "Cinecenter",
@@ -3412,6 +3705,17 @@
      ],
      "tags": [],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1330040"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 16:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=615deb55-a93e-4d5e-8f39-8314ff7239d5"
     },
     {
      "cinema_day": "2026-12-05",
@@ -3466,6 +3770,17 @@
     },
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 18:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=b22262b7-e881-4fd6-9622-da10b16fa222"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 18:50",
      "weekday": "Sat",
      "venue": "Cinecenter",
@@ -3506,6 +3821,17 @@
     },
     {
      "cinema_day": "2026-12-06",
+     "start": "2026-12-06 11:00",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=b034f917-bdc8-4e8c-be65-5230b9f06443"
+    },
+    {
+     "cinema_day": "2026-12-06",
      "start": "2026-12-06 11:15",
      "weekday": "Sun",
      "venue": "Eye",
@@ -3543,6 +3869,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets-depijp.rialtofilm.nl/Show/Details/Fatherland-6-Dec-11929500"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 13:30",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=f92864ac-61e7-4095-ad9c-1d85e8d6708e"
     },
     {
      "cinema_day": "2026-12-06",
@@ -3592,6 +3929,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets-silo.rialtofilm.nl/Show/Details/Fatherland-6-Dec-11929630"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 16:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=cb068b36-1f97-4e0c-81ff-403f111c96ab"
     },
     {
      "cinema_day": "2026-12-06",
@@ -3676,6 +4024,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://kassa.studio-k.nu/#/checkout/f4c16c19-a548-46df-a9d8-2c75d6e43a36"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 19:15",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=25853f49-0d5a-4b67-9133-32b51663f96b"
     },
     {
      "cinema_day": "2026-12-06",
@@ -3840,6 +4199,17 @@
      "tickets": "https://kassa.studio-k.nu/#/checkout/c07ae1ce-2148-4704-81a4-84fc0af4991c"
     },
     {
+     "cinema_day": "2026-12-08",
+     "start": "2026-12-08 19:30",
+     "weekday": "Tue",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=157b5525-01b9-4ae9-bf6a-431568bdefdd"
+    },
+    {
      "cinema_day": "2026-12-09",
      "start": "2026-12-09 18:10",
      "weekday": "Wed",
@@ -3847,6 +4217,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://kassa.cinecenter.nl/#/checkout/c02174ab-669f-4fa0-9064-543648f0cd12"
+    },
+    {
+     "cinema_day": "2026-12-09",
+     "start": "2026-12-09 18:30",
+     "weekday": "Wed",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=a92ce724-bbaf-4eac-89b0-822f66460584"
     },
     {
      "cinema_day": "2026-12-09",
@@ -4040,6 +4421,17 @@
      "tickets": "https://filmhallen.nl/tickets/209982"
     },
     {
+     "cinema_day": "2026-12-04",
+     "start": "2026-12-04 19:45",
+     "weekday": "Fri",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f710e7f1-4ff4-4254-c088-08df494a424c-fjord?showId=25de5c87-6b8c-4370-ad9e-720b28d162cd"
+    },
+    {
      "cinema_day": "2026-12-05",
      "start": "2026-12-05 10:45",
      "weekday": "Sat",
@@ -4049,6 +4441,17 @@
      ],
      "tags": [],
      "tickets": "https://tickets.ketelhuis.nl/ketelhuis/nl/flow_configs/webshop/steps/start/show/1332336"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 10:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f710e7f1-4ff4-4254-c088-08df494a424c-fjord?showId=13225847-6cec-4938-b4e0-2a1bc3ecbe5b"
     },
     {
      "cinema_day": "2026-12-05",
@@ -4067,6 +4470,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://kassa.cinecenter.nl/#/checkout/193a7a45-4b80-43f9-a961-c5bceca32dff"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 14:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f710e7f1-4ff4-4254-c088-08df494a424c-fjordenglishsubtitles?showId=cdbacd4b-67e0-45a0-8a2f-43d4fad3e62c"
     },
     {
      "cinema_day": "2026-12-05",
@@ -4207,6 +4621,17 @@
     },
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 19:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f710e7f1-4ff4-4254-c088-08df494a424c-fjord?showId=cba63587-b481-4a87-be44-0dd9fe6d8a4c"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 20:30",
      "weekday": "Sat",
      "venue": "Rialto Silo",
@@ -4286,6 +4711,17 @@
      ],
      "tags": [],
      "tickets": "https://tickets.ketelhuis.nl/ketelhuis/nl/flow_configs/webshop/steps/start/show/1332352"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 10:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f710e7f1-4ff4-4254-c088-08df494a424c-fjord?showId=aca87e59-649b-4c2f-a4a4-2530b7445e9a"
     },
     {
      "cinema_day": "2026-12-06",
@@ -4411,6 +4847,17 @@
     },
     {
      "cinema_day": "2026-12-06",
+     "start": "2026-12-06 16:15",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f710e7f1-4ff4-4254-c088-08df494a424c-fjord?showId=f24a7e68-bced-44e6-b72b-06532f29f796"
+    },
+    {
+     "cinema_day": "2026-12-06",
      "start": "2026-12-06 16:55",
      "weekday": "Sun",
      "venue": "Cinecenter",
@@ -4461,6 +4908,17 @@
      ],
      "tags": [],
      "tickets": "https://filmhallen.nl/tickets/209984"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 18:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f710e7f1-4ff4-4254-c088-08df494a424c-fjord?showId=65dd41a3-709c-4fd8-9c88-860940e30a0d"
     },
     {
      "cinema_day": "2026-12-06",
@@ -4565,6 +5023,17 @@
      "tickets": "https://filmhallen.nl/tickets/209985"
     },
     {
+     "cinema_day": "2026-12-07",
+     "start": "2026-12-07 18:45",
+     "weekday": "Mon",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f710e7f1-4ff4-4254-c088-08df494a424c-fjord?showId=bd36fcc0-f961-463a-a1f8-82b78ded5086"
+    },
+    {
      "cinema_day": "2026-12-08",
      "start": "2026-12-08 18:30",
      "weekday": "Tue",
@@ -4574,6 +5043,17 @@
      ],
      "tags": [],
      "tickets": "https://filmhallen.nl/tickets/209986"
+    },
+    {
+     "cinema_day": "2026-12-08",
+     "start": "2026-12-08 18:45",
+     "weekday": "Tue",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f710e7f1-4ff4-4254-c088-08df494a424c-fjord?showId=4a203908-bf01-419b-a91a-cc9509244fa3"
     },
     {
      "cinema_day": "2026-12-08",
@@ -4638,6 +5118,17 @@
      ],
      "tags": [],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1331629"
+    },
+    {
+     "cinema_day": "2026-12-09",
+     "start": "2026-12-09 18:45",
+     "weekday": "Wed",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f710e7f1-4ff4-4254-c088-08df494a424c-fjordenglishsubtitles?showId=79a99240-0447-417a-bb22-8687dcb0ab2a"
     }
    ]
   },
@@ -4658,10 +5149,7 @@
     "fr"
    ],
    "description": "Een eenzame Franse trucker ontmoet een Poolse collega op de snelweg en probeert zijn strakke ritten te combineren met de liefde.",
-   "tags": [
-    "preview",
-    "special"
-   ],
+   "tags": [],
    "screenings": [
     {
      "cinema_day": "2026-12-01",
@@ -4669,10 +5157,7 @@
      "weekday": "Tue",
      "venue": "Het Ketelhuis",
      "subtitles": [],
-     "tags": [
-      "special",
-      "preview"
-     ],
+     "tags": [],
      "tickets": "https://tickets.ketelhuis.nl/ketelhuis/nl/flow_configs/webshop/steps/start/show/1328133"
     }
    ]
@@ -4800,7 +5285,9 @@
     "en"
    ],
    "description": "Concertfilm, samengesteld uit herontdekte en nooit eerder vertoonde 35mm-opnames van George Michaels optreden in het Palais Omnisports de Paris-Bercy in 1988.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-05",
@@ -4810,8 +5297,21 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://filmhallen.nl/tickets/209926"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 14:00",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/b738b9d0-4887-4fdc-03ea-08df2b8cd94e-georgemichaelthefaithtour?showId=14b7cdb9-2d92-4dad-b64f-80223ae03202"
     },
     {
      "cinema_day": "2026-12-06",
@@ -4821,7 +5321,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://filmhallen.nl/tickets/209927"
     }
    ]
@@ -4885,6 +5387,32 @@
       "classic"
      ],
      "tickets": "https://filmhallen.nl/tickets/198270"
+    }
+   ]
+  },
+  {
+   "title": "Gremlins",
+   "slug": "gremlins",
+   "year": 1984,
+   "directors": [
+    "Joe Dante"
+   ],
+   "cast": [],
+   "duration": 106,
+   "languages": [
+    "en"
+   ],
+   "description": "Kerstklassieker waarin een groep monsterlijke wezentjes op komische wijze gehakt maakt van de feestvreugde.",
+   "tags": [],
+   "screenings": [
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 20:30",
+     "weekday": "Sat",
+     "venue": "Cinema De Vlugt",
+     "subtitles": [],
+     "tags": [],
+     "tickets": "https://tickets.cinemadevlugt.nl/cinemadevlugt/nl/flow_configs/tickets/steps/start/show/1332574"
     }
    ]
   },
@@ -4976,7 +5504,18 @@
     },
     {
      "cinema_day": "2026-12-06",
-     "start": "2026-12-06 19:45",
+     "start": "2026-12-06 17:30",
+     "weekday": "Sun",
+     "venue": "Cinema De Vlugt",
+     "subtitles": [
+      "en"
+     ],
+     "tags": [],
+     "tickets": "https://tickets.cinemadevlugt.nl/cinemadevlugt/nl/flow_configs/tickets/steps/start/show/1332821"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 20:00",
      "weekday": "Sun",
      "venue": "Cinema De Vlugt",
      "subtitles": [
@@ -5107,7 +5646,9 @@
     "nl-NL"
    ],
    "description": "Cinekid- en Gouden Kalf-winnaar naar het boek van Sjoerd Kuyper. 'Ik ben pas zes. Tim, ik heb je mes.'",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -5115,7 +5656,9 @@
      "weekday": "Sun",
      "venue": "Eye",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1321446"
     }
    ]
@@ -5133,7 +5676,7 @@
    "languages": [
     "nl"
    ],
-   "description": "Een awkward tienermeisje ontdekt dat ze over magische krachten beschikt en komt zo terecht in Hexe: een mysterieuze wereld vol heksen.",
+   "description": "Een ongemakkelijk tienermeisje ontdekt dat ze over magische krachten beschikt en komt zo terecht in Hexe: een mysterieuze wereld vol heksen.",
    "tags": [],
    "screenings": [
     {
@@ -5399,7 +5942,7 @@
     "fr",
     "it"
    ],
-   "description": "Het waargebeurde verhaal van de Heizelramp, waarbij in 1985, voor de start van de Europacupfinale in het Brusselse Heizelstadion, 39 mensen om het leven kwamen.",
+   "description": "Het waargebeurde verhaal van de Heizelramp van 1985, waarbij voor de start van de Europacupfinale in het Brusselse Heizelstadion, 39 mensen om het leven kwamen.",
    "tags": [],
    "screenings": [
     {
@@ -5449,30 +5992,30 @@
    ]
   },
   {
-   "title": "I Don’t Want to Be Just a Memory",
-   "slug": "i-dont-want-to-be-just-a-memory",
-   "year": 0,
-   "directors": [],
-   "cast": [],
-   "duration": 0,
-   "languages": [],
-   "description": "",
-   "tags": [
-    "special"
+   "title": "Howling / Humongous! / Interface",
+   "slug": "interface",
+   "year": 2025,
+   "directors": [
+    "Aya Kawazoe"
    ],
+   "cast": [],
+   "duration": 50,
+   "languages": [
+    "ja-JP"
+   ],
+   "description": "Korte films van Aya Kawazoe.",
+   "tags": [],
    "screenings": [
     {
-     "cinema_day": "2026-12-05",
-     "start": "2026-12-05 17:00",
-     "weekday": "Sat",
-     "venue": "LAB111",
+     "cinema_day": "2026-12-04",
+     "start": "2026-12-04 18:00",
+     "weekday": "Fri",
+     "venue": "Cinema The Pulse",
      "subtitles": [
       "en"
      ],
-     "tags": [
-      "special"
-     ],
-     "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1325063"
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/efa7688f-bff2-40ed-6e6e-08d811efc508-howlinghumongousinterfaceshindejimafestival?showId=59522dd0-9ce9-4405-8c78-ea511b348886"
     }
    ]
   },
@@ -5496,6 +6039,17 @@
    "screenings": [
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 16:15",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/8d581fef-866e-4b64-0fa2-08df428c54a0-iplayrocky?showId=dcb65ea8-ab64-405c-8fe1-3714fecfd117"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 21:15",
      "weekday": "Sat",
      "venue": "Filmhallen",
@@ -5507,6 +6061,17 @@
     },
     {
      "cinema_day": "2026-12-06",
+     "start": "2026-12-06 19:00",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/8d581fef-866e-4b64-0fa2-08df428c54a0-iplayrocky?showId=b932c2ec-04b0-4c69-9177-1c613bfdd86f"
+    },
+    {
+     "cinema_day": "2026-12-06",
      "start": "2026-12-06 21:15",
      "weekday": "Sun",
      "venue": "Filmhallen",
@@ -5515,6 +6080,17 @@
      ],
      "tags": [],
      "tickets": "https://filmhallen.nl/tickets/209991"
+    },
+    {
+     "cinema_day": "2026-12-09",
+     "start": "2026-12-09 18:55",
+     "weekday": "Wed",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/8d581fef-866e-4b64-0fa2-08df428c54a0-iplayrocky?showId=90d364d5-5876-47c2-9867-7ac21306fba7"
     }
    ]
   },
@@ -5547,43 +6123,6 @@
      ],
      "tags": [],
      "tickets": "https://griffioen.vu.nl/bestel/7344"
-    }
-   ]
-  },
-  {
-   "title": "IGMF: Special Selection",
-   "slug": "igmf-special-selection",
-   "year": 2026,
-   "directors": [],
-   "cast": [],
-   "duration": 90,
-   "languages": [],
-   "description": "Vijf korte queer films tijdens het International Queer & Migrant Film Festival.",
-   "tags": [
-    "special"
-   ],
-   "screenings": [
-    {
-     "cinema_day": "2026-12-04",
-     "start": "2026-12-04 19:00",
-     "weekday": "Fri",
-     "venue": "LAB111",
-     "subtitles": [],
-     "tags": [
-      "special"
-     ],
-     "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1325058"
-    },
-    {
-     "cinema_day": "2026-12-05",
-     "start": "2026-12-05 13:00",
-     "weekday": "Sat",
-     "venue": "LAB111",
-     "subtitles": [],
-     "tags": [
-      "special"
-     ],
-     "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1325060"
     }
    ]
   },
@@ -5661,44 +6200,14 @@
    ]
   },
   {
-   "title": "Interface",
-   "slug": "interface",
-   "year": 2025,
-   "directors": [
-    "Aya Kawazoe"
-   ],
+   "title": "IQMF: Queer Shorts",
+   "slug": "iqmf-queer-shorts",
+   "year": 2026,
+   "directors": [],
    "cast": [],
-   "duration": 50,
-   "languages": [
-    "ja-JP"
-   ],
-   "description": "Shusaku Aota's realiteit lijkt steeds meer op een (slechte) droom.",
-   "tags": [],
-   "screenings": [
-    {
-     "cinema_day": "2026-12-04",
-     "start": "2026-12-04 18:00",
-     "weekday": "Fri",
-     "venue": "Cinema The Pulse",
-     "subtitles": [
-      "en"
-     ],
-     "tags": [],
-     "tickets": "https://cinemathepulse.com/films/efa7688f-bff2-40ed-6e6e-08d811efc508-howlinghumongousinterfaceshindejimafestival?showId=59522dd0-9ce9-4405-8c78-ea511b348886"
-    }
-   ]
-  },
-  {
-   "title": "IQMF Shorts",
-   "slug": "iqmf-shorts",
-   "year": 2024,
-   "directors": [
-    "Diversen"
-   ],
-   "cast": [],
-   "duration": 85,
+   "duration": 96,
    "languages": [],
-   "description": "Een selectie korte queer films gekozen door het International Queer & Migrant Film Festival Amsterdam.",
+   "description": "Kortjes van het International Queer & Migrant Film Festival.",
    "tags": [
     "special"
    ],
@@ -5734,6 +6243,41 @@
    ]
   },
   {
+   "title": "IQMF: Special Queer Short Selection",
+   "slug": "iqmf-special-queer-short-selection",
+   "year": 2026,
+   "directors": [],
+   "cast": [],
+   "duration": 90,
+   "languages": [],
+   "description": "Vijf korte films tijdens het IQMF, het International Queer & Migrant Film Festival.",
+   "tags": [
+    "special"
+   ],
+   "screenings": [
+    {
+     "cinema_day": "2026-12-04",
+     "start": "2026-12-04 19:00",
+     "weekday": "Fri",
+     "venue": "LAB111",
+     "subtitles": [],
+     "tags": [],
+     "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1325058"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 13:00",
+     "weekday": "Sat",
+     "venue": "LAB111",
+     "subtitles": [],
+     "tags": [
+      "special"
+     ],
+     "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1325060"
+    }
+   ]
+  },
+  {
    "title": "Jeanne Dielman, 23 Quai du Commerce, 1080 Bruxelles",
    "slug": "jeanne-dielman-23",
    "year": 1975,
@@ -5750,7 +6294,9 @@
     "fr"
    ],
    "description": "Het routineuze leven van moeder en sekswerker Jeanne (Delphine Seyrig).",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -5760,7 +6306,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1324917"
     }
    ]
@@ -5861,9 +6409,7 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1329741"
     },
     {
@@ -5911,9 +6457,7 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1317079"
     },
     {
@@ -6118,7 +6662,9 @@
     "fr"
    ],
    "description": "Profetisch gebleken jeugddrama over drie vrienden die dolen door de Parijse banlieues.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -6128,7 +6674,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1331505"
     }
    ]
@@ -6169,32 +6717,6 @@
      ],
      "tags": [],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1328527"
-    }
-   ]
-  },
-  {
-   "title": "La novia",
-   "slug": "la-novia",
-   "year": 2015,
-   "directors": [
-    "Paula Ortiz"
-   ],
-   "cast": [],
-   "duration": 95,
-   "languages": [
-    "es"
-   ],
-   "description": "Zinderende adaptatie van het toneelstuk Bloedbruiloft van Federico García Lorca.",
-   "tags": [],
-   "screenings": [
-    {
-     "cinema_day": "2026-12-04",
-     "start": "2026-12-04 19:00",
-     "weekday": "Fri",
-     "venue": "Melkweg Cinema",
-     "subtitles": [],
-     "tags": [],
-     "tickets": null
     }
    ]
   },
@@ -6371,9 +6893,7 @@
      "subtitles": [
       "en"
      ],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://tickets.ketelhuis.nl/ketelhuis/nl/flow_configs/webshop/steps/start/show/1322617"
     },
     {
@@ -6408,9 +6928,7 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1332421"
     },
     {
@@ -6556,9 +7074,7 @@
      "subtitles": [
       "en"
      ],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1332427"
     },
     {
@@ -6687,7 +7203,9 @@
     "ru"
    ],
    "description": "Man vs. burgemeester (vs wodka).",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -6697,7 +7215,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1331874"
     }
    ]
@@ -6743,7 +7263,9 @@
     "es"
    ],
    "description": "Wanneer haar zoon uit de kast komt, begint moeder Reme aan een strijd voor lhbtiq+-rechten in de jaren 70.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-05",
@@ -6751,7 +7273,9 @@
      "weekday": "Sat",
      "venue": "Filmhuis Cavia",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": null
     }
    ]
@@ -6791,19 +7315,52 @@
   {
    "title": "Lucio",
    "slug": "lucio",
-   "year": null,
-   "directors": [],
+   "year": 2007,
+   "directors": [
+    "Aitor Arregi",
+    "Jose Mari Goenaga"
+   ],
    "cast": [],
-   "duration": null,
+   "duration": 93,
    "languages": [],
-   "description": "",
-   "tags": [],
+   "description": "Een anarchistische feelgood film, over een door anarchisten gewonnen strijd tegen een grote internationale bank.",
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-05",
      "start": "2026-12-05 17:00",
      "weekday": "Sat",
      "venue": "Filmhuis Cavia",
+     "subtitles": [],
+     "tags": [
+      "special"
+     ],
+     "tickets": null
+    }
+   ]
+  },
+  {
+   "title": "Maite Hontelé & La Novia: La Novia (2026) ",
+   "slug": "maite-hontele-la-novia-la-novia-2026",
+   "year": 2026,
+   "directors": [
+    "Maite Hontelé"
+   ],
+   "cast": [],
+   "duration": 30,
+   "languages": [
+    "nl"
+   ],
+   "description": "Documentaire over twee moeders die samen een band vormen, en samenwerken met artiesten als Bad Bunny.",
+   "tags": [],
+   "screenings": [
+    {
+     "cinema_day": "2026-12-04",
+     "start": "2026-12-04 19:00",
+     "weekday": "Fri",
+     "venue": "Melkweg Cinema",
      "subtitles": [],
      "tags": [],
      "tickets": null
@@ -7172,6 +7729,17 @@
      "tickets": "https://tickets-depijp.rialtofilm.nl/Show/Details/Minotaur-4-Dec-11929510"
     },
     {
+     "cinema_day": "2026-12-04",
+     "start": "2026-12-04 18:30",
+     "weekday": "Fri",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/d78f35ed-95bb-495a-d01d-08df35e454b6-minotaur?showId=e298f505-7ac1-4528-96cc-a522fc2a4709"
+    },
+    {
      "cinema_day": "2026-12-05",
      "start": "2026-12-05 10:15",
      "weekday": "Sat",
@@ -7181,6 +7749,17 @@
      ],
      "tags": [],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1330773"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 10:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/d78f35ed-95bb-495a-d01d-08df35e454b6-minotaur?showId=da64803b-5166-4ea1-b5a2-4066c48779d6"
     },
     {
      "cinema_day": "2026-12-05",
@@ -7284,6 +7863,17 @@
     },
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 15:55",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "en"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/d78f35ed-95bb-495a-d01d-08df35e454b6-minotaurenglishsubtitles?showId=7dddfafe-6b57-4380-8afe-f6878b5690ff"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 16:00",
      "weekday": "Sat",
      "venue": "The Movies",
@@ -7312,6 +7902,17 @@
      ],
      "tags": [],
      "tickets": "https://griffioen.vu.nl/bestel/7570"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 18:50",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/d78f35ed-95bb-495a-d01d-08df35e454b6-minotaur?showId=8944a65b-dad2-4321-9422-711a45b05176"
     },
     {
      "cinema_day": "2026-12-05",
@@ -7512,6 +8113,17 @@
     },
     {
      "cinema_day": "2026-12-06",
+     "start": "2026-12-06 15:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/d78f35ed-95bb-495a-d01d-08df35e454b6-minotaur?showId=2d786bde-0c97-43fc-8c07-2245d41d4b16"
+    },
+    {
+     "cinema_day": "2026-12-06",
      "start": "2026-12-06 16:00",
      "weekday": "Sun",
      "venue": "The Movies",
@@ -7551,6 +8163,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets-silo.rialtofilm.nl/Show/Details/Minotaur-6-Dec-11929635"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 18:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/d78f35ed-95bb-495a-d01d-08df35e454b6-minotaur?showId=8391af70-29f0-4f07-a076-d3628d726767"
     },
     {
      "cinema_day": "2026-12-06",
@@ -7637,6 +8260,17 @@
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1320152"
     },
     {
+     "cinema_day": "2026-12-07",
+     "start": "2026-12-07 18:45",
+     "weekday": "Mon",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/d78f35ed-95bb-495a-d01d-08df35e454b6-minotaur?showId=35622474-5632-4e79-bb81-ec0d7b19bd3c"
+    },
+    {
      "cinema_day": "2026-12-08",
      "start": "2026-12-08 18:00",
      "weekday": "Tue",
@@ -7690,6 +8324,17 @@
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1331351"
     },
     {
+     "cinema_day": "2026-12-08",
+     "start": "2026-12-08 18:45",
+     "weekday": "Tue",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/d78f35ed-95bb-495a-d01d-08df35e454b6-minotaur?showId=9d8d3456-6c85-4f6c-942b-05fd2df771fd"
+    },
+    {
      "cinema_day": "2026-12-09",
      "start": "2026-12-09 18:00",
      "weekday": "Wed",
@@ -7697,6 +8342,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://kassa.cinecenter.nl/#/checkout/ac14164f-5361-446a-89a0-e0edfed1d932"
+    },
+    {
+     "cinema_day": "2026-12-09",
+     "start": "2026-12-09 18:45",
+     "weekday": "Wed",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/d78f35ed-95bb-495a-d01d-08df35e454b6-minotaur?showId=c987a61c-03c7-45ea-839a-bae9ad5108c3"
     },
     {
      "cinema_day": "2026-12-09",
@@ -7708,6 +8364,17 @@
      ],
      "tags": [],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1332595"
+    },
+    {
+     "cinema_day": "2026-12-10",
+     "start": "2026-12-10 18:15",
+     "weekday": "Thu",
+     "venue": "Eye",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1332767"
     },
     {
      "cinema_day": "2026-12-10",
@@ -7733,9 +8400,7 @@
     "de"
    ],
    "description": "Weduwnaar Sepp en weduwe Paula ontmoeten elkaar op de grens tussen Oostenrijk en Tsjechië, vlak na de val van het IJzeren Gordijn.",
-   "tags": [
-    "classic"
-   ],
+   "tags": [],
    "screenings": [
     {
      "cinema_day": "2026-12-02",
@@ -7745,9 +8410,7 @@
      "subtitles": [
       "en"
      ],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1305349"
     }
    ]
@@ -7797,7 +8460,9 @@
     "en"
    ],
    "description": "Een met prijzen overladen coming of age-film in drie delen, over het leven van een homoseksuele jongen uit de achterbuurten van Miami.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-09",
@@ -7807,7 +8472,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1321376"
     }
    ]
@@ -7940,6 +8607,15 @@
    "tags": [],
    "screenings": [
     {
+     "cinema_day": "2026-12-04",
+     "start": "2026-12-04 19:05",
+     "weekday": "Fri",
+     "venue": "LAB111",
+     "subtitles": [],
+     "tags": [],
+     "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1332796"
+    },
+    {
      "cinema_day": "2026-12-05",
      "start": "2026-12-05 16:20",
      "weekday": "Sat",
@@ -8051,6 +8727,17 @@
      "tickets": "https://cinemathepulse.com/films/37d672e0-0f2f-417d-b035-08df46f47cf6-naginotes?showId=146d351a-2d6f-4185-b3e2-909196c0df3d"
     },
     {
+     "cinema_day": "2026-12-04",
+     "start": "2026-12-04 18:30",
+     "weekday": "Fri",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/37d672e0-0f2f-417d-b035-08df46f47cf6-naginotes?showId=a4f9415f-d246-4150-bec1-9ea654320ade"
+    },
+    {
      "cinema_day": "2026-12-05",
      "start": "2026-12-05 11:50",
      "weekday": "Sat",
@@ -8078,6 +8765,28 @@
      "tickets": "https://tickets-depijp.rialtofilm.nl/Show/Details/Nagi-Notes-5-Dec-11929528"
     },
     {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 20:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/37d672e0-0f2f-417d-b035-08df46f47cf6-naginotes?showId=d62f8649-1a6d-4b73-9400-78cca484cd54"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 13:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/37d672e0-0f2f-417d-b035-08df46f47cf6-naginotes?showId=11d1138b-e77d-4d77-ba4f-24e8e651adcc"
+    },
+    {
      "cinema_day": "2026-12-06",
      "start": "2026-12-06 18:00",
      "weekday": "Sun",
@@ -8103,6 +8812,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets.fchyena.nl/fchyena/nl/flow_configs/fchy_1s/steps/start/show/1331900"
+    },
+    {
+     "cinema_day": "2026-12-07",
+     "start": "2026-12-07 19:00",
+     "weekday": "Mon",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/37d672e0-0f2f-417d-b035-08df46f47cf6-naginotes?showId=85067fd0-d251-4c05-8e08-caae92ce695d"
     },
     {
      "cinema_day": "2026-12-08",
@@ -8259,7 +8979,7 @@
      "weekday": "Sat",
      "venue": "Rialto VU Griffioen",
      "subtitles": [
-      "nl"
+      "en"
      ],
      "tags": [],
      "tickets": "https://griffioen.vu.nl/bestel/7597"
@@ -8308,17 +9028,6 @@
     },
     {
      "cinema_day": "2026-12-06",
-     "start": "2026-12-06 13:15",
-     "weekday": "Sun",
-     "venue": "Cinema De Vlugt",
-     "subtitles": [
-      "nl"
-     ],
-     "tags": [],
-     "tickets": "https://tickets.cinemadevlugt.nl/cinemadevlugt/nl/flow_configs/tickets/steps/start/show/1331696"
-    },
-    {
-     "cinema_day": "2026-12-06",
      "start": "2026-12-06 14:00",
      "weekday": "Sun",
      "venue": "Rialto VU Griffioen",
@@ -8351,12 +9060,14 @@
   {
    "title": "New Dawn Fades",
    "slug": "new-dawn-fades",
-   "year": null,
+   "year": 2026,
    "directors": [],
    "cast": [],
-   "duration": null,
-   "languages": [],
-   "description": "",
+   "duration": 130,
+   "languages": [
+    "tr"
+   ],
+   "description": "Fictiedebuut van Gürcan Keltek waarin de grenzen tussen de fysieke werkelijkheid en spirituele transcendentie langzaam vervagen voor de aan bed gebonden Akın.",
    "tags": [],
    "screenings": [
     {
@@ -8370,7 +9081,7 @@
     },
     {
      "cinema_day": "2026-12-06",
-     "start": "2026-12-06 17:00",
+     "start": "2026-12-06 16:45",
      "weekday": "Sun",
      "venue": "De Balie",
      "subtitles": [],
@@ -8382,12 +9093,14 @@
   {
    "title": "Nostalgia for the Light",
    "slug": "nostalgia-for-the-light",
-   "year": null,
-   "directors": [],
+   "year": 2010,
+   "directors": [
+    "Patricio Guzmán"
+   ],
    "cast": [],
-   "duration": null,
+   "duration": 90,
    "languages": [],
-   "description": "",
+   "description": "De donkere Atacama-woestijn in Chili is een hemel - vol heldere sterren - op aarde, maar is ook een begraafplaats voor 'verdwenen' tegenstanders van het Chileense regime.",
    "tags": [],
    "screenings": [
     {
@@ -8404,15 +9117,17 @@
   {
    "title": "Nothing But a Man",
    "slug": "nothing-but-a-man",
-   "year": null,
-   "directors": [],
-   "cast": [],
-   "duration": null,
-   "languages": [],
-   "description": "",
-   "tags": [
-    "classic"
+   "year": 1964,
+   "directors": [
+    "Michael Roemer"
    ],
+   "cast": [],
+   "duration": 95,
+   "languages": [
+    "nl"
+   ],
+   "description": "Authentiek portret van een spoorwegarbeider die dagelijks te maken krijgt met discriminatie en economische onzekerheid.",
+   "tags": [],
    "screenings": [
     {
      "cinema_day": "2026-12-05",
@@ -8420,9 +9135,7 @@
      "weekday": "Sat",
      "venue": "Eye",
      "subtitles": [],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1322561"
     },
     {
@@ -8579,6 +9292,17 @@
     },
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 20:30",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/1a8c1a49-7006-4230-d01f-08df35e454b6-papertiger?showId=540d0304-809c-410e-b63e-d76ed676d2fa"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 20:45",
      "weekday": "Sat",
      "venue": "Rialto VU Griffioen",
@@ -8668,6 +9392,17 @@
     },
     {
      "cinema_day": "2026-12-06",
+     "start": "2026-12-06 16:30",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/1a8c1a49-7006-4230-d01f-08df35e454b6-papertiger?showId=10bc6fea-c7ac-4425-a1e0-bc5c58ab2f95"
+    },
+    {
+     "cinema_day": "2026-12-06",
      "start": "2026-12-06 18:20",
      "weekday": "Sun",
      "venue": "FC Hyena",
@@ -8703,6 +9438,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets-silo.rialtofilm.nl/Show/Details/Paper-Tiger-7-Dec-11929706"
+    },
+    {
+     "cinema_day": "2026-12-07",
+     "start": "2026-12-07 19:00",
+     "weekday": "Mon",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/1a8c1a49-7006-4230-d01f-08df35e454b6-papertiger?showId=73ad9d63-22ec-49a0-8141-032a3bf3ace3"
     }
    ]
   },
@@ -8979,6 +9725,17 @@
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1331623"
     },
     {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 21:35",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e721b991-f0d9-4462-daaf-08df2dc1b370-primetime?showId=246d1bbc-8c3a-4025-8e2d-603bb88f04c3"
+    },
+    {
      "cinema_day": "2026-12-06",
      "start": "2026-12-06 11:15",
      "weekday": "Sun",
@@ -9043,9 +9800,7 @@
      "subtitles": [
       "en"
      ],
-     "tags": [
-      "special"
-     ],
+     "tags": [],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1325056"
     },
     {
@@ -9238,13 +9993,15 @@
   {
    "title": "Reel Dykes #1 The Activist Screening",
    "slug": "reel-dykes-1-the-activist-screening",
-   "year": null,
+   "year": 2026,
    "directors": [],
    "cast": [],
-   "duration": null,
+   "duration": 0,
    "languages": [],
-   "description": "",
-   "tags": [],
+   "description": "Drie films over feministische kraakbewegingen.",
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-07",
@@ -9252,7 +10009,9 @@
      "weekday": "Mon",
      "venue": "Filmhuis Cavia",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": null
     }
    ]
@@ -9328,7 +10087,9 @@
     "en"
    ],
    "description": "De grote boksfilm uit 1976, geregisseerd door John G. Avildsen (The Karate Kid) en geschreven door Sylvester Stallone.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-03",
@@ -9338,7 +10099,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1328988"
     }
    ]
@@ -9381,7 +10144,9 @@
      "weekday": "Sun",
      "venue": "Cinema Amstelveen",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://apps.ticketmatic.com/widgets/schouwburg_amstelveen/addtickets?event=955904215894"
     }
    ]
@@ -10167,6 +10932,17 @@
     },
     {
      "cinema_day": "2026-12-06",
+     "start": "2026-12-06 11:00",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e48d99c6-7462-4487-ade0-08df16f4a87b-thecycleoflove?showId=40dcd71f-857b-4356-a640-58b27553a86f"
+    },
+    {
+     "cinema_day": "2026-12-06",
      "start": "2026-12-06 13:30",
      "weekday": "Sun",
      "venue": "Filmhallen",
@@ -10280,7 +11056,9 @@
     "en-GB"
    ],
    "description": "Een muzikale komedie van Jesse Eisenberg (A Real Pain) met Julianne Moore als toneel-ster in de dop.",
-   "tags": [],
+   "tags": [
+    "preview"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -10288,8 +11066,32 @@
      "weekday": "Sun",
      "venue": "FC Hyena",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "preview"
+     ],
      "tickets": "https://tickets.fchyena.nl/fchyena/nl/flow_configs/fchy_1s/steps/start/show/1331372"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 16:15",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/ec2937b6-d891-4c72-b037-08df46f47cf6-thedebutvoorpremire?showId=5d07443e-5ebd-4337-ba11-4707fcf90944"
+    },
+    {
+     "cinema_day": "2026-12-09",
+     "start": "2026-12-09 18:45",
+     "weekday": "Wed",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/ec2937b6-d891-4c72-b037-08df46f47cf6-thedebutvoorpremire?showId=7ff6ea87-bd96-41ab-b484-90d5868a6fde"
     },
     {
      "cinema_day": "2026-12-10",
@@ -10321,7 +11123,9 @@
     "en"
    ],
    "description": "Een profetisch epos over een 17e-eeuwse priester, die ervan wordt beschuldigd nonnen te hebben betoverd.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-03",
@@ -10331,7 +11135,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1331358"
     },
     {
@@ -10342,19 +11148,21 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1331359"
     },
     {
-     "cinema_day": "2026-12-05",
-     "start": "2026-12-05 21:00",
-     "weekday": "Sat",
-     "venue": "Eye",
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 21:30",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
      "subtitles": [
       "nl"
      ],
      "tags": [],
-     "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1331360"
+     "tickets": "https://cinemathepulse.com/films/d94d9eed-47c3-4adf-d0a9-08df3e4aa46d-thedevils?showId=cb2a76e4-2e18-4116-8f94-8baff8ec8ec1"
     }
    ]
   },
@@ -10615,7 +11423,7 @@
    "languages": [
     "en"
    ],
-   "description": "Dé film van Peter Jackson, gebaseerd op het boek van J.R.R. Tolkien.",
+   "description": "De legendarische avonturenfilm van Peter Jackson, naar de boeken van J.R.R. Tolkien.",
    "tags": [
     "classic"
    ],
@@ -10845,6 +11653,17 @@
     },
     {
      "cinema_day": "2026-12-04",
+     "start": "2026-12-04 18:45",
+     "weekday": "Fri",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f4b53691-7c2f-420f-3332-08df35c690c2-theonlylivingpickpocketinnewyork?showId=faee2f1e-9554-41bd-af17-b81372a1d32b"
+    },
+    {
+     "cinema_day": "2026-12-04",
      "start": "2026-12-04 19:00",
      "weekday": "Fri",
      "venue": "Filmhallen",
@@ -10873,6 +11692,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets.fchyena.nl/fchyena/nl/flow_configs/fchy_1s/steps/start/show/1332454"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 12:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f4b53691-7c2f-420f-3332-08df35c690c2-theonlylivingpickpocketinnewyork?showId=1c10e3f1-31bb-4890-a155-6f756855b5de"
     },
     {
      "cinema_day": "2026-12-05",
@@ -10936,6 +11766,17 @@
     },
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 18:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f4b53691-7c2f-420f-3332-08df35c690c2-theonlylivingpickpocketinnewyork?showId=3707b36b-6b3d-4bb1-9ef3-4a7d3b652298"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 19:00",
      "weekday": "Sat",
      "venue": "The Movies",
@@ -10996,6 +11837,17 @@
     },
     {
      "cinema_day": "2026-12-06",
+     "start": "2026-12-06 16:30",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f4b53691-7c2f-420f-3332-08df35c690c2-theonlylivingpickpocketinnewyork?showId=a4af4273-ac44-4465-981c-a46c499d8110"
+    },
+    {
+     "cinema_day": "2026-12-06",
      "start": "2026-12-06 16:45",
      "weekday": "Sun",
      "venue": "Filmhallen",
@@ -11037,6 +11889,17 @@
      ],
      "tags": [],
      "tickets": "https://filmhallen.nl/tickets/209889"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 21:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f4b53691-7c2f-420f-3332-08df35c690c2-theonlylivingpickpocketinnewyork?showId=8cd5e21c-fc9d-4afd-ab88-32eb2970e56d"
     },
     {
      "cinema_day": "2026-12-07",
@@ -11229,7 +12092,9 @@
     "ru"
    ],
    "description": "Een mysterieuze reis, met prachtig camerawerk en hypnotiserende soundtrack.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -11239,7 +12104,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1331140"
     },
     {
@@ -11250,7 +12117,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1327016"
     }
    ]
@@ -11307,7 +12176,9 @@
     "en"
    ],
    "description": "De roemruchte seventies-horror met kettingzaag en mensenhuidmasker.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -11317,7 +12188,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://griffioen.vu.nl/bestel/7543"
     }
    ]
@@ -11339,7 +12212,9 @@
     "en"
    ],
    "description": "Het magnum opus van Terrence Malick (The Thin Red Line). Met Brad Pitt, Jessica Chastain, dino's en de geboorte van het universum.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -11349,7 +12224,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1331138"
     }
    ]
@@ -11702,7 +12579,9 @@
     "en"
    ],
    "description": "Een smerig, klassiek en tegen het plafond stuiterend portret van vijf verslaafden in Edinborough.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-05",
@@ -11712,7 +12591,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1331519"
     }
    ]
@@ -11804,7 +12685,9 @@
     "th"
    ],
    "description": "Wanneer zijn nieren het begeven, besluit oom Boonmee zijn laatste dagen door te brengen op het platteland, omringd door zijn geliefden.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-08",
@@ -11814,7 +12697,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1330883"
     }
    ]
@@ -11858,7 +12743,9 @@
     "ru"
    ],
    "description": "Zwitserland. 19e eeuw. De jonge Josephine werkt in een horlogefabriek en raakt betrokken bij een anarchistische beweging.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-05",
@@ -11866,7 +12753,9 @@
      "weekday": "Sat",
      "venue": "Filmhuis Cavia",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": null
     },
     {
@@ -11875,7 +12764,9 @@
      "weekday": "Sun",
      "venue": "Filmhuis Cavia",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": null
     }
    ]
@@ -11889,7 +12780,9 @@
    "duration": 0,
    "languages": [],
    "description": "Korte film over mannelijke kwetsbaarheid en vaderschap.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-08",
@@ -11899,7 +12792,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1326911"
     }
    ]
@@ -11948,7 +12843,9 @@
    "duration": 140,
    "languages": [],
    "description": "Een race tegen de klok, 's nachts in de straten van Berlijn. Gedraaid als één eindeloos spannende take.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-03",
@@ -11958,7 +12855,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1328442"
     }
    ]
@@ -11981,7 +12880,9 @@
     "fr"
    ],
    "description": "Van schrijver-regisseur Jean-Pierre Jeunet (Amélie) met Leïla Bekhti, Matthias Schoenaerts en Melvil Poupaud in de Bourgogne.",
-   "tags": [],
+   "tags": [
+    "preview"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-06",
@@ -11991,7 +12892,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "preview"
+     ],
      "tickets": "https://kassa.cinecenter.nl/#/checkout/26788c05-6f54-4308-9785-6e9aab0e7148"
     }
    ]
@@ -12017,6 +12920,37 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1324835"
+    }
+   ]
+  },
+  {
+   "title": "Wen er maar aan",
+   "slug": "wen-er-maar-aan",
+   "year": 2026,
+   "directors": [
+    "Albert-Jan van Rees"
+   ],
+   "cast": [
+    "Maike Meijer",
+    "Bas Hoeflaak",
+    "Bianca Krijgsman",
+    "Hadewych Minis"
+   ],
+   "duration": 104,
+   "languages": [
+    "nl"
+   ],
+   "description": "Naar Maike Meijers gelijknamige bestseller over de menopauze en al haar beruchte stigma's.",
+   "tags": [],
+   "screenings": [
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 11:00",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/a27fb95b-f777-48b3-5f62-08df1e57c0fb-wenermaaraan?showId=45cfb22c-5245-458a-bd1c-bf84adb7d11c"
     }
    ]
   },
@@ -12410,6 +13344,17 @@
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1331590"
     },
     {
+     "cinema_day": "2026-12-04",
+     "start": "2026-12-04 19:20",
+     "weekday": "Fri",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/9bbe06d9-c190-4f6d-2b5f-08df31ec8724-wildhorsenine?showId=cc8b0674-bfa0-45c6-b6ae-abe59ba0e8e7"
+    },
+    {
      "cinema_day": "2026-12-05",
      "start": "2026-12-05 13:15",
      "weekday": "Sat",
@@ -12448,6 +13393,17 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets.fchyena.nl/fchyena/nl/flow_configs/fchy_1s/steps/start/show/1331933"
+    },
+    {
+     "cinema_day": "2026-12-05",
+     "start": "2026-12-05 16:30",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/9bbe06d9-c190-4f6d-2b5f-08df31ec8724-wildhorsenine?showId=e259632b-5af6-4bec-9b91-6d197ea6158e"
     },
     {
      "cinema_day": "2026-12-05",
@@ -12531,6 +13487,17 @@
     },
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 20:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/9bbe06d9-c190-4f6d-2b5f-08df31ec8724-wildhorsenine?showId=730d451b-a41a-407f-93b1-8cb454d17838"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 21:00",
      "weekday": "Sat",
      "venue": "Filmhallen",
@@ -12562,6 +13529,17 @@
     },
     {
      "cinema_day": "2026-12-06",
+     "start": "2026-12-06 11:00",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/9bbe06d9-c190-4f6d-2b5f-08df31ec8724-wildhorsenine?showId=769e9be9-e599-4830-a282-d8d221a1e209"
+    },
+    {
+     "cinema_day": "2026-12-06",
      "start": "2026-12-06 11:15",
      "weekday": "Sun",
      "venue": "Filmhallen",
@@ -12570,6 +13548,17 @@
      ],
      "tags": [],
      "tickets": "https://filmhallen.nl/tickets/209768"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 13:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/9bbe06d9-c190-4f6d-2b5f-08df31ec8724-wildhorsenine?showId=9596946f-8578-4088-8c1c-be2f5fc057e9"
     },
     {
      "cinema_day": "2026-12-06",
@@ -12683,6 +13672,17 @@
      "tickets": "https://themovies.nl/tickets/209697"
     },
     {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 21:15",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/9bbe06d9-c190-4f6d-2b5f-08df31ec8724-wildhorsenine?showId=bb4cc312-f18e-46cd-b04e-1683fafe0390"
+    },
+    {
      "cinema_day": "2026-12-07",
      "start": "2026-12-07 18:15",
      "weekday": "Mon",
@@ -12743,6 +13743,17 @@
      ],
      "tags": [],
      "tickets": "https://tickets.ketelhuis.nl/ketelhuis/nl/flow_configs/webshop/steps/start/show/1332398"
+    },
+    {
+     "cinema_day": "2026-12-08",
+     "start": "2026-12-08 19:00",
+     "weekday": "Tue",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/9bbe06d9-c190-4f6d-2b5f-08df31ec8724-wildhorsenine?showId=59e1bfd7-fe1d-4b0c-a5b1-ca2023b4b8eb"
     },
     {
      "cinema_day": "2026-12-09",
@@ -12814,12 +13825,34 @@
     },
     {
      "cinema_day": "2026-12-05",
+     "start": "2026-12-05 13:45",
+     "weekday": "Sat",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/8194c841-d17d-4520-daad-08df2dc1b370-wildwood?showId=d99d95e4-fcc0-4cfb-8375-d1f29471f03c"
+    },
+    {
+     "cinema_day": "2026-12-05",
      "start": "2026-12-05 14:50",
      "weekday": "Sat",
      "venue": "FC Hyena",
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets.fchyena.nl/fchyena/nl/flow_configs/fchy_1s/steps/start/show/1331935"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 10:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/8194c841-d17d-4520-daad-08df2dc1b370-wildwood?showId=970a5d01-07be-459d-902b-86d3f849c88b"
     },
     {
      "cinema_day": "2026-12-06",
@@ -12840,6 +13873,28 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets.fchyena.nl/fchyena/nl/flow_configs/fchy_1s/steps/start/show/1331890"
+    },
+    {
+     "cinema_day": "2026-12-06",
+     "start": "2026-12-06 18:45",
+     "weekday": "Sun",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/8194c841-d17d-4520-daad-08df2dc1b370-wildwood?showId=78a5f7ee-c212-46d5-a79b-f09a62189496"
+    },
+    {
+     "cinema_day": "2026-12-08",
+     "start": "2026-12-08 18:45",
+     "weekday": "Tue",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/8194c841-d17d-4520-daad-08df2dc1b370-wildwood?showId=923aa718-d5f6-461d-b95f-2a50cdb35575"
     }
    ]
   },
@@ -12854,7 +13909,9 @@
     "en"
    ],
    "description": "Vijf korte films van vrouwelijke makers uit de L.A. Rebellion, een generatie zwarte filmmakers.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-09",
@@ -12862,23 +13919,27 @@
      "weekday": "Wed",
      "venue": "LAB111",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1331021"
     }
    ]
   },
   {
-   "title": "Xalé",
-   "slug": "xale",
-   "year": 2022,
+   "title": "Xala",
+   "slug": "xala",
+   "year": 1975,
    "directors": [
-    "Moussa Sene Absa"
+    "Ousmane Sembène"
    ],
    "cast": [],
-   "duration": 110,
+   "duration": 123,
    "languages": [],
-   "description": "Het verhaal van de Senegalese tweeling Adama en Awa, die al snel in een zeer volwassen wereld terechtkomen.",
-   "tags": [],
+   "description": "Na ineens impotent te zijn, denkt ambtenaar El Hadji (Thierno Leye) dat hij is vervloekt door een van zijn vrouwen.",
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-05",
@@ -12886,7 +13947,9 @@
      "weekday": "Sat",
      "venue": "Filmhuis Cavia",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": null
     }
    ]
@@ -12936,7 +13999,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1330779"
     },
     {
