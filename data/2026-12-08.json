@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T06:53:15+01:00",
+ "generated_at": "2026-12-08T15:36:41+01:00",
  "city": "amsterdam",
  "from": "2026-12-08",
  "to": "2026-12-17",
@@ -10,13 +10,13 @@
   "2026-12-10": 61,
   "2026-12-11": 62,
   "2026-12-12": 304,
-  "2026-12-13": 280,
+  "2026-12-13": 282,
   "2026-12-14": 57,
   "2026-12-15": 60,
-  "2026-12-16": 55,
-  "2026-12-17": 16
+  "2026-12-16": 60,
+  "2026-12-17": 18
  },
- "film_count": 174,
+ "film_count": 176,
  "films": [
   {
    "title": "2001: A Space Odyssey",
@@ -34,7 +34,9 @@
     "en"
    ],
    "description": "De legendarische tijdruimtetrip van grootmeester Stanley Kubrick. 'To infinity, and beyond!' 👀",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -44,7 +46,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1332837"
     }
    ]
@@ -215,7 +219,9 @@
      "start": "2026-12-12 17:25",
      "weekday": "Sat",
      "venue": "Kriterion",
-     "subtitles": [],
+     "subtitles": [
+      "en"
+     ],
      "tags": [],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1334740"
     },
@@ -265,6 +271,30 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets-depijp.rialtofilm.nl/Show/Details/A-Little-Gray-Wolf-Will-Come-15-Dec-11930246"
+    }
+   ]
+  },
+  {
+   "title": "A Night at the Mortuary",
+   "slug": "a-night-at-the-mortuary",
+   "year": 0,
+   "directors": [],
+   "cast": [],
+   "duration": 0,
+   "languages": [],
+   "description": "Martin Koolhoven en Ronald Simons doen de deuren open van het filmische mortuarium.",
+   "tags": [],
+   "screenings": [
+    {
+     "cinema_day": "2026-12-10",
+     "start": "2026-12-10 19:30",
+     "weekday": "Thu",
+     "venue": "Eye",
+     "subtitles": [
+      "en"
+     ],
+     "tags": [],
+     "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1316994"
     }
    ]
   },
@@ -320,7 +350,9 @@
     "en"
    ],
    "description": "Sophie blikt terug op een luie vakantie met haar vader, en de dingen die ze als puber niet zag.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -330,7 +362,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1333095"
     }
    ]
@@ -344,7 +378,9 @@
    "duration": 135,
    "languages": [],
    "description": "Drie films over de dynamiek tussen het individu en de staat, onderdrukking en verzet, en emotie en discipline in China.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-16",
@@ -352,7 +388,9 @@
      "weekday": "Wed",
      "venue": "Eye",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1330835"
     }
    ]
@@ -465,9 +503,7 @@
     "en"
    ],
    "description": "Semiautobiografische muziekfilm van regisseur en choreograaf Bob Fosse.",
-   "tags": [
-    "classic"
-   ],
+   "tags": [],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -475,9 +511,7 @@
      "weekday": "Sun",
      "venue": "De Uitkijk",
      "subtitles": [],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1322752"
     }
    ]
@@ -556,6 +590,51 @@
      ],
      "tags": [],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1334666"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "slug": "avengers-doomsday",
+   "year": 2026,
+   "directors": [
+    "Anthony Russo",
+    "Joe Russo"
+   ],
+   "cast": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Pedro Pascal"
+   ],
+   "duration": 151,
+   "languages": [
+    "en"
+   ],
+   "description": "Captain America, Thor, de Fantastic Four, X-Men en vele anderen keren terug voor een groots gevecht met Victor von Doom.",
+   "tags": [],
+   "screenings": [
+    {
+     "cinema_day": "2026-12-16",
+     "start": "2026-12-16 19:30",
+     "weekday": "Wed",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/071ce6e8-befe-4302-6c4a-08df5466f8e8-avengersdoomsday?showId=b30d9a49-49df-4666-99df-7312cfb6fb02"
+    },
+    {
+     "cinema_day": "2026-12-17",
+     "start": "2026-12-17 19:30",
+     "weekday": "Thu",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/071ce6e8-befe-4302-6c4a-08df5466f8e8-avengersdoomsday?showId=6c2b58bf-7fe4-4103-8a2b-b52b27fac7a6"
     }
    ]
   },
@@ -1160,7 +1239,9 @@
     "en"
    ],
    "description": "In 1986 reist Bram van Splunteren naar New York en spreekt met Run-D.M.C., LL Cool J, Doug E. Fresh en Grandmaster Flash.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-11",
@@ -1168,7 +1249,9 @@
      "weekday": "Fri",
      "venue": "Melkweg Cinema",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": null
     }
    ]
@@ -1212,7 +1295,9 @@
     "en"
    ],
    "description": "Portret van een arbeidersgezin dat probeert rond te komen, met de nodige huiselijke spanningen.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -1220,7 +1305,9 @@
      "weekday": "Sat",
      "venue": "Eye",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1319297"
     }
    ]
@@ -1238,7 +1325,9 @@
     "en"
    ],
    "description": "Essayfilm waarin beeldend kunstenaar Kahlil Joseph een fictief Afro-futuristisch verhaal verweeft met zijn familiegeschiedenis en archiefmateriaal.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -1246,7 +1335,9 @@
      "weekday": "Sat",
      "venue": "LAB111",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1325081"
     }
    ]
@@ -1299,9 +1390,7 @@
     "en"
    ],
    "description": "Bill Murray zoekt zijn zoon, zonder écht zijn best te doen natuurlijk.",
-   "tags": [
-    "special"
-   ],
+   "tags": [],
    "screenings": [
     {
      "cinema_day": "2026-12-17",
@@ -1311,9 +1400,7 @@
      "subtitles": [
       "en"
      ],
-     "tags": [
-      "special"
-     ],
+     "tags": [],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1328295"
     }
    ]
@@ -1335,9 +1422,7 @@
     "en"
    ],
    "description": "In het Berlijn van 1931 rukt de NSDAP steeds verder op en staat de Weimarrepubliek op losse schroeven. De Amerikaanse Sally Bowles (Liza Minnelli) werkt in de stad als zangeres.",
-   "tags": [
-    "classic"
-   ],
+   "tags": [],
    "screenings": [
     {
      "cinema_day": "2026-12-10",
@@ -1345,9 +1430,7 @@
      "weekday": "Thu",
      "venue": "De Uitkijk",
      "subtitles": [],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1321275"
     }
    ]
@@ -2084,7 +2167,9 @@
     "pl"
    ],
    "description": "Een liefdesverhaal in het Polen ten tijde van de Koude Oorlog. Van de regisseur van Oscarwinnaar Ida.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -2094,7 +2179,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1333217"
     }
    ]
@@ -2116,7 +2203,9 @@
     "en"
    ],
    "description": "Een dove vrouw en een horende man proberen hun liefde voor elkaar te navigeren in een samenleving waarin racisme en vooroordelen over doofheid hun relatie onder druk zetten.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -2124,7 +2213,9 @@
      "weekday": "Sun",
      "venue": "LAB111",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1333207"
     }
    ]
@@ -2451,7 +2542,9 @@
    "duration": 71,
    "languages": [],
    "description": "Kunstenaar Jan Rothuizen reist af naar Colombia, kort nadat een vredesakkoord ondertekent is, die een einde moest maken aan vijf decennia van gewapend conflict.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-14",
@@ -2459,7 +2552,9 @@
      "weekday": "Mon",
      "venue": "De Balie",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.debalie.nl/Show/Details/11839950"
     }
    ]
@@ -2526,7 +2621,9 @@
    "duration": 76,
    "languages": [],
    "description": "Een docu als verkenning van de audiovisuele geschiedenis van Libanon, die volledig uit archiefbeelden bestaat.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -2534,7 +2631,9 @@
      "weekday": "Sun",
      "venue": "Het Documentaire Paviljoen",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://www.idfa.nl/vondelpark/agenda-het-documentaire-paviljoen"
     }
    ]
@@ -2877,7 +2976,7 @@
   {
    "title": "Dune: Part Three",
    "slug": "dune-part-three",
-   "year": 2025,
+   "year": 2026,
    "directors": [
     "Denis Villeneuve"
    ],
@@ -2887,7 +2986,7 @@
     "Florence Pugh",
     "Robert Pattinson"
    ],
-   "duration": 0,
+   "duration": 150,
    "languages": [
     "en"
    ],
@@ -3142,7 +3241,7 @@
     },
     {
      "cinema_day": "2026-12-13",
-     "start": "2026-12-13 20:50",
+     "start": "2026-12-13 20:40",
      "weekday": "Sun",
      "venue": "Cinema De Vlugt",
      "subtitles": [
@@ -3173,7 +3272,9 @@
    "duration": 97,
    "languages": [],
    "description": "Een familieportret dat de spanningen en emotionele breuklijnen van Spanje onder Franco blootlegt.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -3183,7 +3284,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1327482"
     }
    ]
@@ -3205,7 +3308,9 @@
     "en"
    ],
    "description": "Deze mogen ze nooit uit ons geheugen wissen.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -3215,7 +3320,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1333055"
     }
    ]
@@ -3237,7 +3344,9 @@
     "en"
    ],
    "description": "Het in zwartwit gefilmde dramadebuut van Grant Gee (Meeting People is Easy), geïnspireerd op de roman Intermission.",
-   "tags": [],
+   "tags": [
+    "preview"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -3247,7 +3356,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "preview"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1328860"
     }
    ]
@@ -4169,6 +4280,17 @@
     },
     {
      "cinema_day": "2026-12-16",
+     "start": "2026-12-16 18:30",
+     "weekday": "Wed",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/e56bf6a0-5cac-47c8-3336-08df35c690c2-fatherland?showId=9f05f7ea-c793-4dd9-9245-4a8f7bf285eb"
+    },
+    {
+     "cinema_day": "2026-12-16",
      "start": "2026-12-16 18:45",
      "weekday": "Wed",
      "venue": "Rialto De Pijp",
@@ -4930,6 +5052,17 @@
     },
     {
      "cinema_day": "2026-12-16",
+     "start": "2026-12-16 18:30",
+     "weekday": "Wed",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/f710e7f1-4ff4-4254-c088-08df494a424c-fjord?showId=b8103718-7ee5-41b7-a28a-7698e611fcd8"
+    },
+    {
+     "cinema_day": "2026-12-16",
      "start": "2026-12-16 18:40",
      "weekday": "Wed",
      "venue": "Kriterion",
@@ -5303,7 +5436,7 @@
     },
     {
      "cinema_day": "2026-12-13",
-     "start": "2026-12-13 12:50",
+     "start": "2026-12-13 12:45",
      "weekday": "Sun",
      "venue": "Cinema De Vlugt",
      "subtitles": [],
@@ -5438,6 +5571,40 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets-silo.rialtofilm.nl/Show/Details/Disney-s-Hexed-OV--16-Dec-11930057"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone",
+   "slug": "home-alone",
+   "year": 1990,
+   "directors": [
+    "Chris Columbus"
+   ],
+   "cast": [
+    "Macaulay Culkin",
+    "Joe Pesci",
+    "Daniel Stern"
+   ],
+   "duration": 103,
+   "languages": [
+    "en"
+   ],
+   "description": "Alleen thuis met kerst. Alleen. Thuis. Yeeees!",
+   "tags": [
+    "classic"
+   ],
+   "screenings": [
+    {
+     "cinema_day": "2026-12-17",
+     "start": "2026-12-17 18:00",
+     "weekday": "Thu",
+     "venue": "Rialto VU Griffioen",
+     "subtitles": [],
+     "tags": [
+      "classic"
+     ],
+     "tickets": "https://griffioen.vu.nl/bestel/7607"
     }
    ]
   },
@@ -5588,7 +5755,9 @@
     "pl"
    ],
    "description": "Een in meesterlijk zwart-wit gefilmde roadmovie over grote dilemma's in immorele tijden.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -5598,7 +5767,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1333216"
     }
    ]
@@ -5652,7 +5823,9 @@
     "en"
    ],
    "description": "Regisseur Christopher Nolan (Inception, The Dark Knight) schiet Matthew McConaughey en Anne Hathaway voorbij de sterren.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -5662,7 +5835,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1333218"
     }
    ]
@@ -5720,7 +5895,9 @@
     "de"
    ],
    "description": "Ulrich Seidl (Paradies: Liebe) volgt mensen die vol overgave in de kerk bidden tot Jezus. Hij betekent alles voor hen: Vader en Vriend, Redder en Verlosser, wegwijzer en klaagmuur.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -5730,7 +5907,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1303673"
     }
    ]
@@ -5863,6 +6042,15 @@
      "subtitles": [],
      "tags": [],
      "tickets": "https://tickets.ketelhuis.nl/ketelhuis/nl/flow_configs/webshop/steps/start/show/1334335"
+    },
+    {
+     "cinema_day": "2026-12-13",
+     "start": "2026-12-13 16:00",
+     "weekday": "Sun",
+     "venue": "Cinema De Vlugt",
+     "subtitles": [],
+     "tags": [],
+     "tickets": "https://tickets.cinemadevlugt.nl/cinemadevlugt/nl/flow_configs/tickets/steps/start/show/1333993"
     }
    ]
   },
@@ -5906,9 +6094,7 @@
      "weekday": "Wed",
      "venue": "De Uitkijk",
      "subtitles": [],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1331509"
     },
     {
@@ -6094,6 +6280,17 @@
    "description": "Een 55-jarige chirurg (Léa Drucker) offert alles op voor haar werk, tot de ontmoeting met een schrijfster (Mélanie Thierry) haar blik opent voor een heel nieuwe wereld.",
    "tags": [],
    "screenings": [
+    {
+     "cinema_day": "2026-12-16",
+     "start": "2026-12-16 19:00",
+     "weekday": "Wed",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/51fe1f10-e7c4-4588-2c5c-08df497b8b81-laviedunefemmevoorpremire?showId=c1b6c445-48b2-435f-be18-bc76f18cbad1"
+    },
     {
      "cinema_day": "2026-12-17",
      "start": "2026-12-17 18:45",
@@ -6484,9 +6681,7 @@
     "ja"
    ],
    "description": "Een spel met identiteiten in de stad der afgedwaalde zielen: Tokio.",
-   "tags": [
-    "classic"
-   ],
+   "tags": [],
    "screenings": [
     {
      "cinema_day": "2026-12-15",
@@ -6496,9 +6691,7 @@
      "subtitles": [
       "en"
      ],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1328509"
     }
    ]
@@ -6521,9 +6714,7 @@
     "ja-JP"
    ],
    "description": "Wanneer hun zangeres vlak voor het schoolfestival opstapt, besluiten drie Japanse scholieren een Koreaanse uitwisselingsstudente zonder muzikale ervaring te vragen.",
-   "tags": [
-    "classic"
-   ],
+   "tags": [],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -6531,9 +6722,7 @@
      "weekday": "Sat",
      "venue": "De Uitkijk",
      "subtitles": [],
-     "tags": [
-      "classic"
-     ],
+     "tags": [],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1321173"
     }
    ]
@@ -8117,38 +8306,6 @@
    ]
   },
   {
-   "title": "Nattevagten",
-   "slug": "nattevagten",
-   "year": 1994,
-   "directors": [
-    "Ole Bornedal"
-   ],
-   "cast": [
-    "Nikolaj Coster-Waldau",
-    "Kim Bodnia",
-    "Rikke Louise Andersson"
-   ],
-   "duration": 107,
-   "languages": [
-    "da"
-   ],
-   "description": "Martin dacht dat zijn nieuwe baantje als nachtwaker in een mortuarium hem genoeg tijd zou opleveren om te studeren, maar de dingen lopen anders dan verwacht.",
-   "tags": [],
-   "screenings": [
-    {
-     "cinema_day": "2026-12-10",
-     "start": "2026-12-10 19:30",
-     "weekday": "Thu",
-     "venue": "Eye",
-     "subtitles": [
-      "en"
-     ],
-     "tags": [],
-     "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1316994"
-    }
-   ]
-  },
-  {
    "title": "Naza",
    "slug": "naza",
    "year": 2026,
@@ -8227,7 +8384,9 @@
      "start": "2026-12-13 12:10",
      "weekday": "Sun",
      "venue": "Kriterion",
-     "subtitles": [],
+     "subtitles": [
+      "en"
+     ],
      "tags": [],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1334752"
     },
@@ -8288,7 +8447,9 @@
     "nl-NL"
    ],
    "description": "De eerste documentaire over Suriname gesproken in het Sranantongo, en gemaakt in de jaren rond de onafhankelijkheid.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -8296,7 +8457,9 @@
      "weekday": "Sat",
      "venue": "LAB111",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1325082"
     }
    ]
@@ -8312,7 +8475,9 @@
    "duration": 60,
    "languages": [],
    "description": "Documentaire waarin filmmaker Thanya Fonkel onderzoekt of haar werk bijdraagt aan de toekomst van Suriname, of juist botst met de traditionele waarden van haar gemeenschap.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-10",
@@ -8322,7 +8487,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://griffioen.vu.nl/bestel/7440"
     }
    ]
@@ -8344,7 +8511,9 @@
     "en"
    ],
    "description": "Een epische zoektocht naar liefde en vrijheid. Orlando (Tilda Swinton) begint als man, om 400 jaar later te eindigen als vrouw.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -8354,7 +8523,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1333087"
     }
    ]
@@ -8406,7 +8577,9 @@
     "it"
    ],
    "description": "Roberto Rossellini’s episodenfilm over de landing van de geallieerden in Italië.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -8416,7 +8589,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1333183"
     }
    ]
@@ -8530,7 +8705,9 @@
     "en"
    ],
    "description": "Een onvergetelijke roadmovie waarin Wim Wenders Europees sentiment versmelt met Amerikaanse grandeur.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -8538,7 +8715,9 @@
      "weekday": "Sun",
      "venue": "Rialto De Pijp",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets-depijp.rialtofilm.nl/Show/Details/Paris-Texas-13-Dec-11929851"
     }
    ]
@@ -8671,10 +8850,10 @@
      "start": "2026-12-11 19:30",
      "weekday": "Fri",
      "venue": "De Uitkijk",
-     "subtitles": [],
-     "tags": [
-      "classic"
+     "subtitles": [
+      "en"
      ],
+     "tags": [],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1324992"
     },
     {
@@ -8782,10 +8961,10 @@
      "start": "2026-12-12 21:10",
      "weekday": "Sat",
      "venue": "De Uitkijk",
-     "subtitles": [],
-     "tags": [
-      "classic"
+     "subtitles": [
+      "en"
      ],
+     "tags": [],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1319949"
     },
     {
@@ -8819,10 +8998,10 @@
      "start": "2026-12-13 12:30",
      "weekday": "Sun",
      "venue": "De Uitkijk",
-     "subtitles": [],
-     "tags": [
-      "classic"
+     "subtitles": [
+      "en"
      ],
+     "tags": [],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1319950"
     },
     {
@@ -9094,12 +9273,12 @@
   {
    "title": "R.I.P.: Bits and Pieces",
    "slug": "rip-bits-and-pieces",
-   "year": null,
+   "year": 2025,
    "directors": [],
    "cast": [],
-   "duration": null,
+   "duration": 75,
    "languages": [],
-   "description": "",
+   "description": "Muziek, theater en beeld in één.",
    "tags": [],
    "screenings": [
     {
@@ -9283,7 +9462,9 @@
     "ja-JP"
    ],
    "description": "Kantoormedewerker Shohei Sugiyama raakt gefascineerd door een dansschool, en de mysterieuze instructrice Mai.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -9293,7 +9474,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1333199"
     }
    ]
@@ -9309,7 +9492,9 @@
    "duration": 155,
    "languages": [],
    "description": "Filmmaker Ross McElwee probeert een historische burgeroorlogroute te filmen, maar raakt afgeleid door zijn zoektocht naar een nieuwe liefde.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -9317,7 +9502,9 @@
      "weekday": "Sun",
      "venue": "Het Documentaire Paviljoen",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://www.idfa.nl/vondelpark/agenda-het-documentaire-paviljoen"
     }
    ]
@@ -9587,7 +9774,9 @@
    "duration": null,
    "languages": [],
    "description": "",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -9597,7 +9786,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1334873"
     }
    ]
@@ -9619,7 +9810,9 @@
     "en"
    ],
    "description": "Het regiedebuut van scenarioschrijver Charlie Kaufman (Being John Malkovich).",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-09",
@@ -9627,7 +9820,9 @@
      "weekday": "Wed",
      "venue": "LAB111",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1330884"
     }
    ]
@@ -9649,7 +9844,9 @@
     "ja"
    ],
    "description": "Een smakelijke komedie over de zoektocht naar de perfecte noedelsoep.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-10",
@@ -9659,7 +9856,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1326711"
     }
    ]
@@ -9677,7 +9876,9 @@
     "en"
    ],
    "description": "Lieflijke klassieker van regisseur Charles Burnett (Killer of Sheep) over drie onwaarschijnlijke huisgenoten in LA.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-14",
@@ -9687,7 +9888,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1319305"
     }
    ]
@@ -9791,6 +9994,15 @@
      ],
      "tags": [],
      "tickets": "https://tickets.ketelhuis.nl/ketelhuis/nl/flow_configs/webshop/steps/start/show/1334334"
+    },
+    {
+     "cinema_day": "2026-12-13",
+     "start": "2026-12-13 13:00",
+     "weekday": "Sun",
+     "venue": "Cinema De Vlugt",
+     "subtitles": [],
+     "tags": [],
+     "tickets": "https://tickets.cinemadevlugt.nl/cinemadevlugt/nl/flow_configs/tickets/steps/start/show/1333883"
     },
     {
      "cinema_day": "2026-12-13",
@@ -10887,6 +11099,17 @@
     },
     {
      "cinema_day": "2026-12-16",
+     "start": "2026-12-16 19:00",
+     "weekday": "Wed",
+     "venue": "Cinema The Pulse",
+     "subtitles": [
+      "nl"
+     ],
+     "tags": [],
+     "tickets": "https://cinemathepulse.com/films/ec2937b6-d891-4c72-b037-08df46f47cf6-thedebut?showId=bc6a0a53-392e-4a81-8658-802ed98b623d"
+    },
+    {
+     "cinema_day": "2026-12-16",
      "start": "2026-12-16 19:20",
      "weekday": "Wed",
      "venue": "LAB111",
@@ -11608,15 +11831,21 @@
    "duration": null,
    "languages": [],
    "description": "",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
      "start": "2026-12-13 00:05",
      "weekday": "Sun",
      "venue": "Kriterion",
-     "subtitles": [],
-     "tags": [],
+     "subtitles": [
+      "en"
+     ],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1334046"
     }
    ]
@@ -12035,7 +12264,9 @@
    "duration": 82,
    "languages": [],
    "description": "Essayistische en persoonlijke zoektocht door regisseur Patricio Guzmán naar de geheimen van het water in Chili.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -12043,7 +12274,9 @@
      "weekday": "Sun",
      "venue": "Het Documentaire Paviljoen",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://www.idfa.nl/vondelpark/agenda-het-documentaire-paviljoen"
     }
    ]
@@ -12057,7 +12290,9 @@
    "duration": null,
    "languages": [],
    "description": "",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -12065,7 +12300,9 @@
      "weekday": "Sun",
      "venue": "Kriterion",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.kriterion.nl/kriterion/nl/flow_configs/webshop/steps/start/show/1330341"
     }
    ]
@@ -12166,7 +12403,9 @@
     "en"
    ],
    "description": "De roemruchte seventies-horror met kettingzaag en mensenhuidmasker.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -12176,7 +12415,9 @@
      "subtitles": [
       "nl"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://griffioen.vu.nl/bestel/7647"
     }
    ]
@@ -12448,7 +12689,9 @@
     "en"
    ],
    "description": "Slowburn-klassieker van regisseur Charles Burnett (Killer of Sheep) over een dakloze man (Danny Glover) die op zoek gaat naar een oude bekende in Los Angeles.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -12456,7 +12699,9 @@
      "weekday": "Sun",
      "venue": "Eye",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1322581"
     }
    ]
@@ -12581,9 +12826,7 @@
    "duration": 0,
    "languages": [],
    "description": "Korte film over mannelijke kwetsbaarheid en vaderschap.",
-   "tags": [
-    "special"
-   ],
+   "tags": [],
    "screenings": [
     {
      "cinema_day": "2026-12-08",
@@ -12593,9 +12836,7 @@
      "subtitles": [
       "en"
      ],
-     "tags": [
-      "special"
-     ],
+     "tags": [],
      "tickets": "https://tickets.uitkijk.nl/uitkijk/nl/flow_configs/webshop/steps/start/show/1326911"
     }
    ]
@@ -12609,7 +12850,9 @@
    "duration": null,
    "languages": [],
    "description": "",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -12617,7 +12860,9 @@
      "weekday": "Sat",
      "venue": "LAB111",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1331305"
     }
    ]
@@ -13008,7 +13253,9 @@
    "duration": 0,
    "languages": [],
    "description": "",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-12",
@@ -13016,7 +13263,9 @@
      "weekday": "Sat",
      "venue": "LAB111",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1325079"
     }
    ]
@@ -13032,7 +13281,9 @@
    "duration": 103,
    "languages": [],
    "description": "Met fantastische optredens van Richard Pryor, Rufus Thomas, Isaac Hayes en vele anderen.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-15",
@@ -13040,7 +13291,9 @@
      "weekday": "Tue",
      "venue": "Eye",
      "subtitles": [],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1324839"
     }
    ]
@@ -13803,7 +14056,9 @@
     "en"
    ],
    "description": "Het moderne leven in een notendop.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -13813,7 +14068,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1333206"
     }
    ]
@@ -14107,7 +14364,9 @@
     "en"
    ],
    "description": "Twee Spaanse films over traditie, identiteit en herinnering.",
-   "tags": [],
+   "tags": [
+    "special"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -14117,7 +14376,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "special"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1327433"
     }
    ]
@@ -14135,7 +14396,9 @@
     "es"
    ],
    "description": "Op een eiland waar alle volwassenen op mysterieuze wijze zijn verdwenen, veranderen kinderen het idyllische landschap langzaam in een oord van terreur.",
-   "tags": [],
+   "tags": [
+    "classic"
+   ],
    "screenings": [
     {
      "cinema_day": "2026-12-13",
@@ -14145,7 +14408,9 @@
      "subtitles": [
       "en"
      ],
-     "tags": [],
+     "tags": [
+      "classic"
+     ],
      "tickets": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1327483"
     }
    ]
