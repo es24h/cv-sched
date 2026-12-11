@@ -1,0 +1,804 @@
+{
+ "data_file": "data/2026-12-08.json",
+ "note": "",
+ "picks": [
+  {
+   "slug": "a-space-odyssey",
+   "title": "2001: A Space Odyssey",
+   "year": 1968,
+   "director": "Stanley Kubrick",
+   "categories": [
+    "Classic",
+    "Sci-fi"
+   ],
+   "description": "Kubrick's monolith-to-stargate voyage; still the benchmark for cinematic sci-fi.",
+   "why": ""
+  },
+  {
+   "slug": "3x3-eyes",
+   "title": "3x3 Eyes",
+   "year": 1991,
+   "director": "Daisuke Nishio",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "Gory OVA anime about a student bound to an immortal demon girl.",
+   "why": "early-90s horror anime"
+  },
+  {
+   "slug": "a-knights-tale",
+   "title": "A Knight's Tale",
+   "year": 2001,
+   "director": "Brian Helgeland",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Heath Ledger fakes nobility to joust, to a classic-rock soundtrack.",
+   "why": ""
+  },
+  {
+   "slug": "all-jazz",
+   "title": "All That Jazz",
+   "year": 1979,
+   "director": "Bob Fosse",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Fosse's dazzling, self-lacerating musical about a workaholic choreographer.",
+   "why": ""
+  },
+  {
+   "slug": "big-fun-in-the-big-town",
+   "title": "Big Fun in the Big Town",
+   "year": 1986,
+   "director": "Bram van Splunteren",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Dutch TV doc capturing New York hip-hop in 1986: Run-DMC, LL Cool J.",
+   "why": ""
+  },
+  {
+   "slug": "bless-their-little-hearts",
+   "title": "Bless Their Little Hearts",
+   "year": 1984,
+   "director": "Billy Woodberry",
+   "categories": [
+    "Classic"
+   ],
+   "description": "L.A. Rebellion portrait of an unemployed father in Watts.",
+   "why": ""
+  },
+  {
+   "slug": "braveheart",
+   "title": "Braveheart",
+   "year": 1995,
+   "director": "Mel Gibson",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Gibson's bloody, Oscar-winning William Wallace epic.",
+   "why": ""
+  },
+  {
+   "slug": "cabaret",
+   "title": "Cabaret",
+   "year": 1972,
+   "director": "Bob Fosse",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Liza Minnelli at the Kit Kat Club as Nazism rises in Berlin.",
+   "why": ""
+  },
+  {
+   "slug": "calendar",
+   "title": "Calendar",
+   "year": 1993,
+   "director": "Atom Egoyan",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Egoyan's wry, fractured film about a photographer losing his wife in Armenia.",
+   "why": ""
+  },
+  {
+   "slug": "charles-burnett-short-films-1969-2007",
+   "title": "Charles Burnett: Short films 1969-2007",
+   "year": 1969,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Four shorts by the L.A. Rebellion pioneer.",
+   "why": ""
+  },
+  {
+   "slug": "clerks",
+   "title": "Clerks",
+   "year": 1994,
+   "director": "Kevin Smith",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Kevin Smith's black-and-white convenience-store slacker debut.",
+   "why": ""
+  },
+  {
+   "slug": "compensation",
+   "title": "Compensation",
+   "year": 1999,
+   "director": "Zeinabu irene Davis",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Two deaf/hearing love stories in Chicago, a century apart.",
+   "why": ""
+  },
+  {
+   "slug": "das-kabinett-des-dr-caligari",
+   "title": "Das Kabinett des Dr. Caligari",
+   "year": 1919,
+   "director": "Robert Wiene",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "Expressionist landmark: a sleepwalking murderer and crooked painted sets.",
+   "why": ""
+  },
+  {
+   "slug": "de-verloedering-van-de-swieps",
+   "title": "De verloedering van de Swieps",
+   "year": 1967,
+   "director": "Erik Terpstra",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Anarchic Dutch 60s comedy: a hitchhiker upends a businessman's home.",
+   "why": ""
+  },
+  {
+   "slug": "donnie-darko",
+   "title": "Donnie Darko",
+   "year": 2001,
+   "director": "Richard Kelly",
+   "categories": [
+    "Classic",
+    "Sci-fi"
+   ],
+   "description": "Teen time-loop puzzle with a giant rabbit and a falling jet engine.",
+   "why": ""
+  },
+  {
+   "slug": "dune-part-one",
+   "title": "Dune: Part One",
+   "year": 2021,
+   "director": "Denis Villeneuve",
+   "categories": [
+    "Sci-fi"
+   ],
+   "description": "Villeneuve's monumental first half of Herbert's desert saga.",
+   "why": ""
+  },
+  {
+   "slug": "dune-part-one-part-two",
+   "title": "Dune: Part One + Part Two",
+   "year": 2024,
+   "director": "Denis Villeneuve",
+   "categories": [
+    "Sci-fi"
+   ],
+   "description": "Both Villeneuve Dune films back to back.",
+   "why": ""
+  },
+  {
+   "slug": "dune-part-two",
+   "title": "Dune: Part Two",
+   "year": 2024,
+   "director": "Denis Villeneuve",
+   "categories": [
+    "Sci-fi"
+   ],
+   "description": "Paul joins the Fremen and rides the sandworm.",
+   "why": ""
+  },
+  {
+   "slug": "dune-part-three",
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "director": "Denis Villeneuve",
+   "categories": [
+    "Sci-fi"
+   ],
+   "description": "Previews of the final Villeneuve Dune film, in 70mm.",
+   "why": ""
+  },
+  {
+   "slug": "el-desencanto",
+   "title": "El Desencanto",
+   "year": 1976,
+   "director": "Jaime Chávarri",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Landmark Spanish doc: a poet's family airs its grievances after Franco.",
+   "why": ""
+  },
+  {
+   "slug": "eternal-sunshine-spotless-mind",
+   "title": "Eternal Sunshine of the Spotless Mind",
+   "year": 2004,
+   "director": "Michel Gondry",
+   "categories": [
+    "Classic",
+    "Sci-fi"
+   ],
+   "description": "Kaufman/Gondry romance about erasing an ex from memory.",
+   "why": "memory-erasure sci-fi"
+  },
+  {
+   "slug": "excalibur",
+   "title": "Excalibur",
+   "year": 1981,
+   "director": "John Boorman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Boorman's lush, operatic Arthurian legend.",
+   "why": ""
+  },
+  {
+   "slug": "eyes-wide-shut",
+   "title": "Eyes Wide Shut",
+   "year": 1999,
+   "director": "Stanley Kubrick",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Kubrick's last: Tom Cruise's nocturnal odyssey through masked New York.",
+   "why": ""
+  },
+  {
+   "slug": "fanny-alexander_1",
+   "title": "Fanny & Alexander",
+   "year": 1982,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Bergman's Oscar-winning family saga through a child's eyes.",
+   "why": ""
+  },
+  {
+   "slug": "groundhog-day",
+   "title": "Groundhog Day",
+   "year": 1993,
+   "director": "Harold Ramis",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Bill Murray relives the same day until he gets it right.",
+   "why": ""
+  },
+  {
+   "slug": "home-alone",
+   "title": "Home Alone",
+   "year": 1990,
+   "director": "Chris Columbus",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Kevin defends the house against two hapless burglars.",
+   "why": ""
+  },
+  {
+   "slug": "hope-2026",
+   "title": "Hope",
+   "year": 2026,
+   "director": "Na Hong-jin",
+   "categories": [
+    "Horror",
+    "Sci-fi"
+   ],
+   "description": "Giant-monster film from the director of The Wailing.",
+   "why": "monster horror"
+  },
+  {
+   "slug": "interstellar",
+   "title": "Interstellar",
+   "year": 2014,
+   "director": "Christopher Nolan",
+   "categories": [
+    "Sci-fi"
+   ],
+   "description": "Nolan sends McConaughey through a wormhole to save humanity.",
+   "why": ""
+  },
+  {
+   "slug": "jeanne-dielman-23",
+   "title": "Jeanne Dielman, 23 Quai du Commerce, 1080 Bruxelles",
+   "year": 1975,
+   "director": "Chantal Akerman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Akerman's minute-by-minute portrait of a widow's routine coming apart.",
+   "why": ""
+  },
+  {
+   "slug": "jesus-du-weisst",
+   "title": "Jesus, du weisst",
+   "year": 2003,
+   "director": "Ulrich Seidl",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Seidl films believers confiding in Jesus in empty churches.",
+   "why": "Cineville classic tag"
+  },
+  {
+   "slug": "jfk-1991",
+   "title": "JFK",
+   "year": 1991,
+   "director": "Oliver Stone",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Stone's feverish conspiracy thriller about Jim Garrison's investigation.",
+   "why": ""
+  },
+  {
+   "slug": "journal-dune-femme-de-chambre (1964)",
+   "title": "Journal d'une femme de chambre",
+   "year": 1964,
+   "director": "Luis Buñuel",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Buñuel's acid tale of a chambermaid (Jeanne Moreau) in a bourgeois house.",
+   "why": ""
+  },
+  {
+   "slug": "killer-sheep",
+   "title": "Killer of Sheep",
+   "year": 1978,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Burnett's poetic Watts slaughterhouse-worker portrait.",
+   "why": ""
+  },
+  {
+   "slug": "amelie",
+   "title": "Le fabuleux destin d'Amélie Poulain",
+   "year": 2001,
+   "director": "Jean-Pierre Jeunet",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Audrey Tautou's whimsical Montmartre do-gooder.",
+   "why": ""
+  },
+  {
+   "slug": "lola-rennt",
+   "title": "Lola rennt",
+   "year": 1998,
+   "director": "Tom Tykwer",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Lola runs, three times, to save her boyfriend in 20 minutes.",
+   "why": ""
+  },
+  {
+   "slug": "ma-nuit-chez-maud",
+   "title": "Ma nuit chez Maud",
+   "year": 1969,
+   "director": "Éric Rohmer",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Rohmer's talky snowbound night of temptation and Pascal.",
+   "why": ""
+  },
+  {
+   "slug": "my-brothers-wedding",
+   "title": "My Brother's Wedding",
+   "year": 1983,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Burnett's tragicomedy about loyalty and class in South Central L.A.",
+   "why": ""
+  },
+  {
+   "slug": "naked",
+   "title": "Naked",
+   "year": 1993,
+   "director": "Mike Leigh",
+   "categories": [
+    "Classic"
+   ],
+   "description": "David Thewlis rants through nocturnal London in Leigh's darkest film.",
+   "why": ""
+  },
+  {
+   "slug": "oema-foe-sranan-vrouwen-van-suriname",
+   "title": "Oema foe Sranan (Vrouwen van Suriname)",
+   "year": 1978,
+   "director": "At van Praag",
+   "categories": [
+    "Classic"
+   ],
+   "description": "First documentary spoken in Sranan Tongo, about Surinamese women.",
+   "why": ""
+  },
+  {
+   "slug": "orlando",
+   "title": "Orlando",
+   "year": 1992,
+   "director": "Sally Potter",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Tilda Swinton lives four centuries and changes sex in Woolf's fantasia.",
+   "why": ""
+  },
+  {
+   "slug": "out-of-sight",
+   "title": "Out of Sight",
+   "year": 1998,
+   "director": "Steven Soderbergh",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Clooney and Lopez flirt across the law in Soderbergh's Elmore Leonard caper.",
+   "why": ""
+  },
+  {
+   "slug": "paisa",
+   "title": "Paisà",
+   "year": 1946,
+   "director": "Roberto Rossellini",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Rossellini's neorealist episodes from the Allied push up Italy.",
+   "why": ""
+  },
+  {
+   "slug": "paris-texas",
+   "title": "Paris, Texas",
+   "year": 1984,
+   "director": "Wim Wenders",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Harry Dean Stanton walks out of the desert to find his family.",
+   "why": ""
+  },
+  {
+   "slug": "persona",
+   "title": "Persona",
+   "year": 1966,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A nurse and a mute actress merge identities on a Baltic island.",
+   "why": ""
+  },
+  {
+   "slug": "shall-we-dance-re-release",
+   "title": "Shall We Dance?",
+   "year": 1996,
+   "director": "Masayuki Suo",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A salaryman secretly takes ballroom-dance lessons.",
+   "why": ""
+  },
+  {
+   "slug": "shermans-march",
+   "title": "Sherman's March",
+   "year": 1985,
+   "director": "Ross McElwee",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Doc about retracing Sherman's march turns into a search for love.",
+   "why": ""
+  },
+  {
+   "slug": "surprise-classic",
+   "title": "Surprise classic!",
+   "year": null,
+   "director": "",
+   "categories": [
+    "Classic"
+   ],
+   "description": "An unannounced repertory film.",
+   "why": ""
+  },
+  {
+   "slug": "tampopo",
+   "title": "Tampopo",
+   "year": 1985,
+   "director": "Juzo Itami",
+   "categories": [
+    "Classic"
+   ],
+   "description": "The 'ramen western': a trucker helps a widow perfect her noodles.",
+   "why": ""
+  },
+  {
+   "slug": "the-annihilation-of-fish",
+   "title": "The Annihilation of Fish",
+   "year": 1999,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Burnett's gentle late-life romance between two eccentrics.",
+   "why": ""
+  },
+  {
+   "slug": "the-bridges-of-madison-county",
+   "title": "The Bridges of Madison County",
+   "year": 1995,
+   "director": "Clint Eastwood",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Meryl Streep and Eastwood's four-day Iowa affair.",
+   "why": ""
+  },
+  {
+   "slug": "the-devils",
+   "title": "The Devils",
+   "year": 1971,
+   "director": "Ken Russell",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "Ken Russell's notorious possession-and-inquisition shocker.",
+   "why": "religious hysteria, often counted as horror"
+  },
+  {
+   "slug": "the-glass-shield",
+   "title": "The Glass Shield",
+   "year": 1994,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Burnett's drama of a Black rookie cop in a corrupt sheriff's station.",
+   "why": ""
+  },
+  {
+   "slug": "hole",
+   "title": "The Hole",
+   "year": 1998,
+   "director": "Tsai Ming-liang",
+   "categories": [
+    "Classic",
+    "Sci-fi"
+   ],
+   "description": "Musical numbers in a quarantined, rain-soaked Taipei.",
+   "why": "dystopian virus setting"
+  },
+  {
+   "slug": "lord-rings-fellowship-ring",
+   "title": "The Lord of the Rings: The Fellowship of the Ring",
+   "year": 2001,
+   "director": "Peter Jackson",
+   "categories": [
+    "Classic"
+   ],
+   "description": "The first chapter of Jackson's Middle-earth trilogy.",
+   "why": ""
+  },
+  {
+   "slug": "lord-rings-two-towers",
+   "title": "The Lord of the Rings: The Two Towers - Extended Edition",
+   "year": 2002,
+   "director": "Peter Jackson",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Helm's Deep, extended edition.",
+   "why": ""
+  },
+  {
+   "slug": "the-machine-girl",
+   "title": "The Machine Girl",
+   "year": 2008,
+   "director": "Noboru Iguchi",
+   "categories": [
+    "Horror"
+   ],
+   "description": "Japanese splatter: a schoolgirl with a machine-gun arm seeks revenge.",
+   "why": ""
+  },
+  {
+   "slug": "portrait-lady",
+   "title": "The Portrait of a Lady",
+   "year": 1996,
+   "director": "Jane Campion",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Campion's Henry James adaptation with Nicole Kidman.",
+   "why": ""
+  },
+  {
+   "slug": "straight-story",
+   "title": "The Straight Story",
+   "year": 1999,
+   "director": "David Lynch",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Lynch's tender true story of a man riding a lawnmower to his brother.",
+   "why": ""
+  },
+  {
+   "slug": "texas-chainsaw-massacre",
+   "title": "The Texas Chainsaw Massacre",
+   "year": 1974,
+   "director": "Tobe Hooper",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "Hooper's raw, sweltering original Leatherface nightmare.",
+   "why": ""
+  },
+  {
+   "slug": "to-die-for",
+   "title": "To Die For",
+   "year": 1995,
+   "director": "Gus Van Sant",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Nicole Kidman's murderous TV-weather-girl satire.",
+   "why": ""
+  },
+  {
+   "slug": "to-sleep-with-anger",
+   "title": "To Sleep with Anger",
+   "year": 1990,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Danny Glover as a charming trickster unsettling an L.A. family.",
+   "why": ""
+  },
+  {
+   "slug": "toute-une-nuit",
+   "title": "Toute une nuit",
+   "year": 1982,
+   "director": "Chantal Akerman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Akerman's mosaic of lovers on one hot Brussels night.",
+   "why": ""
+  },
+  {
+   "slug": "trainspotting",
+   "title": "Trainspotting",
+   "year": 1996,
+   "director": "Danny Boyle",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Boyle's manic Edinburgh heroin comedy.",
+   "why": ""
+  },
+  {
+   "slug": "uncle-boonmee-who-can-recall-his-past-lives",
+   "title": "Uncle Boonmee Who Can Recall His Past Lives",
+   "year": 2010,
+   "director": "Apichatpong Weerasethakul",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Ghosts and monkey-spirits gather around a dying man; Palme d'Or 2010.",
+   "why": "Cineville classic tag"
+  },
+  {
+   "slug": "victorian-psycho",
+   "title": "Victorian Psycho",
+   "year": 2026,
+   "director": "Zachary Wigon",
+   "categories": [
+    "Horror"
+   ],
+   "description": "Costume slasher with Maika Monroe as a murderous governess.",
+   "why": ""
+  },
+  {
+   "slug": "wattstax",
+   "title": "Wattstax",
+   "year": 1973,
+   "director": "Mel Stuart",
+   "categories": [
+    "Classic"
+   ],
+   "description": "The 1972 Stax 'Black Woodstock' concert in L.A.",
+   "why": ""
+  },
+  {
+   "slug": "women-of-the-la-rebellion-short-films",
+   "title": "Women Of The L.A. Rebellion: Short Films",
+   "year": null,
+   "director": "",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Five shorts by women filmmakers of the L.A. Rebellion movement.",
+   "why": "1970s–80s shorts"
+  },
+  {
+   "slug": "yi-yi",
+   "title": "Yi Yi",
+   "year": 2000,
+   "director": "Edward Yang",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Edward Yang's three-generation Taipei family epic.",
+   "why": ""
+  },
+  {
+   "slug": "quien-puede-matar-a-un-nino",
+   "title": "¿Quién puede matar a un niño?",
+   "year": 1976,
+   "director": "Narciso Ibáñez Serrador",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "Spanish cult horror: tourists on an island where the children kill.",
+   "why": ""
+  },
+  {
+   "slug": "clayface",
+   "title": "Clayface",
+   "year": 2026,
+   "director": "James Watkins",
+   "categories": [
+    "Horror"
+   ],
+   "description": "DC body-horror thriller about a disfigured Hollywood actor.",
+   "why": ""
+  },
+  {
+   "slug": "the-hunger-games-sunrise-on-the-reaping",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "year": 2026,
+   "director": "Francis Lawrence",
+   "categories": [
+    "Sci-fi"
+   ],
+   "description": "Dystopian prequel: Haymitch's Hunger Games.",
+   "why": "dystopian"
+  }
+ ],
+ "borderline": [
+  "Ebenezer (Ti West Christmas thriller, unclear if horror)",
+  "Wicker (fantasy comedy)",
+  "About Time (time-travel romcom)",
+  "A Ghost Story (ghost drama, not horror)",
+  "Broken Flowers, Linda Linda Linda, Mysterious Skin (2004–05, just under 25 years)"
+ ]
+}
