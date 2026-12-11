@@ -33,7 +33,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SITE_URL = "https://es24h.github.io/cv-sched/"
+SITE_URL = "https://es24h.com/cv-sched/"
 CAT_ORDER = ["Classic", "Horror", "Sci-fi"]
 
 

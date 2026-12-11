@@ -7,7 +7,7 @@ Every Tuesday morning a GitHub Action fetches the CV Amsterdam programme for the
 
 A scheduled Claude task then picks out the classics, horror and sci-fi films, saves them to `picks/<date>.json`, and runs `build.py`, which:
 
-- builds the web page in `docs/` (served by GitHub Pages at https://es24h.github.io/cv-sched/), with one page per week and the newest as `index.html`
+- builds the web page in `docs/` (served by GitHub Pages at https://es24h.com/cv-sched/), with one page per week and the newest as `index.html`
 - writes the email text, which the task then sends
 
 Screening times, venues and ticket links come from the data file named in the picks file, so the page and the email always match the data.
