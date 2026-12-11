@@ -1,0 +1,44 @@
+name: Probe feed fields (temporary)
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Save a raw sample of the feed
+        run: |
+          python - <<'EOF'
+          import json, datetime
+          from pathlib import Path
+          import fetch
+          day = datetime.datetime.now(fetch.TZ).date() + datetime.timedelta(days=1)
+          events = fetch.fetch_day(day)
+          # Keep a few events from different venues, untouched.
+          seen, sample = set(), []
+          for e in events:
+              v = ((e.get("_embedded") or {}).get("venue") or {}).get("name")
+              if v not in seen:
+                  seen.add(v); sample.append(e)
+              if len(sample) >= 6:
+                  break
+          Path("debug").mkdir(exist_ok=True)
+          Path("debug/feed-sample.json").write_text(json.dumps(sample, ensure_ascii=False, indent=1), encoding="utf-8")
+          print(len(events), "events;", len(sample), "saved")
+          EOF
+      - name: Commit sample
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add debug/
+          git diff --cached --quiet && exit 0
+          git commit -m "Feed sample for field check"
+          git push
