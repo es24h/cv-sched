@@ -1,0 +1,1085 @@
+[
+ {
+  "id": "82e60b5b-8808-4541-ac89-56b756226283",
+  "productionId": "ab2759f0-2452-4225-b89f-3117f5525ece",
+  "productionTypeId": "film",
+  "productionHint": {
+   "title": "Aftersun",
+   "universalIds": [
+    {
+     "type": "MACCSBOX",
+     "value": "36000714"
+    },
+    {
+     "type": "POS",
+     "value": "100295"
+    }
+   ]
+  },
+  "attributes": {
+   "tags": [
+    "special"
+   ],
+   "subtitles": [
+    "nl"
+   ]
+  },
+  "localizableAttributes": {},
+  "venueId": "3c7714e3-515b-4e1a-9ae5-dfb5bf73d575",
+  "ticketingUrl": "https://tickets.lab111.nl/labcinema/nl/flow_configs/webshop/steps/start/show/1333095",
+  "startDate": "2026-12-12T09:05:00.000Z",
+  "endDate": "2026-12-12T10:47:00.000Z",
+  "isHidden": false,
+  "createdAt": "2026-12-02T14:53:19.644Z",
+  "updatedAt": "2026-12-08T09:50:57.472Z",
+  "_links": {
+   "self": {
+    "href": "/events/82e60b5b-8808-4541-ac89-56b756226283?embed[venue]=true&embed[production]=true"
+   },
+   "production": {
+    "href": "/productions/ab2759f0-2452-4225-b89f-3117f5525ece"
+   },
+   "productionType": {
+    "href": "/productionTypes/film"
+   },
+   "venue": {
+    "href": "/venues/3c7714e3-515b-4e1a-9ae5-dfb5bf73d575"
+   }
+  },
+  "_embedded": {
+   "production": {
+    "id": "ab2759f0-2452-4225-b89f-3117f5525ece",
+    "slug": "aftersun",
+    "title": "Aftersun",
+    "attributes": {
+     "cast": [
+      "Paul Mescal",
+      "Frankie Corio"
+     ],
+     "duration": 96,
+     "directors": [
+      "Charlotte Wells"
+     ],
+     "highlights": [
+      {
+       "type": "filmOfTheWeek",
+       "author": "",
+       "endDate": "2023-03-01",
+       "startDate": "2023-02-23"
+      },
+      {
+       "type": "tip",
+       "author": "Jente",
+       "endDate": null,
+       "startDate": null
+      }
+     ],
+     "releaseYear": 2022,
+     "premiereDate": "2023-02-23",
+     "spokenLanguages": [
+      "en"
+     ]
+    },
+    "localizableAttributes": {
+     "description": "Herinneringen aan een zomervakantie smaken vaak zo zoet als het eerste raketje na een lange dag vol chloor, heet zand en gelukzaligheid. Zo ook in _Aftersun_, waarin Sophie (Frankie Corio) terugdenkt aan die ene vakantie in Turkije, die ze als tiener met haar vader Calum (Paul Mescal) doorbracht. \n\nDoor de waas van zwembadwater en kinderlijke naïviteit van toen zag ze misschien niet dat Calum het iets minder naar zijn zin had. Tot ze twintig jaar later door de fotoalbums bladert, en de grotemensenproblemen komen bovendrijven.",
+     "editorsNote": "",
+     "shortDescription": "Sophie blikt terug op een luie vakantie met haar vader, en de dingen die ze als puber niet zag.",
+     "highlightDescriptions": {
+      "tip": "Ik ging op vakantie en kreeg mee: een eerste zoen, een polaroid en het besef dat ik mijn ouders nooit helemaal zal kennen.",
+      "filmOfTheWeek": "Herinneringen aan een zomervakantie zijn vaak zo zoet als het eerste raketje na een dag vol chloorwater en heet zand. Macarena in de minidisco, de onmiskenbare geur van zonnebrandcrème, je allereerste lauwe biertje: het komt weer tot leven bij het zien van die ene vergeelde foto. In *Aftersun*, het bitterzoete debuut van Charlotte Wells, zijn het oude videobanden die bij dertiger Sophie herinneringen aan een vakantie in Turkije doen herleven. In korrelige beelden ziet ze hoe een elfjarige Sophie (Frankie Corio) de tijd van haar leven heeft met haar vader (Paul Mescal), en met de oudere jongens uit het resort. Sophie zoomt uit, pauzeert en spoelt terug, maar waar haar vader aan denkt als hij ’s avonds op de rand van het balkon gaat staan, blijft buiten beeld. *Aftersun* is een vastberaden poging alles wat niet op een videoband past tóch vast te leggen, al is het slechts in Sophie’s verbleekte geheugen. Een film over de nagloed van een vergeten zomer, die nog lang op je wangen blijft branden."
+     }
+    },
+    "productionTypeId": "film",
+    "assets": {
+     "poster": {
+      "id": "d4fb8706-df7c-47a1-bc68-b25a6907a99a",
+      "url": "https://culturekit-assets.imgix.net/1/assets/8c106286-1167-4da1-938a-08f7eb201f3a.jpg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2024-08-20T15:10:56.715Z",
+      "updatedAt": "2024-08-20T15:10:56.715Z",
+      "_links": {
+       "self": {
+        "href": "/assets/d4fb8706-df7c-47a1-bc68-b25a6907a99a"
+       }
+      }
+     },
+     "cover": {
+      "id": "a732a589-e527-42dd-a695-30ccb054ca7e",
+      "url": "https://culturekit-assets.imgix.net/1/assets/0148cfc1-25b0-4c07-a0dd-23f38652392a.jpeg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2024-08-20T15:10:55.934Z",
+      "updatedAt": "2024-08-20T15:10:55.934Z",
+      "_links": {
+       "self": {
+        "href": "/assets/a732a589-e527-42dd-a695-30ccb054ca7e"
+       }
+      }
+     },
+     "trailer": {
+      "id": "dcb1d788-c6c1-478b-a7d6-9ddf30ebc8e1",
+      "url": "https://culturekit-assets.imgix.net/1/assets/7e4c68eb-1d7b-4f2f-a162-3ca152dcbfeb.mp4",
+      "mimeType": "video/mp4",
+      "createdAt": "2024-09-19T15:10:32.925Z",
+      "updatedAt": "2024-09-19T15:10:32.925Z",
+      "_links": {
+       "self": {
+        "href": "/assets/dcb1d788-c6c1-478b-a7d6-9ddf30ebc8e1"
+       }
+      }
+     }
+    },
+    "universalIds": [
+     {
+      "type": "MACCSBOX",
+      "value": "36000714"
+     }
+    ],
+    "createdAt": "2023-11-20T09:20:09.863Z",
+    "updatedAt": "2026-11-11T15:38:17.134Z",
+    "_links": {
+     "self": {
+      "href": "/productions/ab2759f0-2452-4225-b89f-3117f5525ece"
+     },
+     "events": {
+      "href": "/productions/ab2759f0-2452-4225-b89f-3117f5525ece/events"
+     }
+    }
+   },
+   "venue": {
+    "id": "3c7714e3-515b-4e1a-9ae5-dfb5bf73d575",
+    "name": "LAB111",
+    "address": {
+     "street": "Arie Biemondstraat",
+     "houseNumber": "111",
+     "postalCode": "1054 PD",
+     "city": "Amsterdam",
+     "country": "NL",
+     "latitude": 52.3636724,
+     "longitude": 4.8672486
+    },
+    "attributes": {
+     "website": "http://www.lab111.nl"
+    },
+    "localizableAttributes": {
+     "intro": "De place to be voor de grootste Cineville-fans. Hier vind je film in iedere hoek, op ieder plankje en iedere muur.",
+     "ticketInfo": "",
+     "description": "**Reserveren**  \nCinevillepashouders kunnen tickets reserveren via [lab111.nl](http://www.lab111.nl/tickets). Vergeet niet om je Cineville-reservering te activeren door je ticket op te halen bij de kassa of The Matrix-ticketzuil. Als je pas niet is gescand, loopt LAB111 de inkomsten mis.\n\nBen je verhinderd of maak je nieuwe plannen? Via de mail die je ontving van LAB kan je je reservering annuleren. Zo maak je plaats voor een andere filmliefhebber die op zoek is naar een plekje. \n\n[Bar Strangelove](https://www.lab111.nl/strangelove/) serveert iedere dag zuurdesem pizza’s uit de Italiaanse steenoven. Op woensdag krijg je korting met je pas!\n\n**Toegankelijkheid**\nVanwege de vele trappen in het monumentale pand is LAB111 helaas moeilijk toegankelijk voor rolstoelgebruikers. Er is geen lift in het pand aanwezig.",
+     "shortDescription": "De place to be voor de grootste Cineville-fans. Hier vind je film in iedere hoek, op ieder plankje en iedere muur."
+    },
+    "slug": "lab-111",
+    "isHidden": false,
+    "createdAt": "2023-09-21T12:22:19.171Z",
+    "updatedAt": "2026-08-03T14:50:34.984Z",
+    "assets": {
+     "cover": {
+      "id": "ed3d5a25-794f-4841-897b-aee770f47b0e",
+      "url": "https://culturekit-assets.imgix.net/1/assets/c3a699f5-c3ab-49af-a040-87a0d3dab8b9.jpg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2023-11-20T10:42:50.777Z",
+      "updatedAt": "2023-11-20T10:42:50.777Z",
+      "_links": {
+       "self": {
+        "href": "/assets/ed3d5a25-794f-4841-897b-aee770f47b0e"
+       }
+      }
+     }
+    },
+    "_links": {
+     "self": {
+      "href": "/venues/3c7714e3-515b-4e1a-9ae5-dfb5bf73d575"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "27ea4c5b-bfd3-491b-b066-7bae29387d81",
+  "productionId": "9da0812b-e530-4829-9bad-4a2bb67d73e0",
+  "productionTypeId": "film",
+  "productionHint": {
+   "title": "NAZA",
+   "universalIds": [
+    {
+     "type": "MACCSBOX",
+     "value": "82010159"
+    },
+    {
+     "type": "POS",
+     "value": "124058"
+    }
+   ]
+  },
+  "attributes": {
+   "tags": [],
+   "subtitles": [
+    "nl"
+   ]
+  },
+  "localizableAttributes": {},
+  "venueId": "a1467fa6-102e-45f7-8a5d-a5665d828dd2",
+  "ticketingUrl": "https://kaarten.eyefilm.nl/eye/nl/flow_configs/webshop/steps/order/show/1334720",
+  "startDate": "2026-12-12T09:15:00.000Z",
+  "endDate": "2026-12-12T10:40:00.000Z",
+  "isHidden": false,
+  "createdAt": "2026-12-07T12:34:06.365Z",
+  "updatedAt": "2026-12-10T12:41:05.403Z",
+  "_links": {
+   "self": {
+    "href": "/events/27ea4c5b-bfd3-491b-b066-7bae29387d81?embed[venue]=true&embed[production]=true"
+   },
+   "production": {
+    "href": "/productions/9da0812b-e530-4829-9bad-4a2bb67d73e0"
+   },
+   "productionType": {
+    "href": "/productionTypes/film"
+   },
+   "venue": {
+    "href": "/venues/a1467fa6-102e-45f7-8a5d-a5665d828dd2"
+   }
+  },
+  "_embedded": {
+   "production": {
+    "id": "9da0812b-e530-4829-9bad-4a2bb67d73e0",
+    "slug": "naza",
+    "title": "Naza",
+    "attributes": {
+     "cast": [],
+     "duration": 80,
+     "directors": [
+      "Yuval Abraham",
+      "Rachel Szor"
+     ],
+     "highlights": [
+      {
+       "type": "tip",
+       "author": "Emin",
+       "endDate": null,
+       "startDate": null
+      },
+      {
+       "type": "filmOfTheWeek",
+       "author": "",
+       "endDate": "2026-10-07",
+       "startDate": "2026-10-01"
+      }
+     ],
+     "releaseYear": 2026,
+     "premiereDate": "2026-10-01",
+     "spokenLanguages": [
+      "he"
+     ]
+    },
+    "localizableAttributes": {
+     "description": "Op de daken van Tel Aviv, ver van het oorlogsgebied, voeren Israëlische militairen ’s nachts geheime gesprekken. Stap voor stap wordt zichtbaar hoe binnen het leger en de inlichtingendiensten wordt bepaald wie een doelwit is, welke technologieën en procedures daarbij worden ingezet en hoeveel burgerslachtoffers een aanval mag kosten. Tientallen tot soms honderden Palestijnse burgers kunnen daarbij als een aanvaardbare prijs voor het uitschakelen van één doelwit worden beschouwd. _Naza_ stelt daarmee de pijnlijke vraag: hoe kan het doden van onschuldige burgers binnen een militair apparaat zo genormaliseerd raken dat het niet langer als een moreel of juridisch probleem wordt gezien?\n\nDe titel verwijst naar Nezek Agavi, ‘collateral damage’, de Israëlische militaire term voor het verwachte aantal burgerslachtoffers van een luchtaanval. De term staat daarmee symbool voor de ontmenselijking die diep in het systeem is ingebakken: burgerdoden zijn geen tragisch neveneffect, maar een voorzien en aanvaard onderdeel van militaire operaties. \n\n_Naza_ van makers Yuval Abraham en Rachel Szor (_No Other Land_) ging in première op het Filmfestival van Venetië, waar de film de Special Jury Prize won.",
+     "editorsNote": "",
+     "shortDescription": "24 Israëlische soldaten getuigen voor de camera van _No Other Land_-makers Yuval Abraham en Rachel Szor over hun aanvallen op Gaza.",
+     "highlightDescriptions": {
+      "tip": "Ga dit zien, vandaag nog. Wat in het duister werd berekend, trekt _Naza_ koud en onvermoeibaar voor het voetlicht.",
+      "filmOfTheWeek": "_Naza_ heeft haast. Dringende haast. Vijf weken geleden wist vrijwel niemand dat deze documentaire bestond, begin deze maand ging-ie in première op het filmfestival van Venetië en nu al draait de film in Cineville. Tussen 2023 en 2025 werd _Naza_ in het diepste geheim opgenomen op de daken van Tel Aviv. Hoog boven de stad en laat in de avond voeren 24 Israëlische soldaten er gesprekken met regisseur Yuval Abraham over hun rol in de verwoesting van Gaza. Ze zijn te zien als zwarte schaduwen. Hun stemmen zijn vervormd, maar de kilheid klinkt er nog steeds in door. Tussendoor zoomt de camera in op woontorens met inwoners die rustig binnen hun vier muren leven, het beeld van een maatschappij die comfortabel op afstand blijft. Regisseurs Abraham en Rachel Szor leggen zo de ontspoorde werkelijkheid van het land en van het leger bloot. De soldaten vertellen over de (AI-)systemen die ze gebruiken om uit te rekenen hoeveel burgerdoden er bij een aanval zullen en mogen vallen – soms wel 500 mensenlevens voor één persoon. ‘500 Naza voor één doelwit’, zeggen ze dan. Na de première in Venetië en een 25 minuten durende ovatie wil de Israëlische overheid de paspoorten van de makers innemen en worden familieleden van Abraham en Szor thuis opgezocht door woedende mensen. Er wordt alles aan gedaan om deze film en de makers het zwijgen op te leggen. En precies daarom heeft _Naza_ haast: zie 'm nu, vandaag nog."
+     }
+    },
+    "productionTypeId": "film",
+    "assets": {
+     "cover": {
+      "id": "3e075dd7-5b05-4708-bc34-bbff7b8fa5c8",
+      "url": "https://culturekit-assets.imgix.net/1/assets/e865c6eb-76ce-48ee-8851-ed4d8a0ee69a.jpg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-09-23T09:59:42.978Z",
+      "updatedAt": "2026-09-23T09:59:42.978Z",
+      "_links": {
+       "self": {
+        "href": "/assets/3e075dd7-5b05-4708-bc34-bbff7b8fa5c8"
+       }
+      }
+     },
+     "poster": {
+      "id": "b7822053-08bb-41ac-8fea-acbabc09ab21",
+      "url": "https://culturekit-assets.imgix.net/1/assets/5383242a-88e7-42c0-a59e-1bada6387801.jpg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-09-28T11:19:03.645Z",
+      "updatedAt": "2026-09-28T11:19:03.645Z",
+      "_links": {
+       "self": {
+        "href": "/assets/b7822053-08bb-41ac-8fea-acbabc09ab21"
+       }
+      }
+     },
+     "trailer": {
+      "id": "40ce24d0-4e19-4254-8014-e0cd3148edbd",
+      "url": "https://culturekit-assets.imgix.net/1/assets/68d8c130-3d93-4595-891d-63b0f52d4743.mp4",
+      "mimeType": "video/mp4",
+      "createdAt": "2026-09-28T11:18:54.588Z",
+      "updatedAt": "2026-09-28T11:18:54.588Z",
+      "_links": {
+       "self": {
+        "href": "/assets/40ce24d0-4e19-4254-8014-e0cd3148edbd"
+       }
+      }
+     }
+    },
+    "universalIds": [],
+    "createdAt": "2026-09-15T14:41:22.387Z",
+    "updatedAt": "2026-10-29T08:50:54.130Z",
+    "_links": {
+     "self": {
+      "href": "/productions/9da0812b-e530-4829-9bad-4a2bb67d73e0"
+     },
+     "events": {
+      "href": "/productions/9da0812b-e530-4829-9bad-4a2bb67d73e0/events"
+     }
+    }
+   },
+   "venue": {
+    "id": "a1467fa6-102e-45f7-8a5d-a5665d828dd2",
+    "name": "Eye",
+    "address": {
+     "street": "IJpromenade",
+     "houseNumber": "1",
+     "postalCode": "1031 KT",
+     "city": "Amsterdam",
+     "country": "NL",
+     "latitude": 52.384335,
+     "longitude": 4.900812
+    },
+    "attributes": {
+     "website": "http://www.eyefilm.nl"
+    },
+    "localizableAttributes": {
+     "intro": "Een futuristisch filmpaleis aan het IJ, met meer dan genoeg plek voor klassiekers, avantgarde en kaskrakers.  Buiten de filmzalen kan je je vergapen aan een spectaculair uitzicht, ronddolen in de expositieruimte of je verliezen in de shop vol filmdingetjes.",
+     "ticketInfo": "",
+     "description": "**Tickets**\nCinevillepashouders kunnen tickets reserveren via de website [van Eye Filmmuseum](https://www.eyefilm.nl/nl/whats-on). Vergeet niet om je Cineville-reservering te activeren door je ticket op te halen bij de kassa of via de Cineville-zuil. Als je pas niet is gescand, loopt Eye de inkomsten mis.\n\nBen je verhinderd of maak je nieuwe plannen? Via de mail die je ontving van het filmtheater kan je je reservering annuleren. Zo maak je plaats voor een andere filmliefhebber die op zoek is naar een plekje.   \n  \nCineville is geldig voor de meeste reguliere filmvoorstellingen, soms betaal je een kleine toeslag, bijvoorbeeld bij voorstellingen met 70mm of vertoningen met live muziek. Zie voor alle kaartprijzen en geldige kortingspassen: [eyefilm.nl/tickets](http://eyefilm.nl/tickets).\n\nEye verleent geen restitutie op betaalde toeslagen bij het niet of te laat afhalen van je reservering.\n\n**Toegankelijkheid**  \nHet volledige gebouw van Eye is toegankelijk voor mensen in een rolstoel. De lift om bij de ontvangstbalie te komen bevindt zich rechts naast de trap van de hoofdentree. \n\nVooraf reserveren is niet noodzakelijk, maar als je je komst even meldt via info@eyefilm.nl zorgt Eye ervoor dat er iemand klaarstaat.\n\nMeer informatie over de toegankelijkheid is te vinden op de [website](https://www.eyefilm.nl/nl/plan-je-bezoek/toegankelijkheid).\n\nBezoekers met een visuele of auditieve beperking kunnen gebruik maken van de gratis apps [Subcatch](https://subcatch.nl/) en [Earcatch](https://www.earcatch.nl/).\n\nFoto: Brenda van Leeuwen",
+     "shortDescription": "Een futuristisch filmpaleis aan het IJ, met meer dan genoeg plek voor klassiekers, avantgarde en kaskrakers"
+    },
+    "slug": "eye",
+    "isHidden": false,
+    "createdAt": "2023-09-22T11:06:58.280Z",
+    "updatedAt": "2026-08-03T14:50:34.984Z",
+    "assets": {
+     "cover": {
+      "id": "b22cb90e-c3ef-4fa0-a238-5e5a4aa1e06b",
+      "url": "https://culturekit-assets.imgix.net/1/assets/29429400-f6dd-4020-b4f7-a88f620d52b9.jpeg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2025-12-03T06:21:45.307Z",
+      "updatedAt": "2025-12-03T06:21:45.306Z",
+      "_links": {
+       "self": {
+        "href": "/assets/b22cb90e-c3ef-4fa0-a238-5e5a4aa1e06b"
+       }
+      }
+     }
+    },
+    "_links": {
+     "self": {
+      "href": "/venues/a1467fa6-102e-45f7-8a5d-a5665d828dd2"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "0094f6ac-e2de-4aaa-bfa2-e1a3585dd4b0",
+  "productionId": "bab01669-af08-4681-ae6c-1455b22a5406",
+  "productionTypeId": "film",
+  "productionHint": {
+   "title": "Nagi Notes",
+   "universalIds": [
+    {
+     "type": "MACCSBOX",
+     "value": "53000023"
+    },
+    {
+     "type": "POS",
+     "value": "125434"
+    }
+   ]
+  },
+  "attributes": {
+   "tags": [],
+   "subtitles": [
+    "nl"
+   ]
+  },
+  "localizableAttributes": {},
+  "venueId": "085e38ae-6d70-47a8-bd04-7f03a8d46c83",
+  "ticketingUrl": "https://tickets.ketelhuis.nl/ketelhuis/nl/flow_configs/webshop/steps/start/show/1334258",
+  "startDate": "2026-12-12T09:30:00.000Z",
+  "endDate": "2026-12-12T11:26:00.000Z",
+  "isHidden": false,
+  "createdAt": "2026-12-07T11:21:44.263Z",
+  "updatedAt": "2026-12-07T11:21:45.575Z",
+  "_links": {
+   "self": {
+    "href": "/events/0094f6ac-e2de-4aaa-bfa2-e1a3585dd4b0?embed[venue]=true&embed[production]=true"
+   },
+   "production": {
+    "href": "/productions/bab01669-af08-4681-ae6c-1455b22a5406"
+   },
+   "productionType": {
+    "href": "/productionTypes/film"
+   },
+   "venue": {
+    "href": "/venues/085e38ae-6d70-47a8-bd04-7f03a8d46c83"
+   }
+  },
+  "_embedded": {
+   "production": {
+    "id": "bab01669-af08-4681-ae6c-1455b22a5406",
+    "slug": "nagi-notes",
+    "title": "Nagi Notes",
+    "attributes": {
+     "cast": [
+      "Shizuka Ishibashi",
+      "Takako Matsu",
+      "Kiyora Fujiwara",
+      "Waku Kawaguchi"
+     ],
+     "duration": 110,
+     "directors": [
+      "Koji Fukada"
+     ],
+     "highlights": [
+      {
+       "type": "upcomingFilm",
+       "author": "",
+       "endDate": "2026-11-26",
+       "startDate": null
+      }
+     ],
+     "releaseYear": 2026,
+     "premiereDate": "2026-11-26",
+     "spokenLanguages": [
+      "ja-JP"
+     ]
+    },
+    "localizableAttributes": {
+     "description": "Even tot rust komen in dorpje Nagi met architect Yuri, beeldhouwer Yoriko en een flinke lading oud zeer in de koffer.\n\nBeeldhouwer Yoriko woont in het Japanse dorpje Nagi, waar ze wordt achtervolgd door een verbroken liefde die ze maar niet kan verwerken. Wanneer haar ex-schoonzus Yuri vanuit Tokio afreist, komen beide vrouwen op een kruispunt te staan. Zoekend naar een manier om het verleden los te laten en zichzelf te herpakken, verandert Yuri’s korte vlucht uit de stad in een stille, keiharde confrontatie met verlies en de vraag wat nu te doen.",
+     "editorsNote": "",
+     "shortDescription": "Even tot rust komen in dorpje Nagi met architect Yuri, beeldhouwer Yoriko en een flinke lading oud zeer in de koffer.",
+     "highlightDescriptions": {
+      "tip": "",
+      "filmOfTheWeek": ""
+     }
+    },
+    "productionTypeId": "film",
+    "assets": {
+     "cover": {
+      "id": "4416df46-72a9-4ae8-8437-5c77e78eae4a",
+      "url": "https://culturekit-assets.imgix.net/1/assets/7813a070-71dc-453e-8d2c-1d374d2128a4.jpg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-08-21T12:33:43.426Z",
+      "updatedAt": "2026-08-21T12:33:43.426Z",
+      "_links": {
+       "self": {
+        "href": "/assets/4416df46-72a9-4ae8-8437-5c77e78eae4a"
+       }
+      }
+     },
+     "poster": {
+      "id": "167c3b06-c94a-4a81-9859-3f910026c232",
+      "url": "https://culturekit-assets.imgix.net/1/assets/276c42c4-068f-4b1a-a870-813cdc2d30b1.jpg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-10-14T12:21:59.130Z",
+      "updatedAt": "2026-10-14T12:21:59.130Z",
+      "_links": {
+       "self": {
+        "href": "/assets/167c3b06-c94a-4a81-9859-3f910026c232"
+       }
+      }
+     },
+     "trailer": {
+      "id": "f7268d88-05e8-46e2-bf95-a6929dddac66",
+      "url": "https://culturekit-assets.imgix.net/1/assets/f7eea9bb-671b-41e4-a64b-24e1f928cdcd.mp4",
+      "mimeType": "video/mp4",
+      "createdAt": "2026-10-14T12:22:04.187Z",
+      "updatedAt": "2026-10-14T12:22:04.187Z",
+      "_links": {
+       "self": {
+        "href": "/assets/f7268d88-05e8-46e2-bf95-a6929dddac66"
+       }
+      }
+     }
+    },
+    "universalIds": [
+     {
+      "type": "MACCSBOX",
+      "value": "53000023"
+     }
+    ],
+    "createdAt": "2026-08-21T12:15:10.459Z",
+    "updatedAt": "2026-12-02T21:15:55.447Z",
+    "_links": {
+     "self": {
+      "href": "/productions/bab01669-af08-4681-ae6c-1455b22a5406"
+     },
+     "events": {
+      "href": "/productions/bab01669-af08-4681-ae6c-1455b22a5406/events"
+     }
+    }
+   },
+   "venue": {
+    "id": "085e38ae-6d70-47a8-bd04-7f03a8d46c83",
+    "name": "Het Ketelhuis",
+    "address": {
+     "street": "Pazzanistraat",
+     "houseNumber": "4",
+     "postalCode": "1014 DB",
+     "city": "Amsterdam",
+     "country": "NL",
+     "latitude": 52.3863104,
+     "longitude": 4.8736349
+    },
+    "attributes": {
+     "website": "http://www.ketelhuis.nl"
+    },
+    "localizableAttributes": {
+     "intro": "Hét podium voor Nederlandse film en televisie, met een warm hart voor Europese kwaliteitsfilm.",
+     "ticketInfo": "",
+     "description": "**Reserveren**  \nCinevillepashouders kunnen tickets reserveren via de website van [Het Ketelhuis](https://www.ketelhuis.nl/). Vergeet niet om je Cineville-reservering te activeren door je ticket op te halen bij de kassa of de Cineville-zuil. Als je pas niet is gescand, loopt Het Ketelhuis de inkomsten mis.\n\nBen je verhinderd of maak je nieuwe plannen? Via de mail die je ontving van het filmtheater kan je je reservering annuleren. Zo maak je plaats voor een andere filmliefhebber die op zoek is naar een plekje.\n\n**Toegankelijkheid**\nIn elke zaal van Het Ketelhuis kan een rolstoelplek worden gecreëerd op de eerste rij – meld je daarvoor minimaal 15 minuten voor aanvang van de voorstelling bij de bioscoopkassa. De foyer (uitgezonderd ons podium en het entresol), zaal 2 en zaal 3 bevinden zich op de begane grond. Zaal 1 is op de eerste verdieping en is bereikbaar met een lift voor personen met een beperking. Deze lift heeft echter een beperkte omvang en kan een max. gewicht van 150 kg aan. Deze lift voor personen met een beperking is daardoor helaas niet geschikt voor elektrische rolstoelen. Wil je weten in welke zaal een film draait? Bel dan de reserveringslijn van Het Ketelhuis: 020-6840090.\n\nAangepaste toilet\nOp de begane grond is er een aangepast toilet. De sleutel hiervan is verkrijgbaar aan de bar.\n\nParkeerplaats voor personen met een beperking\nNaast Het Ketelhuis bij de fietsenstalling bevindt zich een parkeerplaats voor personen met een beperking. Bereikbaar vanaf de Westergasbrug, meld je vervolgens bij de portier. Je kunt maximaal 3 uur van deze plek gebruik maken.\n\nFoto: Brenda van Leeuwen",
+     "shortDescription": "Hét podium voor Nederlandse film en televisie, met een warm hart voor Europese film."
+    },
+    "slug": "het-ketelhuis",
+    "isHidden": false,
+    "createdAt": "2023-09-24T07:20:07.405Z",
+    "updatedAt": "2026-08-03T14:50:34.984Z",
+    "assets": {
+     "cover": {
+      "id": "fa96450d-862e-4b10-bd0c-7cbd9c65075d",
+      "url": "https://culturekit-assets.imgix.net/1/assets/c1b2f46b-82c9-4718-9015-3d45e7d8ac3c.jpeg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-01-13T15:13:10.302Z",
+      "updatedAt": "2026-01-13T15:13:10.298Z",
+      "_links": {
+       "self": {
+        "href": "/assets/fa96450d-862e-4b10-bd0c-7cbd9c65075d"
+       }
+      }
+     }
+    },
+    "_links": {
+     "self": {
+      "href": "/venues/085e38ae-6d70-47a8-bd04-7f03a8d46c83"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "c1f03865-6727-439c-8668-69b63e0f0122",
+  "productionId": "7384a526-0b6a-48c7-b2d7-44e162493d62",
+  "productionTypeId": "film",
+  "productionHint": {
+   "title": "The Year of the Ghost",
+   "universalIds": [
+    {
+     "type": "POS",
+     "value": "9786910"
+    }
+   ]
+  },
+  "attributes": {},
+  "localizableAttributes": {},
+  "venueId": "b393adf4-8acd-4beb-8e26-6149510f7ae0",
+  "ticketingUrl": "https://tickets.debalie.nl/Show/Details/11840210?utm_source=Cineville&utm_campaign=ticketlink",
+  "startDate": "2026-12-12T09:30:00.000Z",
+  "endDate": "2026-12-12T11:13:00.000Z",
+  "isHidden": false,
+  "createdAt": "2026-12-07T14:14:10.671Z",
+  "updatedAt": "2026-12-07T14:14:10.693Z",
+  "_links": {
+   "self": {
+    "href": "/events/c1f03865-6727-439c-8668-69b63e0f0122?embed[venue]=true&embed[production]=true"
+   },
+   "production": {
+    "href": "/productions/7384a526-0b6a-48c7-b2d7-44e162493d62"
+   },
+   "productionType": {
+    "href": "/productionTypes/film"
+   },
+   "venue": {
+    "href": "/venues/b393adf4-8acd-4beb-8e26-6149510f7ae0"
+   }
+  },
+  "_embedded": {
+   "production": {
+    "id": "7384a526-0b6a-48c7-b2d7-44e162493d62",
+    "slug": "the-year-of-the-ghost",
+    "title": "The Year of the Ghost",
+    "attributes": {
+     "cast": [],
+     "duration": 93,
+     "directors": [
+      "Louis Hothothot"
+     ],
+     "highlights": [],
+     "releaseYear": 2026,
+     "premiereDate": "2026-11-19",
+     "spokenLanguages": [
+      "zh"
+     ]
+    },
+    "localizableAttributes": {
+     "description": "In 2022 keert filmmaker Louis Hothothot terug naar China omdat zijn vader ernstig ziek is, maar mist door de verplichte quarantaine diens overlijden en begrafenis. Na het verlies zoeken de achtergebleven gezinsleden ieder hun eigen weg. \n\nHothothots moeder verhuist naar het dorp waar haar man begraven ligt, omdat ze gelooft dat zijn geest er nog rondwaart en verzorging nodig heeft. Zijn zus blijft achter in Beijing. Als matchmaker helpt ze anderen met het vinden van de liefde, terwijl ze zelf verstrikt zit tussen de verwachtingen die haar als dochter worden opgelegd en haar verlangen naar een eigen gezin. Zelf doolt Louis als een verdwaald schaap tussen Europa en China en wordt hij geconfronteerd met de vraag: wie zorgt er nu voor zijn moeder?",
+     "editorsNote": "",
+     "shortDescription": "Na het verlies van zijn vader zoeken filmmaker Louis Hothothot, zijn moeder en zijn zus ieder hun eigen weg. ",
+     "highlightDescriptions": {
+      "tip": "",
+      "filmOfTheWeek": ""
+     }
+    },
+    "productionTypeId": "film",
+    "assets": {
+     "cover": {
+      "id": "a3613645-e544-44bf-bcc5-2b4bde598ac2",
+      "url": "https://culturekit-assets.imgix.net/1/assets/19976555-f3ad-43ec-a8b1-61792842c33a.jpg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-10-15T09:34:43.164Z",
+      "updatedAt": "2026-10-15T09:34:43.164Z",
+      "_links": {
+       "self": {
+        "href": "/assets/a3613645-e544-44bf-bcc5-2b4bde598ac2"
+       }
+      }
+     },
+     "poster": {
+      "id": "0f3e3966-25be-4f54-8f2e-aa007678e16f",
+      "url": "https://culturekit-assets.imgix.net/1/assets/f57f22d4-5897-45f3-b157-71154f15fc83.jpg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-10-15T09:34:45.532Z",
+      "updatedAt": "2026-10-15T09:34:45.532Z",
+      "_links": {
+       "self": {
+        "href": "/assets/0f3e3966-25be-4f54-8f2e-aa007678e16f"
+       }
+      }
+     },
+     "trailer": {
+      "id": "989de847-68bf-4676-882b-3d075f983e07",
+      "url": "https://culturekit-assets.imgix.net/1/assets/6eaafa7b-3d28-4581-8cea-5a9516657652.mp4",
+      "mimeType": "video/mp4",
+      "createdAt": "2026-11-11T08:59:55.669Z",
+      "updatedAt": "2026-11-11T08:59:55.669Z",
+      "_links": {
+       "self": {
+        "href": "/assets/989de847-68bf-4676-882b-3d075f983e07"
+       }
+      }
+     }
+    },
+    "universalIds": [
+     {
+      "type": "MACCSBOX",
+      "value": "10000455"
+     }
+    ],
+    "createdAt": "2026-10-15T09:33:26.284Z",
+    "updatedAt": "2026-11-25T21:04:08.400Z",
+    "_links": {
+     "self": {
+      "href": "/productions/7384a526-0b6a-48c7-b2d7-44e162493d62"
+     },
+     "events": {
+      "href": "/productions/7384a526-0b6a-48c7-b2d7-44e162493d62/events"
+     }
+    }
+   },
+   "venue": {
+    "id": "b393adf4-8acd-4beb-8e26-6149510f7ae0",
+    "name": "De Balie",
+    "address": {
+     "street": "Kleine Gartmanplantsoen",
+     "houseNumber": "10",
+     "postalCode": "1017RR",
+     "city": "Amsterdam",
+     "country": "NL",
+     "latitude": 52.3630433,
+     "longitude": 4.8828596
+    },
+    "attributes": {
+     "website": "http://www.debalie.nl"
+    },
+    "localizableAttributes": {
+     "intro": "De Balie Cinema is dé plek voor grensverleggende films en documentaires. Hier kom je alles te weten over kwesties die spelen in binnen- en buitenland en kan je voor of na de voorstelling in gesprek met internationale gasten en experts.",
+     "ticketInfo": "",
+     "description": "**Tickets**  \nCinevillepashouders kunnen tickets reserveren via [de website van De Balie](https://debalie.nl/cinema/). Vergeet niet om je Cineville-reservering te activeren door je ticket op te halen bij de kassa. Als je bezoek niet is geregistreerd, loopt De Balie de inkomsten mis.\n\nBen je verhinderd of maak je nieuwe plannen? Via de mail die je ontving van het filmtheater kan je je reservering annuleren. Zo maak je plaats voor een andere filmliefhebber die op zoek is naar een plekje.\n  \n**Toegankelijkheid**  \nDe Balie is goed toegankelijk voor bezoekers met een beperking. De hoofdingang van het gebouw heeft een lift. Alle zalen zijn bereikbaar via trapliften en er is een aangepast toilet aanwezig.\n\nBezoekers met een visuele of auditieve beperking kunnen gebruik maken van de gratis apps [Subcatch](https://subcatch.nl/) en [Earcatch](https://www.earcatch.nl/).\n\nFoto: Brenda van Leeuwen",
+     "shortDescription": "Dé plek voor grensverleggende films en documentaires met sterke maatschappelijke thema’s."
+    },
+    "slug": "de-balie",
+    "isHidden": false,
+    "createdAt": "2023-09-21T13:25:44.240Z",
+    "updatedAt": "2026-08-03T14:50:34.984Z",
+    "assets": {
+     "cover": {
+      "id": "c05eff2b-b19d-47b6-a36d-92f57ca2bc0d",
+      "url": "https://culturekit-assets.imgix.net/1/assets/d8484346-552b-4370-96bc-9e5be6e9cc18.jpeg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2025-07-29T07:04:32.458Z",
+      "updatedAt": "2025-07-29T07:04:32.454Z",
+      "_links": {
+       "self": {
+        "href": "/assets/c05eff2b-b19d-47b6-a36d-92f57ca2bc0d"
+       }
+      }
+     }
+    },
+    "_links": {
+     "self": {
+      "href": "/venues/b393adf4-8acd-4beb-8e26-6149510f7ae0"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "f81a8593-2000-4533-b991-5ecf2d8c98c6",
+  "productionId": "23b7a56c-10de-4f28-b131-ecf2a57f2980",
+  "productionTypeId": "film",
+  "productionHint": {
+   "title": "De Gaulle: Liberté",
+   "universalIds": [
+    {
+     "type": "MACCSBOX",
+     "value": "94000462"
+    },
+    {
+     "type": "POS",
+     "value": "3b1b5b23-250f-4805-4082-08df06a96530-degaullelibert"
+    }
+   ]
+  },
+  "attributes": {
+   "subtitles": [
+    "nl"
+   ]
+  },
+  "localizableAttributes": {},
+  "venueId": "e2a2875a-1662-4d54-a834-634e30fe6ca2",
+  "ticketingUrl": "https://cinemathepulse.com/films/3b1b5b23-250f-4805-4082-08df06a96530-degaullelibert?showId=aa7becec-ae53-4698-a9cd-393512ff6f18",
+  "startDate": "2026-12-12T09:45:00.000Z",
+  "endDate": "2026-12-12T12:37:00.000Z",
+  "isHidden": false,
+  "createdAt": "2026-12-07T19:07:17.632Z",
+  "updatedAt": "2026-12-07T19:07:17.649Z",
+  "_links": {
+   "self": {
+    "href": "/events/f81a8593-2000-4533-b991-5ecf2d8c98c6?embed[venue]=true&embed[production]=true"
+   },
+   "production": {
+    "href": "/productions/23b7a56c-10de-4f28-b131-ecf2a57f2980"
+   },
+   "productionType": {
+    "href": "/productionTypes/film"
+   },
+   "venue": {
+    "href": "/venues/e2a2875a-1662-4d54-a834-634e30fe6ca2"
+   }
+  },
+  "_embedded": {
+   "production": {
+    "id": "23b7a56c-10de-4f28-b131-ecf2a57f2980",
+    "slug": "de-gaulle-liberte",
+    "title": "De Gaulle: Liberté",
+    "attributes": {
+     "cast": [
+      "Simon Abkarian",
+      "Anamaria Vartolomei",
+      "Niels Schneider"
+     ],
+     "duration": 159,
+     "directors": [
+      "Antonin Baudry"
+     ],
+     "highlights": [],
+     "releaseYear": 2026,
+     "premiereDate": "2026-09-17",
+     "spokenLanguages": [
+      "fr-FR"
+     ]
+    },
+    "localizableAttributes": {
+     "description": "Juni 1940. Frankrijk geeft zich over aan het Duitse leger en tekent de wapenstilstand. Te midden van de chaos weigert één man zich neer te leggen bij de situatie: generaal de Gaulle. Als kersverse staatsvijand vlucht hij, zonder leger, steun noch hoop, naar Londen om de scherven van zijn gevallen vaderland op te rapen. Na *Résistance* wordt het verhaal van Charles de Gaulle voortgezet in *Liberté*.",
+     "editorsNote": "",
+     "shortDescription": "Juni 1940. Te midden van de Franse overgave weigert één man zich bij de situatie neer te leggen: generaal de Gaulle.",
+     "highlightDescriptions": {
+      "tip": "",
+      "filmOfTheWeek": ""
+     }
+    },
+    "productionTypeId": "film",
+    "assets": {
+     "trailer": {
+      "id": "f5146ea6-db6a-4e8b-83b7-37b94afc0469",
+      "url": "https://culturekit-assets.imgix.net/1/assets/0d155141-505c-4d84-b813-544612a38b71.mp4",
+      "mimeType": "video/mp4",
+      "createdAt": "2026-08-04T10:24:42.562Z",
+      "updatedAt": "2026-08-04T10:24:42.562Z",
+      "_links": {
+       "self": {
+        "href": "/assets/f5146ea6-db6a-4e8b-83b7-37b94afc0469"
+       }
+      }
+     },
+     "cover": {
+      "id": "993cc5da-71b2-4000-b6a8-db838260ebaa",
+      "url": "https://culturekit-assets.imgix.net/1/assets/10f3462b-453d-46d9-b09d-9046392dc674.jpg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-09-09T19:01:11.478Z",
+      "updatedAt": "2026-09-09T19:01:11.478Z",
+      "_links": {
+       "self": {
+        "href": "/assets/993cc5da-71b2-4000-b6a8-db838260ebaa"
+       }
+      }
+     },
+     "poster": {
+      "id": "06318228-7449-4571-8d7d-3eae7b960296",
+      "url": "https://culturekit-assets.imgix.net/1/assets/6d76f862-aa57-46bb-89f4-fec41d5c6631.jpg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-09-09T19:01:14.260Z",
+      "updatedAt": "2026-09-09T19:01:14.260Z",
+      "_links": {
+       "self": {
+        "href": "/assets/06318228-7449-4571-8d7d-3eae7b960296"
+       }
+      }
+     }
+    },
+    "universalIds": [
+     {
+      "type": "MACCSBOX",
+      "value": "94000462"
+     }
+    ],
+    "createdAt": "2026-08-04T10:22:42.398Z",
+    "updatedAt": "2026-10-13T15:07:45.822Z",
+    "_links": {
+     "self": {
+      "href": "/productions/23b7a56c-10de-4f28-b131-ecf2a57f2980"
+     },
+     "events": {
+      "href": "/productions/23b7a56c-10de-4f28-b131-ecf2a57f2980/events"
+     }
+    }
+   },
+   "venue": {
+    "id": "e2a2875a-1662-4d54-a834-634e30fe6ca2",
+    "name": "Cinema The Pulse",
+    "address": {
+     "street": "Hildegard von Bingenstraat",
+     "houseNumber": "4",
+     "postalCode": "1081 LH ",
+     "city": "Amsterdam",
+     "country": "NL",
+     "latitude": 52.3376428,
+     "longitude": 4.8662536
+    },
+    "attributes": {
+     "website": "https://www.cinemathepulse.com"
+    },
+    "localizableAttributes": {
+     "intro": "Een gloednieuwe cinema midden op de Zuidas, met breedbeeld uitzicht op de A10. In de zes zalen van Cinema The Pulse zie je altijd de nieuwste releases en kan je af en toe terecht voor feestelijke premières en (internationale) festivals. ",
+     "ticketInfo": "",
+     "description": "*Tickets*\nKaartjes kopen en reserveren kan via [de app van The Pulse](https://www.cinemathepulse.com/app). Via de app is het ook mogelijk om je reservering te annuleren. Voordat je naar de film gaat, wordt je Cinevillepas gescand bij de ingang van de cinema. \n\nJe kan ook een kaartje halen op de bonnefooi, bij de kassa.\n\nJe vindt Cinema The Pulse op enkele minuten lopen vanaf station Zuid (uitgang Parnassusweg). Je kan de bioscoop ook bereiken via Bar-Restaurant Lucy en Café Sien.\n\n**Toegankelijkheid**\nAlle filmzalen zijn toegankelijk voor mensen in een rolstoel. ",
+     "shortDescription": "Een gloednieuwe cinema midden op de Zuidas, met breedbeeld uitzicht op de A10."
+    },
+    "slug": "the-pulse",
+    "isHidden": false,
+    "createdAt": "2025-11-04T16:00:12.426Z",
+    "updatedAt": "2026-08-03T14:50:34.984Z",
+    "assets": {
+     "cover": {
+      "id": "365baca4-cae6-4b73-ae78-8ce404de32c8",
+      "url": "https://culturekit-assets.imgix.net/1/assets/3e8d8229-b2b3-48b5-865a-a9a36f001bd5.jpeg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-05-19T07:21:31.298Z",
+      "updatedAt": "2026-05-19T07:21:31.298Z",
+      "_links": {
+       "self": {
+        "href": "/assets/365baca4-cae6-4b73-ae78-8ce404de32c8"
+       }
+      }
+     }
+    },
+    "_links": {
+     "self": {
+      "href": "/venues/e2a2875a-1662-4d54-a834-634e30fe6ca2"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "518ddab3-9e8f-4c92-bfed-3c825b560f84",
+  "productionId": "6fcda7cf-21b8-4125-b2de-60899ff81074",
+  "productionTypeId": "film",
+  "productionHint": {
+   "title": "Behemoth!",
+   "universalIds": [
+    {
+     "type": "MACCSBOX",
+     "value": "40044288"
+    },
+    {
+     "type": "POS",
+     "value": "cea57ce4-a91b-4e60-a8e5-2793523a1fd1"
+    }
+   ]
+  },
+  "attributes": {},
+  "localizableAttributes": {},
+  "venueId": "ef8693b3-d6cb-4d63-a031-8de614022160",
+  "ticketingUrl": "https://kassa.cinecenter.nl/#/checkout/ee1a6f70-931b-4853-826d-5955b051b690",
+  "startDate": "2026-12-12T10:00:00.000Z",
+  "endDate": "2026-12-12T12:33:00.000Z",
+  "isHidden": false,
+  "createdAt": "2026-12-07T11:37:53.295Z",
+  "updatedAt": "2026-12-07T11:37:53.378Z",
+  "_links": {
+   "self": {
+    "href": "/events/518ddab3-9e8f-4c92-bfed-3c825b560f84?embed[venue]=true&embed[production]=true"
+   },
+   "production": {
+    "href": "/productions/6fcda7cf-21b8-4125-b2de-60899ff81074"
+   },
+   "productionType": {
+    "href": "/productionTypes/film"
+   },
+   "venue": {
+    "href": "/venues/ef8693b3-d6cb-4d63-a031-8de614022160"
+   }
+  },
+  "_embedded": {
+   "production": {
+    "id": "6fcda7cf-21b8-4125-b2de-60899ff81074",
+    "slug": "behemoth-2026",
+    "title": "Behemoth!",
+    "attributes": {
+     "cast": [
+      "Pedro Pascal",
+      "Olivia Wilde",
+      "Eva Victor",
+      "Will Arnett"
+     ],
+     "duration": 124,
+     "directors": [
+      "Tony Gilroy"
+     ],
+     "highlights": [],
+     "releaseYear": 2026,
+     "premiereDate": "2026-12-03",
+     "spokenLanguages": [
+      "en"
+     ]
+    },
+    "localizableAttributes": {
+     "description": "Cellist Alex (Pedro Pascal) keert na 20 jaar rondreizen en verhuizen terug naar zijn thuis in Los Angeles. In een legendarische studio waar filmmuziek wordt opgenomen, blikt hij terug op zijn leven tot nu toe en begint tegelijkertijd een bizar nieuw hoofdstuk.  \n\n_Behemoth!_ is de eerste film van regisseur Tony Gilroy _(Michael Clayton, Andor)_ in 14 jaar, met naast Pascal ook rollen voor Olivia Wilde, Eva Victor en Will Arnett. ",
+     "editorsNote": "",
+     "shortDescription": "In een legendarische studio waar filmmuziek wordt opgenomen, blikt cellist en womanizer Alex (Pedro Pascal) terug op zijn leven tot nu toe, en begint tegelijkertijd een bizar nieuw hoofdstuk. ",
+     "highlightDescriptions": {
+      "tip": "",
+      "filmOfTheWeek": ""
+     }
+    },
+    "productionTypeId": "film",
+    "assets": {
+     "cover": {
+      "id": "c2780833-d832-4d26-b587-294ae30076a7",
+      "url": "https://culturekit-assets.imgix.net/1/assets/71f820d2-f284-4227-ac33-457d94ad285f.jpg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-09-23T09:36:23.234Z",
+      "updatedAt": "2026-09-23T09:36:23.234Z",
+      "_links": {
+       "self": {
+        "href": "/assets/c2780833-d832-4d26-b587-294ae30076a7"
+       }
+      }
+     },
+     "poster": {
+      "id": "3043c9ae-3799-47aa-bc24-61283bd992c5",
+      "url": "https://culturekit-assets.imgix.net/1/assets/ed5b28b6-b0d1-4c5f-b85b-728e110bb1e4.png",
+      "mimeType": "image/png",
+      "createdAt": "2026-09-23T09:36:26.090Z",
+      "updatedAt": "2026-09-23T09:36:26.090Z",
+      "_links": {
+       "self": {
+        "href": "/assets/3043c9ae-3799-47aa-bc24-61283bd992c5"
+       }
+      }
+     },
+     "trailer": {
+      "id": "36d926ed-415a-4f81-92a0-92017a14fc32",
+      "url": "https://culturekit-assets.imgix.net/1/assets/e3dc18d7-d76d-40ad-a5c4-e85a76e30aa7.mp4",
+      "mimeType": "video/mp4",
+      "createdAt": "2026-09-23T09:42:56.310Z",
+      "updatedAt": "2026-09-23T09:42:56.310Z",
+      "_links": {
+       "self": {
+        "href": "/assets/36d926ed-415a-4f81-92a0-92017a14fc32"
+       }
+      }
+     }
+    },
+    "universalIds": [
+     {
+      "type": "MACCSBOX",
+      "value": "40044288"
+     }
+    ],
+    "createdAt": "2026-09-23T09:36:05.618Z",
+    "updatedAt": "2026-12-09T19:26:04.319Z",
+    "_links": {
+     "self": {
+      "href": "/productions/6fcda7cf-21b8-4125-b2de-60899ff81074"
+     },
+     "events": {
+      "href": "/productions/6fcda7cf-21b8-4125-b2de-60899ff81074/events"
+     }
+    }
+   },
+   "venue": {
+    "id": "ef8693b3-d6cb-4d63-a031-8de614022160",
+    "name": "Cinecenter",
+    "address": {
+     "street": "Korte Leidsedwarsstraat",
+     "houseNumber": "10",
+     "postalCode": "1017 RC",
+     "city": "Amsterdam",
+     "country": "NL",
+     "latitude": 52.3650644,
+     "longitude": 4.8820194
+    },
+    "attributes": {
+     "website": "http://www.cinecenter.nl"
+    },
+    "localizableAttributes": {
+     "intro": "Vier intieme filmzalen, een krantentafel en vogelgeluiden voor aanvang van de voorstelling: Cinecenter heeft het allemaal. Vanaf het Leidseplein wip je hier zo naar binnen en vind je altijd wel een film die bij je bui past.",
+     "ticketInfo": "",
+     "description": " **Tickets**\nCinevillepashouders kunnen tickets reserveren via de [website](https://cinecenter.nl/) van Cinecenter. Na je reservering ontvang je een bevestiging per mail.\n\nVergeet niet om je reservering te activeren door je Cinevillepas te scannen bij de ticketzuil in de foyer – of bij de bar. Als je ticket niet is gescand, loopt Cinecenter de inkomsten mis.\n\nBen je verhinderd of maak je nieuwe plannen? Via de bevestigingsmail kan je je reservering annuleren. Zo weet het filmtheater waar het aan toe is en maak je plaats voor iemand anders die op zoek is naar een plekje.\n\n**Toegankelijkheid**\nHelaas is Cinecenter niet toegankelijk voor rolstoelgebruikers. Alle zalen bevinden zich in het souterrain en zijn enkel met een trapje te bereiken. Eventuele rollators kunnen tijdens de voorstelling bovenaan de trap in de foyer worden geplaatst. \n\nBezoekers met een visuele of auditieve beperking kunnen gebruik maken van de gratis apps Subcatch en Earcatch.\n\nFoto: Brenda van Leeuwen",
+     "shortDescription": "Dit intieme theater in hartje Amsterdam vertoont altijd wel een grote of kleine film die bij je bui past."
+    },
+    "slug": "cinecenter",
+    "isHidden": false,
+    "createdAt": "2023-09-21T12:52:10.916Z",
+    "updatedAt": "2026-08-03T14:50:34.984Z",
+    "assets": {
+     "cover": {
+      "id": "d52f79e9-9f88-4117-9992-faf2045cda94",
+      "url": "https://culturekit-assets.imgix.net/1/assets/6e510024-6186-40b9-9f48-2cf186cacf7a.jpeg",
+      "mimeType": "image/jpeg",
+      "createdAt": "2025-07-28T13:54:35.652Z",
+      "updatedAt": "2025-07-28T13:54:35.650Z",
+      "_links": {
+       "self": {
+        "href": "/assets/d52f79e9-9f88-4117-9992-faf2045cda94"
+       }
+      }
+     }
+    },
+    "_links": {
+     "self": {
+      "href": "/venues/ef8693b3-d6cb-4d63-a031-8de614022160"
+     }
+    }
+   }
+  }
+ }
+]
