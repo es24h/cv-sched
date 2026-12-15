@@ -1,0 +1,724 @@
+{
+ "data_file": "data/2026-12-15.json",
+ "note": "",
+ "picks": [
+  {
+   "slug": "a-heart-in-winter",
+   "title": "Un cœur en hiver",
+   "year": 1992,
+   "director": "Claude Sautet",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A violinist falls for her lover's emotionally aloof partner.",
+   "why": "untagged 1992 repertory film"
+  },
+  {
+   "slug": "angst-essen-seele-auf",
+   "title": "Ali: Fear Eats the Soul",
+   "year": 1974,
+   "director": "Rainer Werner Fassbinder",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Tender, defiant romance between a Moroccan worker and an older cleaner.",
+   "why": ""
+  },
+  {
+   "slug": "all-jazz",
+   "title": "All That Jazz",
+   "year": 1979,
+   "director": "Bob Fosse",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Fosse's dazzling, self-lacerating musical about a workaholic choreographer.",
+   "why": ""
+  },
+  {
+   "slug": "apollo-13",
+   "title": "Apollo 13",
+   "year": 1995,
+   "director": "Ron Howard",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Tom Hanks and crew fight to get a crippled moonship home.",
+   "why": ""
+  },
+  {
+   "slug": "bless-their-little-hearts",
+   "title": "Bless Their Little Hearts",
+   "year": 1984,
+   "director": "Billy Woodberry",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Quiet portrait of a struggling Watts family under financial strain.",
+   "why": ""
+  },
+  {
+   "slug": "bush-mama",
+   "title": "Bush Mama",
+   "year": 1975,
+   "director": "Haile Gerima",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A young mother in Watts awakens politically; L.A. Rebellion landmark.",
+   "why": ""
+  },
+  {
+   "slug": "cabaret",
+   "title": "Cabaret",
+   "year": 1972,
+   "director": "Bob Fosse",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Liza Minnelli sings through Weimar Berlin as the Nazis rise.",
+   "why": ""
+  },
+  {
+   "slug": "charles-burnett-short-films-1969-2007",
+   "title": "Charles Burnett: Short Films 1969–2007",
+   "year": 1969,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Four shorts by the pioneer of Black independent cinema.",
+   "why": "mostly older shorts"
+  },
+  {
+   "slug": "conte-dhiver",
+   "title": "Conte d'hiver",
+   "year": 1992,
+   "director": "Éric Rohmer",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A woman torn between two men, still hoping for her lost summer love.",
+   "why": ""
+  },
+  {
+   "slug": "ade-daft-punk-interstella-5555",
+   "title": "Interstella 5555",
+   "year": 2003,
+   "director": "Kazuhisa Takenouchi, Leiji Matsumoto",
+   "categories": [
+    "Sci-fi"
+   ],
+   "description": "Daft Punk's Discovery as a wordless anime space-opera about an abducted alien band.",
+   "why": "sci-fi animation"
+  },
+  {
+   "slug": "daughters-dust",
+   "title": "Daughters of the Dust",
+   "year": 1991,
+   "director": "Julie Dash",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Lyrical portrait of a Gullah family on the eve of migrating north.",
+   "why": ""
+  },
+  {
+   "slug": "deliverance",
+   "title": "Deliverance",
+   "year": 1972,
+   "director": "John Boorman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A canoe trip in the Appalachians turns into a nightmare.",
+   "why": ""
+  },
+  {
+   "slug": "donnie-darko",
+   "title": "Donnie Darko",
+   "year": 2001,
+   "director": "Richard Kelly",
+   "categories": [
+    "Classic",
+    "Sci-fi"
+   ],
+   "description": "A troubled teen, a giant rabbit and a looming end of the world.",
+   "why": ""
+  },
+  {
+   "slug": "dressed-to-kill",
+   "title": "Dressed to Kill",
+   "year": 1980,
+   "director": "Brian De Palma",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "De Palma's lurid, Hitchcockian razor-slasher thriller.",
+   "why": "slasher thriller, often counted as horror"
+  },
+  {
+   "slug": "dune-part-three",
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "director": "Denis Villeneuve",
+   "categories": [
+    "Sci-fi"
+   ],
+   "description": "Villeneuve concludes his desert epic with Chalamet and Zendaya.",
+   "why": ""
+  },
+  {
+   "slug": "ebenezer",
+   "title": "Ebenezer",
+   "year": 2026,
+   "director": "Ti West",
+   "categories": [
+    "Horror"
+   ],
+   "description": "Ti West's dark, horror-tinged A Christmas Carol with Johnny Depp.",
+   "why": "reviewed as a horror take on Dickens"
+  },
+  {
+   "slug": "fanny-alexander_1",
+   "title": "Fanny & Alexander",
+   "year": 1982,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Bergman's sumptuous family saga seen through a boy's eyes.",
+   "why": ""
+  },
+  {
+   "slug": "get-carter",
+   "title": "Get Carter",
+   "year": 1971,
+   "director": "Mike Hodges",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Michael Caine hunts his brother's killers in grim Newcastle.",
+   "why": ""
+  },
+  {
+   "slug": "good-news",
+   "title": "Good News",
+   "year": 1990,
+   "director": "Ulrich Seidl",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Seidl's documentary on Vienna's immigrant newspaper sellers.",
+   "why": "untagged 1990 film"
+  },
+  {
+   "slug": "good-will-hunting",
+   "title": "Good Will Hunting",
+   "year": 1997,
+   "director": "Gus Van Sant",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A janitor-genius and his therapist; Damon and Williams.",
+   "why": ""
+  },
+  {
+   "slug": "gremlins",
+   "title": "Gremlins",
+   "year": 1984,
+   "director": "Joe Dante",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "Cute mogwai spawn vicious monsters that wreck Christmas.",
+   "why": ""
+  },
+  {
+   "slug": "groundhog-day",
+   "title": "Groundhog Day",
+   "year": 1993,
+   "director": "Harold Ramis",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Bill Murray relives the same day, over and over.",
+   "why": ""
+  },
+  {
+   "slug": "home-alone",
+   "title": "Home Alone",
+   "year": 1990,
+   "director": "Chris Columbus",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A forgotten kid defends the house from burglars at Christmas.",
+   "why": ""
+  },
+  {
+   "slug": "dog-days",
+   "title": "Hundstage",
+   "year": 2001,
+   "director": "Ulrich Seidl",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Seidl's bleak debut feature about suburban Vienna in a heatwave.",
+   "why": "untagged 2001 film"
+  },
+  {
+   "slug": "mood-love",
+   "title": "In the Mood for Love",
+   "year": 2000,
+   "director": "Wong Kar-wai",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Neighbours in 1960s Hong Kong drift into an unspoken love.",
+   "why": ""
+  },
+  {
+   "slug": "incendies",
+   "title": "Incendies",
+   "year": 2010,
+   "director": "Denis Villeneuve",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Twins trace their mother's past through a war-torn Middle East.",
+   "why": ""
+  },
+  {
+   "slug": "its-wonderful-life",
+   "title": "It's a Wonderful Life",
+   "year": 1946,
+   "director": "Frank Capra",
+   "categories": [
+    "Classic"
+   ],
+   "description": "An angel shows a despairing man what life without him would be.",
+   "why": ""
+  },
+  {
+   "slug": "jfk-1991",
+   "title": "JFK",
+   "year": 1991,
+   "director": "Oliver Stone",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Kevin Costner's DA chases the Kennedy assassination conspiracy.",
+   "why": ""
+  },
+  {
+   "slug": "killer-sheep",
+   "title": "Killer of Sheep",
+   "year": 1978,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Poetic slice of life of a slaughterhouse worker in Watts.",
+   "why": ""
+  },
+  {
+   "slug": "la-haine",
+   "title": "La haine",
+   "year": 1995,
+   "director": "Mathieu Kassovitz",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Three friends drift through the Paris banlieue after a riot.",
+   "why": ""
+  },
+  {
+   "slug": "amelie",
+   "title": "Amélie",
+   "year": 2001,
+   "director": "Jean-Pierre Jeunet",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A shy Parisian dreamer secretly meddles in strangers' lives.",
+   "why": ""
+  },
+  {
+   "slug": "lola-rennt",
+   "title": "Lola rennt",
+   "year": 1998,
+   "director": "Tom Tykwer",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Lola has twenty minutes to save her boyfriend, three times over.",
+   "why": ""
+  },
+  {
+   "slug": "lone-star",
+   "title": "Lone Star",
+   "year": 1996,
+   "director": "John Sayles",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A Texas border sheriff digs up his town's buried secrets.",
+   "why": ""
+  },
+  {
+   "slug": "marie-antoinette",
+   "title": "Marie Antoinette",
+   "year": 2006,
+   "director": "Sofia Coppola",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Versailles as pastel teen dream, set to New Order.",
+   "why": ""
+  },
+  {
+   "slug": "models",
+   "title": "Models",
+   "year": 1999,
+   "director": "Ulrich Seidl",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Seidl's semi-documentary on three young Viennese models.",
+   "why": "untagged 1999 film"
+  },
+  {
+   "slug": "my-brothers-wedding",
+   "title": "My Brother's Wedding",
+   "year": 1983,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A young man in South Central caught between family and loyalty.",
+   "why": ""
+  },
+  {
+   "slug": "out-of-sight",
+   "title": "Out of Sight",
+   "year": 1998,
+   "director": "Steven Soderbergh",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Clooney's bank robber and Lopez's marshal fall for each other.",
+   "why": ""
+  },
+  {
+   "slug": "paris-texas",
+   "title": "Paris, Texas",
+   "year": 1984,
+   "director": "Wim Wenders",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A wanderer emerges from the desert to rebuild his family.",
+   "why": ""
+  },
+  {
+   "slug": "pearls-of-the-deep",
+   "title": "Pearls of the Deep",
+   "year": 1966,
+   "director": "Jiří Menzel, Jan Němec, Evald Schorm, Věra Chytilová, Jaromil Jireš",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Czech New Wave anthology based on Bohumil Hrabal stories.",
+   "why": ""
+  },
+  {
+   "slug": "persona",
+   "title": "Persona",
+   "year": 1966,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A nurse and a mute actress whose identities begin to merge.",
+   "why": ""
+  },
+  {
+   "slug": "ran",
+   "title": "Ran",
+   "year": 1985,
+   "director": "Akira Kurosawa",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Kurosawa's colossal King Lear among feuding samurai sons.",
+   "why": ""
+  },
+  {
+   "slug": "rocky",
+   "title": "Rocky",
+   "year": 1976,
+   "director": "John G. Avildsen",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A small-time Philadelphia boxer gets a shot at the title.",
+   "why": ""
+  },
+  {
+   "slug": "secrets-lies",
+   "title": "Secrets & Lies",
+   "year": 1996,
+   "director": "Mike Leigh",
+   "categories": [
+    "Classic"
+   ],
+   "description": "An adopted woman tracks down her working-class birth mother.",
+   "why": ""
+  },
+  {
+   "slug": "shermans-march",
+   "title": "Sherman's March",
+   "year": 1985,
+   "director": "Ross McElwee",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A Civil War documentary that turns into a search for love.",
+   "why": ""
+  },
+  {
+   "slug": "supermarket-woman",
+   "title": "Supermarket Woman",
+   "year": 1996,
+   "director": "Jūzō Itami",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A feisty housewife helps revive a failing local supermarket.",
+   "why": ""
+  },
+  {
+   "slug": "age-innocence",
+   "title": "The Age of Innocence",
+   "year": 1993,
+   "director": "Martin Scorsese",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Forbidden love in rigid 1870s New York society.",
+   "why": ""
+  },
+  {
+   "slug": "the-bridges-of-madison-county",
+   "title": "The Bridges of Madison County",
+   "year": 1995,
+   "director": "Clint Eastwood",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A farm wife's four-day affair with a travelling photographer.",
+   "why": ""
+  },
+  {
+   "slug": "the-cold-light-of-day",
+   "title": "The Cold Light of Day",
+   "year": 1996,
+   "director": "Rudolf van den Berg",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A disgraced detective hunts a child killer using a girl as bait.",
+   "why": "untagged 1996 film"
+  },
+  {
+   "slug": "the-devils",
+   "title": "The Devils",
+   "year": 1971,
+   "director": "Ken Russell",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "A priest accused of bewitching nuns amid hysteria and torture.",
+   "why": "religious hysteria, often counted as horror"
+  },
+  {
+   "slug": "ice-storm",
+   "title": "The Ice Storm",
+   "year": 1997,
+   "director": "Ang Lee",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Two suburban families unravel over a 1973 Thanksgiving weekend.",
+   "why": ""
+  },
+  {
+   "slug": "the-italian-job",
+   "title": "The Italian Job",
+   "year": 1969,
+   "director": "Peter Collinson",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Michael Caine plots a gold heist using Mini Coopers in Turin.",
+   "why": ""
+  },
+  {
+   "slug": "the-lord-of-the-rings-marathon",
+   "title": "The Lord of the Rings Marathon",
+   "year": 2001,
+   "director": "Peter Jackson",
+   "categories": [
+    "Classic"
+   ],
+   "description": "All three extended editions back to back.",
+   "why": ""
+  },
+  {
+   "slug": "lord-rings-fellowship-ring",
+   "title": "The Lord of the Rings: The Fellowship of the Ring",
+   "year": 2001,
+   "director": "Peter Jackson",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Frodo sets out from the Shire with the One Ring.",
+   "why": ""
+  },
+  {
+   "slug": "lord-rings-return-king",
+   "title": "The Lord of the Rings: The Return of the King (Extended Edition)",
+   "year": 2003,
+   "director": "Peter Jackson",
+   "categories": [
+    "Classic"
+   ],
+   "description": "The final battle for Middle-earth and the road to Mount Doom.",
+   "why": ""
+  },
+  {
+   "slug": "the-machine-girl",
+   "title": "The Machine Girl",
+   "year": 2008,
+   "director": "Noboru Iguchi",
+   "categories": [
+    "Horror"
+   ],
+   "description": "Schoolgirl with a machine-gun arm takes gory revenge on a gang.",
+   "why": "Japanese splatter horror"
+  },
+  {
+   "slug": "muppet-christmas-carol",
+   "title": "The Muppet Christmas Carol",
+   "year": 1992,
+   "director": "Brian Henson",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Michael Caine's Scrooge meets Kermit and co. in Dickens' tale.",
+   "why": ""
+  },
+  {
+   "slug": "nightmare-christmas",
+   "title": "The Nightmare Before Christmas",
+   "year": 1993,
+   "director": "Henry Selick",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "Halloween Town's Jack Skellington tries to take over Christmas.",
+   "why": "spooky stop-motion"
+  },
+  {
+   "slug": "texas-chainsaw-massacre",
+   "title": "The Texas Chain Saw Massacre",
+   "year": 1974,
+   "director": "Tobe Hooper",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "Leatherface and his family terrorise teens in rural Texas.",
+   "why": ""
+  },
+  {
+   "slug": "the-hunger-games-sunrise-on-the-reaping",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "year": 2026,
+   "director": "Francis Lawrence",
+   "categories": [
+    "Sci-fi"
+   ],
+   "description": "Haymitch's brutal Games, 24 years before Katniss.",
+   "why": "dystopian"
+  },
+  {
+   "slug": "trainspotting",
+   "title": "Trainspotting",
+   "year": 1996,
+   "director": "Danny Boyle",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Heroin, friendship and betrayal in Edinburgh.",
+   "why": ""
+  },
+  {
+   "slug": "victorian-psycho",
+   "title": "Victorian Psycho",
+   "year": 2026,
+   "director": "Zachary Wigon",
+   "categories": [
+    "Horror"
+   ],
+   "description": "Maika Monroe as a murderous governess in a costume slasher.",
+   "why": ""
+  },
+  {
+   "slug": "wattstax",
+   "title": "Wattstax",
+   "year": 1973,
+   "director": "Mel Stuart",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Stax soul concert film: Isaac Hayes, Richard Pryor and more.",
+   "why": ""
+  },
+  {
+   "slug": "wr-mysteries-organism",
+   "title": "WR: Mysteries of the Organism",
+   "year": 1971,
+   "director": "Dušan Makavejev",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Wild collage of Wilhelm Reich, sex and Yugoslav communism.",
+   "why": ""
+  },
+  {
+   "slug": "yi-yi",
+   "title": "Yi Yi",
+   "year": 2000,
+   "director": "Edward Yang",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A year in the life of a Taipei family, from wedding to funeral.",
+   "why": ""
+  }
+ ],
+ "borderline": [
+  "Avengers: Doomsday (superhero spectacle)",
+  "Wicker (fantasy comedy)",
+  "A Ghost Story (ghost drama, not horror)",
+  "Coffee and Cigarettes, Broken Flowers, Mysterious Skin (2003–05, just under 25 years)",
+  "Wildwood, Hexed (children's animation)",
+  "National Theatre Live: Fleabag (theatre broadcast)"
+ ]
+}
