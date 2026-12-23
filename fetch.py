@@ -1,7 +1,7 @@
 """Fetch the CV Amsterdam programme for the next 10 days.
 
-Weekdays: only screenings starting 18:00-20:00 (Amsterdam time).
-Saturday/Sunday: all screenings of that cinema day (04:00 to 04:00).
+All screenings of each cinema day (04:00 to 04:00, Amsterdam time). The weekday
+early-evening selection (start 18:00-20:00) is made in build.py, not here.
 
 Writes data/latest.json plus a dated copy. Standard library only.
 """
@@ -19,7 +19,6 @@ API = "https://api.cineville.nl/events/search"
 TZ = ZoneInfo("Europe/Amsterdam")
 CITY = "amsterdam"
 DAYS = 10
-WEEKDAY_FROM, WEEKDAY_TO = time(18, 0), time(20, 0)  # inclusive start-time window
 DAY_START = time(4, 0)  # cinema day runs 04:00 -> 04:00
 PAGE_LIMIT = 500
 HEADERS = {
@@ -35,12 +34,9 @@ def utc_iso(dt):
 
 
 def window_for(day):
-    """Return (start, end, inclusive_end) in Amsterdam time for one day."""
-    if day.weekday() >= 5:  # Saturday, Sunday: whole cinema day
-        start = datetime.combine(day, DAY_START, TZ)
-        end = datetime.combine(day + timedelta(days=1), DAY_START, TZ)
-        return start, end, False
-    return datetime.combine(day, WEEKDAY_FROM, TZ), datetime.combine(day, WEEKDAY_TO, TZ), True
+    """Return (start, end) of the cinema day in Amsterdam time; end is exclusive."""
+    return (datetime.combine(day, DAY_START, TZ),
+            datetime.combine(day + timedelta(days=1), DAY_START, TZ))
 
 
 def post(body):
@@ -50,10 +46,10 @@ def post(body):
 
 
 def fetch_day(day):
-    start, end, inclusive = window_for(day)
+    start, end = window_for(day)
     body = {
         "productionId": {"isNull": False},
-        "startDate": {"gte": utc_iso(start), ("lte" if inclusive else "lt"): utc_iso(end)},
+        "startDate": {"gte": utc_iso(start), "lt": utc_iso(end)},
         "venue": {"collection": {"cities": {"in": [CITY]}}},
         "isHidden": {"eq": False},
         "embed": {"production": True, "venue": True},
@@ -138,7 +134,7 @@ def main():
         "city": CITY,
         "from": days[0].isoformat(),
         "to": days[-1].isoformat(),
-        "rules": "weekdays: start 18:00-20:00; Sat/Sun: whole day (04:00-04:00); Amsterdam time",
+        "rules": "all screenings per cinema day (04:00-04:00); Amsterdam time",
         "screenings_per_day": {d.isoformat(): len(ev) for d, ev in events_by_day.items()},
         "film_count": len(films),
         "films": films,

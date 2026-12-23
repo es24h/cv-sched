@@ -23,6 +23,9 @@ by slug; screenings (times, venues, tickets) are taken from that data file.
 
 Every picks/*.json gets its own page docs/<from>.html; docs/index.html shows
 the newest week and links to the earlier ones.
+
+The page holds all screenings of the picks. Weekday screenings that don't start
+18:00-20:00 are hidden by a filter that is on by default; the email leaves them out.
 """
 import argparse
 import datetime as dt
@@ -34,6 +37,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE_URL = "https://es24h.com/cv-sched/"
+WEEKDAY_FROM, WEEKDAY_TO = "18:00", "20:00"  # inclusive start-time window
 CAT_ORDER = ["Classic", "Horror", "Sci-fi"]
 
 
@@ -55,6 +59,11 @@ def period_label(frm, to):
     return f"{day_label(frm)} – {day_label(to)}"
 
 
+def in_window(day, start):
+    """Weekend cinema day, or a weekday screening starting 18:00-20:00."""
+    return d(day).weekday() >= 5 or (start[:10] == day and WEEKDAY_FROM <= start[11:16] <= WEEKDAY_TO)
+
+
 def resolve(picks_path):
     """Return a dict with period, note, borderline, films and per-day schedule."""
     p = load(picks_path)
@@ -73,6 +82,7 @@ def resolve(picks_path):
                 "day": s["cinema_day"],
                 "start": s["start"],
                 "time": s["start"][11:16],
+                "early": in_window(s["cinema_day"], s["start"]),
                 "venue": s["venue"],
                 "no_subs": "noSubtitles" in (s.get("tags") or []),
                 "tickets": s.get("tickets") or "",
@@ -106,11 +116,16 @@ def credit(f):
 # ---------- email ----------
 
 def email_text(w):
+    """Weekend screenings and weekday ones starting 18:00-20:00 only."""
+    days = {day: [r for r in rows if r[0]["early"]] for day, rows in w["days"].items()}
+    films = [f for f in w["films"] if any(s["early"] for s in f["screenings"])]
     out = []
     if w["note"]:
         out += [w["note"], ""]
-    out.append(f"{period_label(w['from'], w['to'])} – {len(w['films'])} picks")
-    for day, rows in w["days"].items():
+    out.append(f"{period_label(w['from'], w['to'])} – {len(films)} picks")
+    for day, rows in days.items():
+        if not rows:
+            continue
         out += ["", day_label(day)]
         for sc, f in rows:
             line = f"{sc['time']} – {f['title']}{credit(f)} – {sc['venue']} – {' / '.join(f['categories'])}"
@@ -118,14 +133,14 @@ def email_text(w):
                 line += " – no subtitles"
             out.append(line)
     out += ["", "Films"]
-    for f in w["films"]:
+    for f in films:
         line = f"{f['title']}: {f['description']}"
         if f.get("why"):
             line += f" ({f['why']})"
         out.append(line)
     if w["borderline"]:
         out += ["", "Borderline: " + "; ".join(w["borderline"])]
-    out += ["", f"On the web: {SITE_URL}"]
+    out += ["", f"On the web, including other weekday times: {SITE_URL}"]
     return "\n".join(out) + "\n"
 
 
@@ -149,8 +164,8 @@ border-radius:999px;padding:4px 14px;cursor:pointer}
 nav.filters button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
 section.day{margin:0 0 22px}
 section.day.past h2,ul.shows li.past{opacity:.45}
-nav.filters #upcoming::before{content:'○ '}
-nav.filters #upcoming[aria-pressed=true]::before{content:'✓ '}
+nav.filters .toggle::before{content:'○ '}
+nav.filters .toggle[aria-pressed=true]::before{content:'✓ '}
 nav.filters .sep{width:1px;background:var(--line);margin:2px 4px}
 h2{font-size:1.05rem;margin:0 0 6px;padding-bottom:4px;border-bottom:1px solid var(--line)}
 ul.shows{list-style:none;margin:0;padding:0}
@@ -175,24 +190,25 @@ footer a{color:inherit}
 
 JS = """
 (function(){
-  var cat='', upcoming=true;
+  var cat='', upcoming=true, early=true;
   function nowStr(){  // Amsterdam time, "YYYY-MM-DD HH:MM"
     return new Date().toLocaleString('sv-SE',{timeZone:'Europe/Amsterdam'}).slice(0,16);
   }
   function apply(){
-    var now=nowStr();
+    var now=nowStr(), shown={};
     var today=new Date(Date.now()-4*3600e3).toLocaleDateString('sv-SE',{timeZone:'Europe/Amsterdam'});
     document.querySelectorAll('ul.shows li').forEach(function(li){
       var past=li.dataset.start<now;
       li.classList.toggle('past',past);
-      li.hidden=(cat&&li.dataset.cats.split(' ').indexOf(cat)<0)||(upcoming&&past);
+      li.hidden=(cat&&li.dataset.cats.split(' ').indexOf(cat)<0)||(upcoming&&past)||(early&&!li.dataset.early);
+      if(!li.hidden) shown[li.dataset.film]=1;
     });
     document.querySelectorAll('section.day').forEach(function(s){
       s.classList.toggle('past',s.dataset.day<today);
       s.hidden=!s.querySelector('li:not([hidden])');
     });
-    document.querySelectorAll('dl.films [data-last]').forEach(function(el){
-      el.hidden=(upcoming&&el.dataset.last<now)||(cat&&el.dataset.cats.split(' ').indexOf(cat)<0);
+    document.querySelectorAll('dl.films [data-film]').forEach(function(el){
+      el.hidden=!shown[el.dataset.film];
     });
     var empty=document.getElementById('empty');
     empty.hidden=!!document.querySelector('ul.shows li:not([hidden])');
@@ -205,6 +221,10 @@ JS = """
   var up=document.getElementById('upcoming');
   up.addEventListener('click',function(){
     upcoming=!upcoming; up.setAttribute('aria-pressed',upcoming); apply();
+  });
+  var ea=document.getElementById('early');
+  if(ea) ea.addEventListener('click',function(){
+    early=!early; ea.setAttribute('aria-pressed',early); apply();
   });
   apply();
   setInterval(apply,60000);
@@ -220,12 +240,15 @@ def page_html(w, weeks, current):
     h = []
     period = period_label(w["from"], w["to"])
     h.append(f"<h1>Film picks</h1><p class=sub>Amsterdam · {esc(period)} · "
-             f"{len(w['films'])} films · classics, horror and sci-fi · weekdays 18–20h, all day at weekends</p>")
+             f"{len(w['films'])} films · classics, horror and sci-fi</p>")
     if w["note"]:
         h.append(f"<p class=note>{esc(w['note'])}</p>")
+    # Weeks fetched before 23 Dec 2026 only hold the early-evening screenings: no toggle there.
+    has_other = any(not sc["early"] for rows in w["days"].values() for sc, _ in rows)
+    early_btn = "<button id=early class=toggle aria-pressed=true>Weekdays 18–20h only</button>" if has_other else ""
     h.append("<nav class=filters><button data-cat='' aria-pressed=true>All</button>"
              + "".join(f"<button data-cat='{c}' aria-pressed=false>{c}</button>" for c in CAT_ORDER)
-             + "<span class=sep></span><button id=upcoming aria-pressed=true>Upcoming only</button>"
+             + "<span class=sep></span><button id=upcoming class=toggle aria-pressed=true>Upcoming only</button>" + early_btn
              + "</nav><p id=empty class=border hidden>Nothing left to show for this filter.</p>")
     for day, rows in w["days"].items():
         h.append(f"<section class=day data-day='{day}'><h2>{esc(day_label(day))}</h2><ul class=shows>")
@@ -235,14 +258,15 @@ def page_html(w, weeks, current):
                 title = f"<a href='{esc(sc['tickets'])}' rel=noopener>{title}</a>"
             tags = "".join(f"<span class='tag {esc(c)}'>{esc(c)}</span>" for c in f["categories"])
             nosubs = "<span class=nosubs>no subtitles</span>" if sc["no_subs"] else ""
-            h.append(f"<li data-cats='{esc(' '.join(f['categories']))}' data-start='{sc['start']}'><span class=t>{sc['time']}</span>"
+            h.append(f"<li data-cats='{esc(' '.join(f['categories']))}' data-start='{sc['start']}' "
+                     f"data-film='{esc(f['slug'])}'{' data-early=1' if sc['early'] else ''}><span class=t>{sc['time']}</span>"
                      f"<span><span class=title>{title}</span>{tags}<br>"
                      f"<span class=meta>{esc(credit(f).strip(' ()'))} · {esc(sc['venue'])}</span>{nosubs}</span></li>")
         h.append("</ul></section>")
     h.append("<h2 class=films>Films</h2><dl class=films>")
     for f in w["films"]:
         why = f" <em>({esc(f['why'])})</em>" if f.get("why") else ""
-        attrs = f"data-last='{f['screenings'][-1]['start']}' data-cats='{esc(' '.join(f['categories']))}'"
+        attrs = f"data-film='{esc(f['slug'])}'"
         h.append(f"<dt {attrs}>{esc(f['title'])}{esc(credit(f))}</dt><dd {attrs}>{esc(f['description'])}{why}</dd>")
     h.append("</dl>")
     if w["borderline"]:
