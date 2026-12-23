@@ -1,0 +1,906 @@
+{
+ "data_file": "data/2026-12-23.json",
+ "note": "",
+ "picks": [
+  {
+   "slug": "all-jazz",
+   "title": "All That Jazz",
+   "year": 1979,
+   "director": "Bob Fosse",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Fosse's dazzling, self-lacerating musical about a workaholic choreographer.",
+   "why": ""
+  },
+  {
+   "slug": "coffee-and-cigarettes",
+   "title": "Coffee and Cigarettes",
+   "year": 2003,
+   "director": "Jim Jarmusch",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Jarmusch's deadpan vignettes of celebrities chatting over coffee and smokes.",
+   "why": ""
+  },
+  {
+   "slug": "conte-dhiver",
+   "title": "A Tale of Winter",
+   "year": 1992,
+   "director": "Éric Rohmer",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A woman torn between two men still pines for a lost love.",
+   "why": ""
+  },
+  {
+   "slug": "daughters-dust",
+   "title": "Daughters of the Dust",
+   "year": 1991,
+   "director": "Julie Dash",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Lyrical portrait of a Gullah family on the eve of migration.",
+   "why": ""
+  },
+  {
+   "slug": "die-hard",
+   "title": "Die Hard",
+   "year": 1988,
+   "director": "John McTiernan",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Bruce Willis takes on terrorists in an LA skyscraper at Christmas.",
+   "why": ""
+  },
+  {
+   "slug": "donnie-darko",
+   "title": "Donnie Darko",
+   "year": 2001,
+   "director": "Richard Kelly",
+   "categories": [
+    "Classic",
+    "Sci-fi"
+   ],
+   "description": "Troubled teen, giant rabbit, time travel and the end of the world.",
+   "why": ""
+  },
+  {
+   "slug": "edward-scissorhands",
+   "title": "Edward Scissorhands",
+   "year": 1990,
+   "director": "Tim Burton",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Burton's suburban gothic fairy tale with Johnny Depp's scissor-handed outsider.",
+   "why": ""
+  },
+  {
+   "slug": "excalibur",
+   "title": "Excalibur",
+   "year": 1981,
+   "director": "John Boorman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Boorman's lush, mythic retelling of King Arthur and his knights.",
+   "why": ""
+  },
+  {
+   "slug": "fanny-alexander_1",
+   "title": "Fanny and Alexander",
+   "year": 1982,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Bergman's epic family saga seen through a boy's eyes.",
+   "why": ""
+  },
+  {
+   "slug": "get-carter",
+   "title": "Get Carter",
+   "year": 1971,
+   "director": "Mike Hodges",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Michael Caine hunts his brother's killers in grim Newcastle.",
+   "why": ""
+  },
+  {
+   "slug": "gremlins",
+   "title": "Gremlins",
+   "year": 1984,
+   "director": "Joe Dante",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "Cute pet spawns mischievous monsters that wreck a small-town Christmas.",
+   "why": ""
+  },
+  {
+   "slug": "home-alone",
+   "title": "Home Alone",
+   "year": 1990,
+   "director": "Chris Columbus",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Forgotten kid defends the family home against two bumbling burglars.",
+   "why": ""
+  },
+  {
+   "slug": "incendies",
+   "title": "Incendies",
+   "year": 2010,
+   "director": "Denis Villeneuve",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Twins trace their late mother's devastating past in the Middle East.",
+   "why": ""
+  },
+  {
+   "slug": "its-wonderful-life",
+   "title": "It's a Wonderful Life",
+   "year": 1946,
+   "director": "Frank Capra",
+   "categories": [
+    "Classic"
+   ],
+   "description": "An angel shows despairing George Bailey what life would be without him.",
+   "why": ""
+  },
+  {
+   "slug": "amelie",
+   "title": "Amélie",
+   "year": 2001,
+   "director": "Jean-Pierre Jeunet",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A shy Parisian waitress secretly orchestrates happiness for those around her.",
+   "why": ""
+  },
+  {
+   "slug": "les-amants-du-pont-neuf",
+   "title": "The Lovers on the Bridge",
+   "year": 1991,
+   "director": "Leos Carax",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Binoche and Lavant as homeless lovers on Paris's oldest bridge.",
+   "why": ""
+  },
+  {
+   "slug": "love-actually-0",
+   "title": "Love Actually",
+   "year": 2003,
+   "director": "Richard Curtis",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Interlocking London love stories in the run-up to Christmas.",
+   "why": ""
+  },
+  {
+   "slug": "marie-antoinette",
+   "title": "Marie Antoinette",
+   "year": 2006,
+   "director": "Sofia Coppola",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Coppola's candy-coloured, New Order-scored take on Versailles.",
+   "why": ""
+  },
+  {
+   "slug": "my-brothers-wedding",
+   "title": "My Brother's Wedding",
+   "year": 1983,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A young Watts man is torn between his friend and his brother's wedding.",
+   "why": ""
+  },
+  {
+   "slug": "mysterious-skin",
+   "title": "Mysterious Skin",
+   "year": 2004,
+   "director": "Gregg Araki",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Two Kansas boys bound by a childhood trauma, years later.",
+   "why": ""
+  },
+  {
+   "slug": "nosferatu",
+   "title": "Nosferatu",
+   "year": 2024,
+   "director": "Robert Eggers",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "Eggers' lavish gothic remake of the vampire classic.",
+   "why": ""
+  },
+  {
+   "slug": "persona",
+   "title": "Persona",
+   "year": 1966,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A nurse and her mute actress patient merge identities.",
+   "why": ""
+  },
+  {
+   "slug": "secrets-lies",
+   "title": "Secrets & Lies",
+   "year": 1996,
+   "director": "Mike Leigh",
+   "categories": [
+    "Classic"
+   ],
+   "description": "An adopted woman tracks down her working-class birth mother.",
+   "why": ""
+  },
+  {
+   "slug": "supermarket-woman",
+   "title": "Supermarket Woman",
+   "year": 1996,
+   "director": "Jūzō Itami",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A feisty housewife helps rescue a failing neighbourhood supermarket.",
+   "why": ""
+  },
+  {
+   "slug": "the-bridges-of-madison-county",
+   "title": "The Bridges of Madison County",
+   "year": 1995,
+   "director": "Clint Eastwood",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Meryl Streep's farm wife has a four-day affair with a photographer.",
+   "why": ""
+  },
+  {
+   "slug": "the-holdovers",
+   "title": "The Holdovers",
+   "year": 2023,
+   "director": "Alexander Payne",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A grumpy teacher, a student and a cook stuck at school over Christmas.",
+   "why": ""
+  },
+  {
+   "slug": "ice-storm",
+   "title": "The Ice Storm",
+   "year": 1997,
+   "director": "Ang Lee",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Two suburban families unravel over a 1973 Thanksgiving weekend.",
+   "why": ""
+  },
+  {
+   "slug": "muppet-christmas-carol",
+   "title": "The Muppet Christmas Carol",
+   "year": 1992,
+   "director": "Brian Henson",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Michael Caine's Scrooge meets Kermit and friends in Dickens' tale.",
+   "why": ""
+  },
+  {
+   "slug": "nightmare-christmas",
+   "title": "The Nightmare Before Christmas",
+   "year": 1993,
+   "director": "Henry Selick",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "Halloween Town's Jack Skellington tries to take over Christmas.",
+   "why": "spooky stop-motion"
+  },
+  {
+   "slug": "portrait-lady",
+   "title": "The Portrait of a Lady",
+   "year": 1996,
+   "director": "Jane Campion",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Nicole Kidman as Henry James's heiress trapped in a cruel marriage.",
+   "why": ""
+  },
+  {
+   "slug": "to-sleep-with-anger",
+   "title": "To Sleep with Anger",
+   "year": 1990,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Danny Glover's charming drifter brings chaos to an LA family.",
+   "why": ""
+  },
+  {
+   "slug": "todo-sobre-mi-madre",
+   "title": "All About My Mother",
+   "year": 1999,
+   "director": "Pedro Almodóvar",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A grieving mother returns to Barcelona in search of her son's father.",
+   "why": ""
+  },
+  {
+   "slug": "tokyo-godfathers",
+   "title": "Tokyo Godfathers",
+   "year": 2003,
+   "director": "Satoshi Kon",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Three homeless Tokyoites find an abandoned baby on Christmas Eve.",
+   "why": ""
+  },
+  {
+   "slug": "wr-mysteries-organism",
+   "title": "WR: Mysteries of the Organism",
+   "year": 1971,
+   "director": "Dušan Makavejev",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Wild collage on Wilhelm Reich, sex and communism.",
+   "why": ""
+  },
+  {
+   "slug": "yi-yi",
+   "title": "Yi Yi",
+   "year": 2000,
+   "director": "Edward Yang",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A Taipei family's year of joys and crises, in quiet detail.",
+   "why": ""
+  },
+  {
+   "slug": "de-verloedering-van-de-swieps",
+   "title": "De verloedering van de Swieps",
+   "year": 1967,
+   "director": "Erik Terpstra",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A hitchhiker gradually dismantles a respectable Dutch family.",
+   "why": "untagged 1967 Dutch film"
+  },
+  {
+   "slug": "la-haine",
+   "title": "La Haine",
+   "year": 1995,
+   "director": "Mathieu Kassovitz",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Three friends drift through the Paris banlieue after a riot.",
+   "why": "untagged 1995 repertory film"
+  },
+  {
+   "slug": "ma-nuit-chez-maud",
+   "title": "My Night at Maud's",
+   "year": 1969,
+   "director": "Éric Rohmer",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A Catholic engineer spends a talkative night with a divorcee.",
+   "why": "untagged 1969 repertory film"
+  },
+  {
+   "slug": "merlusse",
+   "title": "Merlusse",
+   "year": 1935,
+   "director": "Marcel Pagnol",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A feared teacher minds stranded boarding-school boys over Christmas.",
+   "why": "untagged 1935 film"
+  },
+  {
+   "slug": "models",
+   "title": "Models",
+   "year": 1999,
+   "director": "Ulrich Seidl",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Seidl's unflinching look at three young Viennese models.",
+   "why": "1999 film, Seidl retrospective"
+  },
+  {
+   "slug": "paris-texas",
+   "title": "Paris, Texas",
+   "year": 1984,
+   "director": "Wim Wenders",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A mute drifter tries to reunite his broken family.",
+   "why": "untagged 1984 repertory film"
+  },
+  {
+   "slug": "het-zevende-zegel",
+   "title": "The Seventh Seal",
+   "year": 1957,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A knight plays chess with Death during the plague.",
+   "why": "untagged re-release of 1957 film"
+  },
+  {
+   "slug": "the-italian-job",
+   "title": "The Italian Job",
+   "year": 1969,
+   "director": "Peter Collinson",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Michael Caine leads a Mini-driving gold heist in Turin.",
+   "why": "untagged 1969 film"
+  },
+  {
+   "slug": "tales-from-the-hood",
+   "title": "Tales from the Hood",
+   "year": 1995,
+   "director": "Rusty Cundieff",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "A sinister undertaker tells three dealers macabre tales.",
+   "why": "untagged 1995 horror anthology"
+  },
+  {
+   "slug": "the-lighthouse",
+   "title": "The Lighthouse",
+   "year": 2019,
+   "director": "Robert Eggers",
+   "categories": [
+    "Horror"
+   ],
+   "description": "Two lighthouse keepers descend into madness on a remote island.",
+   "why": ""
+  },
+  {
+   "slug": "the-witch",
+   "title": "The Witch",
+   "year": 2015,
+   "director": "Robert Eggers",
+   "categories": [
+    "Horror"
+   ],
+   "description": "A Puritan family in 1630s New England is torn apart by witchcraft.",
+   "why": ""
+  },
+  {
+   "slug": "victorian-psycho",
+   "title": "Victorian Psycho",
+   "year": 2026,
+   "director": "Zachary Wigon",
+   "categories": [
+    "Horror"
+   ],
+   "description": "Costume slasher with Maika Monroe as a murderous Victorian governess.",
+   "why": ""
+  },
+  {
+   "slug": "ebenezer",
+   "title": "Ebenezer",
+   "year": 2026,
+   "director": "Ti West",
+   "categories": [
+    "Horror"
+   ],
+   "description": "Ti West's dark take on Scrooge, with Johnny Depp.",
+   "why": "Christmas thriller from horror director Ti West"
+  },
+  {
+   "slug": "the-machine-girl",
+   "title": "The Machine Girl",
+   "year": 2008,
+   "director": "Noboru Iguchi",
+   "categories": [
+    "Horror"
+   ],
+   "description": "Schoolgirl with a machine-gun arm takes gory revenge.",
+   "why": "splatter horror-action"
+  },
+  {
+   "slug": "dune-part-three",
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "director": "Denis Villeneuve",
+   "categories": [
+    "Sci-fi"
+   ],
+   "description": "Villeneuve concludes his desert epic with Chalamet and Zendaya.",
+   "why": ""
+  },
+  {
+   "slug": "the-hunger-games-sunrise-on-the-reaping",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "year": 2026,
+   "director": "Francis Lawrence",
+   "categories": [
+    "Sci-fi"
+   ],
+   "description": "Dystopian prequel set at Panem's 50th Hunger Games.",
+   "why": "dystopian"
+  },
+  {
+   "slug": "apollo-13",
+   "title": "Apollo 13",
+   "year": 1995,
+   "director": "Ron Howard",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Tom Hanks and crew fight to get a crippled moonship home.",
+   "why": ""
+  },
+  {
+   "slug": "mood-love",
+   "title": "In the Mood for Love",
+   "year": 2000,
+   "director": "Wong Kar-wai",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Neighbours in 1960s Hong Kong drift into an unspoken love.",
+   "why": ""
+  },
+  {
+   "slug": "killer-sheep",
+   "title": "Killer of Sheep",
+   "year": 1978,
+   "director": "Charles Burnett",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Poetic slice of life of a slaughterhouse worker in Watts.",
+   "why": ""
+  },
+  {
+   "slug": "lola-rennt",
+   "title": "Lola rennt",
+   "year": 1998,
+   "director": "Tom Tykwer",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Lola has twenty minutes to save her boyfriend, three times over.",
+   "why": ""
+  },
+  {
+   "slug": "orlando",
+   "title": "Orlando",
+   "year": 1992,
+   "director": "Sally Potter",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Tilda Swinton lives four centuries and changes sex in Woolf's fantasia.",
+   "why": ""
+  },
+  {
+   "slug": "pearls-of-the-deep",
+   "title": "Pearls of the Deep",
+   "year": 1966,
+   "director": "Jiří Menzel, Jan Němec, Evald Schorm, Věra Chytilová, Jaromil Jireš",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Czech New Wave anthology based on Bohumil Hrabal stories.",
+   "why": ""
+  },
+  {
+   "slug": "rocky",
+   "title": "Rocky",
+   "year": 1976,
+   "director": "John G. Avildsen",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A small-time Philadelphia boxer gets a shot at the title.",
+   "why": ""
+  },
+  {
+   "slug": "shermans-march",
+   "title": "Sherman's March",
+   "year": 1985,
+   "director": "Ross McElwee",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A Civil War documentary that turns into a search for love.",
+   "why": ""
+  },
+  {
+   "slug": "the-devils",
+   "title": "The Devils",
+   "year": 1971,
+   "director": "Ken Russell",
+   "categories": [
+    "Classic",
+    "Horror"
+   ],
+   "description": "A priest accused of bewitching nuns amid hysteria and torture.",
+   "why": "religious hysteria, often counted as horror"
+  },
+  {
+   "slug": "the-lord-of-the-rings-marathon",
+   "title": "The Lord of the Rings Marathon",
+   "year": 2001,
+   "director": "Peter Jackson",
+   "categories": [
+    "Classic"
+   ],
+   "description": "All three extended editions back to back.",
+   "why": ""
+  },
+  {
+   "slug": "13-going-on-30",
+   "title": "13 Going on 30",
+   "year": 2004,
+   "director": "Gary Winick",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A teenager wakes up as a thirty-year-old magazine editor.",
+   "why": ""
+  },
+  {
+   "slug": "981225-otokotachi-no-wakare",
+   "title": "98.12.25: Otokotachi no Wakare",
+   "year": 2005,
+   "director": "Kensuke Kawamura",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Concert film of the Japanese band Fishmans' farewell show.",
+   "why": "concert film"
+  },
+  {
+   "slug": "city-of-god",
+   "title": "City of God",
+   "year": 2002,
+   "director": "Fernando Meirelles, Kátia Lund",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Two boys take different paths amid Rio's gang wars.",
+   "why": ""
+  },
+  {
+   "slug": "ghost-dog-way-samurai",
+   "title": "Ghost Dog: The Way of the Samurai",
+   "year": 1999,
+   "director": "Jim Jarmusch",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Forest Whitaker as a mob hitman living by the samurai code.",
+   "why": ""
+  },
+  {
+   "slug": "mishima-a-life-in-four-chapters",
+   "title": "Mishima: A Life in Four Chapters",
+   "year": 1985,
+   "director": "Paul Schrader",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Stylised portrait of the Japanese writer, interwoven with his novels.",
+   "why": "untagged older film"
+  },
+  {
+   "slug": "point-break",
+   "title": "Point Break",
+   "year": 1991,
+   "director": "Kathryn Bigelow",
+   "categories": [
+    "Classic"
+   ],
+   "description": "An FBI agent infiltrates a gang of bank-robbing surfers.",
+   "why": ""
+  },
+  {
+   "slug": "scenes-from-a-marriage",
+   "title": "Scenes from a Marriage",
+   "year": 1974,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A seemingly happy couple comes apart, painfully and at length.",
+   "why": ""
+  },
+  {
+   "slug": "wilde-aardbeien",
+   "title": "Wild Strawberries",
+   "year": 1957,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "An ageing professor revisits his past on a long drive.",
+   "why": ""
+  },
+  {
+   "slug": "strange-days",
+   "title": "Strange Days",
+   "year": 1995,
+   "director": "Kathryn Bigelow",
+   "categories": [
+    "Classic",
+    "Sci-fi"
+   ],
+   "description": "A dealer in recorded memories stumbles on a murder in millennial Los Angeles.",
+   "why": ""
+  },
+  {
+   "slug": "zomer-met-monika",
+   "title": "Summer with Monika",
+   "year": 1953,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Two young lovers flee Stockholm for one summer in the archipelago.",
+   "why": ""
+  },
+  {
+   "slug": "36th-chamber-shaolin",
+   "title": "The 36th Chamber of Shaolin",
+   "year": 1978,
+   "director": "Lau Kar-leung",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A student trains his way through the Shaolin temple's trials.",
+   "why": ""
+  },
+  {
+   "slug": "the-five-venoms",
+   "title": "The Five Venoms",
+   "year": 1978,
+   "director": "Chang Cheh",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A pupil hunts five masked fighters with animal-inspired kung fu styles.",
+   "why": ""
+  },
+  {
+   "slug": "the-name-of-the-rose",
+   "title": "The Name of the Rose",
+   "year": 1986,
+   "director": "Jean-Jacques Annaud",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Sean Connery's friar investigates deaths in a medieval abbey.",
+   "why": ""
+  },
+  {
+   "slug": "the-silence-tystnaden",
+   "title": "The Silence",
+   "year": 1963,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Two estranged sisters are stranded in a foreign city near war.",
+   "why": ""
+  },
+  {
+   "slug": "through-a-glass-darkly",
+   "title": "Through a Glass Darkly",
+   "year": 1961,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A young woman's mental illness unsettles her family on a remote island.",
+   "why": ""
+  },
+  {
+   "slug": "twelve-monkeys",
+   "title": "Twelve Monkeys",
+   "year": 1995,
+   "director": "Terry Gilliam",
+   "categories": [
+    "Classic",
+    "Sci-fi"
+   ],
+   "description": "A convict travels back in time to trace a deadly virus.",
+   "why": ""
+  },
+  {
+   "slug": "werwulf",
+   "title": "Werwulf",
+   "year": 2026,
+   "director": "Robert Eggers",
+   "categories": [
+    "Horror"
+   ],
+   "description": "Eggers turns to the werewolf legend, with Lily-Rose Depp and Willem Dafoe.",
+   "why": "preview"
+  },
+  {
+   "slug": "when-harry-met-sally",
+   "title": "When Harry Met Sally",
+   "year": 1989,
+   "director": "Rob Reiner",
+   "categories": [
+    "Classic"
+   ],
+   "description": "Can two friends stay just friends? The defining New York romcom.",
+   "why": ""
+  },
+  {
+   "slug": "winter-light",
+   "title": "Winter Light",
+   "year": 1963,
+   "director": "Ingmar Bergman",
+   "categories": [
+    "Classic"
+   ],
+   "description": "A village pastor faces his congregation after losing his faith.",
+   "why": ""
+  }
+ ],
+ "borderline": [
+  "Avengers: Doomsday (superhero spectacle)",
+  "Jumanji: Open World (adventure comedy)",
+  "Wicker (fantasy comedy)",
+  "Ulrich Seidl's Paradise trilogy, Rimini, Sparta, Import Export (too recent)",
+  "La La Land (2016 re-release, too recent)",
+  "Wildwood, Hexed, The Cat in the Hat (children's animation)",
+  "National Theatre Live: Fleabag (theatre broadcast)",
+  "The Northman, The Green Knight (dark fantasy, too recent)",
+  "About Time (time-travel romcom)",
+  "The Incomer (new film, tagged classic)"
+ ]
+}
